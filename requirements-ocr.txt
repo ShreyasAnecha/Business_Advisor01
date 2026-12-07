@@ -1,0 +1,5 @@
+# Optional local invoice extraction; image/scanned-PDF OCR also needs Tesseract.
+pillow==12.3.0
+pdfplumber==0.11.9
+pypdfium2==5.13.0
+pytesseract==0.3.13

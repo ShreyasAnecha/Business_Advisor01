@@ -1,0 +1,146 @@
+"""SQLite storage with salted passwords and owner checks on every workspace action."""
+from contextlib import contextmanager
+from hashlib import pbkdf2_hmac
+import hmac
+import json
+from pathlib import Path
+import re
+import secrets
+import sqlite3
+import time
+
+
+class Store:
+    def __init__(self, path, security):
+        self.path = Path(path)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.security = security
+        with self.connection() as db:
+            db.executescript("""
+                CREATE TABLE IF NOT EXISTS users (
+                    id INTEGER PRIMARY KEY, username TEXT UNIQUE NOT NULL,
+                    salt TEXT NOT NULL, digest TEXT NOT NULL, iterations INTEGER NOT NULL);
+                CREATE TABLE IF NOT EXISTS login_attempts (username TEXT NOT NULL, at REAL NOT NULL);
+                CREATE TABLE IF NOT EXISTS businesses (
+                    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+                    name TEXT NOT NULL, UNIQUE(user_id, name));
+                CREATE TABLE IF NOT EXISTS runs (
+                    id INTEGER PRIMARY KEY, business_id INTEGER NOT NULL REFERENCES businesses(id),
+                    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
+                    label TEXT NOT NULL, digest TEXT NOT NULL, payload TEXT NOT NULL, summary TEXT NOT NULL);
+                CREATE TABLE IF NOT EXISTS reviews (
+                    business_id INTEGER NOT NULL REFERENCES businesses(id), row_id TEXT NOT NULL,
+                    decision TEXT NOT NULL, notes TEXT NOT NULL,
+                    updated_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
+                    PRIMARY KEY(business_id, row_id));
+            """)
+        try:
+            self.path.chmod(0o600)
+        except OSError:
+            pass
+
+    @contextmanager
+    def connection(self):
+        db = sqlite3.connect(self.path, timeout=15)
+        db.row_factory = sqlite3.Row
+        db.execute("PRAGMA foreign_keys=ON")
+        try:
+            yield db
+            db.commit()
+        except Exception:
+            db.rollback()
+            raise
+        finally:
+            db.close()
+
+    def register(self, username, password):
+        username = username.strip().lower()
+        if not re.fullmatch(r"[a-z0-9_.-]{3,64}", username):
+            raise ValueError("Username: 3–64 letters, numbers, dots, dashes or underscores.")
+        if len(password) < self.security["password_min_length"]:
+            raise ValueError(f"Use at least {self.security['password_min_length']} password characters.")
+        salt = secrets.token_bytes(32)
+        iterations = self.security["pbkdf2_iterations"]
+        digest = pbkdf2_hmac("sha256", password.encode(), salt, iterations).hex()
+        try:
+            with self.connection() as db:
+                row = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
+                    (username, salt.hex(), digest, iterations))
+                return row.lastrowid
+        except sqlite3.IntegrityError:
+            raise ValueError("That username is unavailable.") from None
+
+    def login(self, username, password):
+        username = username.strip().lower()
+        now = time.time()
+        with self.connection() as db:
+            db.execute("DELETE FROM login_attempts WHERE at < ?", (now - self.security["login_window_seconds"],))
+            count = db.execute("SELECT COUNT(*) FROM login_attempts WHERE username=?", (username,)).fetchone()[0]
+            if count >= self.security["login_max_attempts"]:
+                return None, "Too many attempts. Try again after the configured login window."
+            user = db.execute("SELECT * FROM users WHERE username=?", (username,)).fetchone()
+            salt = bytes.fromhex(user["salt"]) if user else bytes(32)
+            rounds = user["iterations"] if user else self.security["pbkdf2_iterations"]
+            actual = pbkdf2_hmac("sha256", password.encode(), salt, rounds).hex()
+            expected = user["digest"] if user else "0" * 64
+            if not hmac.compare_digest(actual, expected) or not user:
+                db.execute("INSERT INTO login_attempts(username,at) VALUES(?,?)", (username, now))
+                return None, "Incorrect username or password."
+            db.execute("DELETE FROM login_attempts WHERE username=?", (username,))
+            return {"id": user["id"], "username": user["username"]}, None
+
+    def businesses(self, user_id):
+        with self.connection() as db:
+            return [dict(r) for r in db.execute("SELECT id,name FROM businesses WHERE user_id=? ORDER BY name", (user_id,))]
+
+    def create_business(self, user_id, name):
+        name = name.strip()
+        if not name or len(name) > 120:
+            raise ValueError("Enter a business name of 1–120 characters.")
+        with self.connection() as db:
+            try:
+                return db.execute("INSERT INTO businesses(user_id,name) VALUES(?,?)", (user_id, name)).lastrowid
+            except sqlite3.IntegrityError:
+                raise ValueError("A workspace with that name already exists.") from None
+
+    @staticmethod
+    def _owner(db, user_id, business_id):
+        if not db.execute("SELECT 1 FROM businesses WHERE id=? AND user_id=?", (business_id, user_id)).fetchone():
+            raise PermissionError("Workspace not accessible.")
+
+    def save_run(self, user_id, business_id, label, digest, payload, summary):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            return db.execute("INSERT INTO runs(business_id,label,digest,payload,summary) VALUES(?,?,?,?,?)",
+                (business_id, label[:160], digest, json.dumps(payload, allow_nan=False),
+                 json.dumps(summary, allow_nan=False))).lastrowid
+
+    def runs(self, user_id, business_id):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            return [dict(r) for r in db.execute("SELECT id,label,created_at,digest,summary FROM runs WHERE business_id=? ORDER BY id DESC", (business_id,))]
+
+    def load_run(self, user_id, business_id, run_id):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            row = db.execute("SELECT payload FROM runs WHERE id=? AND business_id=?", (run_id, business_id)).fetchone()
+            if not row:
+                raise ValueError("Saved run not found.")
+            return json.loads(row["payload"])
+
+    def reviews(self, user_id, business_id):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            return {r["row_id"]: {"decision": r["decision"], "notes": r["notes"]} for r in
+                db.execute("SELECT row_id,decision,notes FROM reviews WHERE business_id=?", (business_id,))}
+
+    def save_reviews(self, user_id, business_id, reviews):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            for row in reviews:
+                if row["decision"] not in ("Unreviewed", "Valid", "Confirmed anomaly", "Needs investigation"):
+                    raise ValueError("Invalid review decision.")
+                db.execute("""INSERT INTO reviews(business_id,row_id,decision,notes) VALUES(?,?,?,?)
+                    ON CONFLICT(business_id,row_id) DO UPDATE SET decision=excluded.decision,
+                    notes=excluded.notes,updated_at=strftime('%Y-%m-%dT%H:%M:%SZ','now')""",
+                    (business_id, row["row_id"], row["decision"], str(row.get("notes", ""))[:2000]))
