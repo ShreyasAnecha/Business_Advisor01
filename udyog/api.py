@@ -1,0 +1,192 @@
+"""HTTP API (FastAPI) that exposes the existing Python backend to a web front end.
+
+Run:  python -m uvicorn udyog.api:app --port 8000
+Auth: random session token in an HttpOnly cookie; only its SHA-256 hash is stored in SQLite.
+All workspace routes reuse Store, which already enforces per-user ownership.
+"""
+import os
+from typing import Any
+
+from fastapi import Depends, FastAPI, HTTPException, Request, Response
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel, Field
+
+from . import analysis
+from .config import database_path, load_config
+from .storage import Store
+
+COOKIE = "udyog_session"
+SESSION_TTL = 7 * 24 * 3600
+
+
+class Credentials(BaseModel):
+    username: str = Field(min_length=1, max_length=64)
+    password: str = Field(min_length=1, max_length=256)  # upper bound limits PBKDF2 abuse
+
+
+class BusinessIn(BaseModel):
+    name: str = Field(min_length=1, max_length=120)
+
+
+class RunIn(BaseModel):
+    label: str = Field(min_length=1, max_length=160)
+    digest: str = Field(min_length=1, max_length=128)
+    payload: dict[str, Any]
+    summary: dict[str, Any]
+
+
+class ReviewRow(BaseModel):
+    row_id: str = Field(min_length=1, max_length=200)
+    decision: str
+    notes: str = Field(default="", max_length=2000)
+
+
+class PreviewIn(BaseModel):
+    filename: str = Field(min_length=1, max_length=255)
+    content_b64: str = Field(min_length=1, max_length=40_000_000)
+
+
+class AnalysisIn(PreviewIn):
+    mapping: dict[str, str | None]
+    options: dict[str, Any] = Field(default_factory=dict)
+
+
+class ReviewsIn(BaseModel):
+    reviews: list[ReviewRow] = Field(max_length=5000)
+
+
+def create_app(store: Store | None = None) -> FastAPI:
+    app = FastAPI(title="Udyog Mitra API", version="1.0.0", docs_url="/api/docs", openapi_url="/api/openapi.json")
+    if store is None:
+        store = Store(database_path(), load_config()["security"])
+    app.state.store = store
+    secure_cookie = os.environ.get("UDYOG_COOKIE_SECURE", "").lower() in {"1", "true", "yes"}
+
+    origins = [o.strip() for o in os.environ.get("UDYOG_CORS_ORIGINS", "").split(",") if o.strip()]
+    if origins:  # only needed when the browser calls the API directly (not via the Next.js proxy)
+        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_credentials=True,
+                           allow_methods=["GET", "POST", "PUT"], allow_headers=["Content-Type"])
+
+    def set_session(response: Response, user_id: int):
+        token = app.state.store.create_session(user_id, SESSION_TTL)
+        response.set_cookie(COOKIE, token, max_age=SESSION_TTL, httponly=True, samesite="lax",
+                            secure=secure_cookie, path="/")
+
+    def current_user(request: Request) -> dict:
+        user = app.state.store.session_user(request.cookies.get(COOKIE))
+        if not user:
+            raise HTTPException(401, "Not signed in.")
+        return user
+
+    @app.get("/api/health")
+    def health():
+        return {"status": "ok"}
+
+    # ---------------- auth ----------------
+    @app.post("/api/auth/register", status_code=201)
+    def register(body: Credentials, response: Response):
+        try:
+            user_id = app.state.store.register(body.username, body.password)
+        except ValueError as exc:
+            raise HTTPException(400, str(exc)) from None
+        set_session(response, user_id)
+        return {"user": {"id": user_id, "username": body.username.strip().lower()}}
+
+    @app.post("/api/auth/login")
+    def login(body: Credentials, response: Response):
+        user, error = app.state.store.login(body.username, body.password)
+        if error:
+            raise HTTPException(429 if error.startswith("Too many") else 401, error)
+        set_session(response, user["id"])
+        return {"user": user}
+
+    @app.post("/api/auth/logout")
+    def logout(request: Request, response: Response):
+        app.state.store.delete_session(request.cookies.get(COOKIE))
+        response.delete_cookie(COOKIE, path="/")
+        return {"ok": True}
+
+    @app.get("/api/auth/me")
+    def me(user: dict = Depends(current_user)):
+        return {"user": user}
+
+    # ---------------- workspaces ----------------
+    def guarded(call):
+        try:
+            return call()
+        except PermissionError as exc:
+            raise HTTPException(404, str(exc)) from None  # 404 avoids revealing other users' ids
+        except ValueError as exc:
+            raise HTTPException(400, str(exc)) from None
+
+    @app.get("/api/businesses")
+    def list_businesses(user: dict = Depends(current_user)):
+        return {"businesses": app.state.store.businesses(user["id"])}
+
+    @app.post("/api/businesses", status_code=201)
+    def create_business(body: BusinessIn, user: dict = Depends(current_user)):
+        business_id = guarded(lambda: app.state.store.create_business(user["id"], body.name))
+        return {"id": business_id, "name": body.name.strip()}
+
+    @app.put("/api/businesses/{business_id}")
+    def rename_business(business_id: int, body: BusinessIn, user: dict = Depends(current_user)):
+        return guarded(lambda: app.state.store.rename_business(user["id"], business_id, body.name))
+
+    @app.delete("/api/businesses/{business_id}")
+    def delete_business(business_id: int, user: dict = Depends(current_user)):
+        guarded(lambda: app.state.store.delete_business(user["id"], business_id))
+        return {"ok": True}
+
+    @app.get("/api/businesses/{business_id}/runs")
+    def list_runs(business_id: int, user: dict = Depends(current_user)):
+        return {"runs": guarded(lambda: app.state.store.runs(user["id"], business_id))}
+
+    @app.post("/api/businesses/{business_id}/runs", status_code=201)
+    def save_run(business_id: int, body: RunIn, user: dict = Depends(current_user)):
+        run_id = guarded(lambda: app.state.store.save_run(
+            user["id"], business_id, body.label, body.digest, body.payload, body.summary))
+        return {"id": run_id}
+
+    @app.get("/api/businesses/{business_id}/runs/{run_id}")
+    def load_run(business_id: int, run_id: int, user: dict = Depends(current_user)):
+        return {"payload": guarded(lambda: app.state.store.load_run(user["id"], business_id, run_id))}
+
+    @app.get("/api/businesses/{business_id}/reviews")
+    def get_reviews(business_id: int, user: dict = Depends(current_user)):
+        return {"reviews": guarded(lambda: app.state.store.reviews(user["id"], business_id))}
+
+    @app.put("/api/businesses/{business_id}/reviews")
+    def put_reviews(business_id: int, body: ReviewsIn, user: dict = Depends(current_user)):
+        guarded(lambda: app.state.store.save_reviews(
+            user["id"], business_id, [r.model_dump() for r in body.reviews]))
+        return {"ok": True}
+
+    # ---------------- analysis (stateless: nothing from the upload is stored) ----------------
+    @app.post("/api/analysis/preview")
+    def analysis_preview(body: PreviewIn, user: dict = Depends(current_user)):
+        return guarded(lambda: analysis.preview(body.filename, body.content_b64, load_config()))
+
+    @app.post("/api/analysis/run")
+    def analysis_run(body: AnalysisIn, user: dict = Depends(current_user)):
+        return guarded(lambda: analysis.run(body.filename, body.content_b64, body.mapping,
+                                            body.options, load_config()))
+
+    return app
+
+
+def _default_app():
+    # Lazily created so importing this module (e.g. in tests) never touches the real database.
+    return create_app()
+
+
+class _Lazy:
+    """ASGI shim so `uvicorn udyog.api:app` builds the app on first request."""
+    _app = None
+
+    async def __call__(self, scope, receive, send):
+        if self._app is None:
+            self._app = _default_app()
+        await self._app(scope, receive, send)
+
+
+app = _Lazy()

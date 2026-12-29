@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* class-based dark mode (equivalent of darkMode: "class") */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(0, 0%, 0%);
+  --skeleton: hsl(0, 0%, 90%);
+  --border: hsl(220, 20%, 90%);
+  --btn-border: hsl(214deg, 31.8%, 91.4%);
+  --input: hsl(220, 20%, 90%);
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: hsl(222, 94%, 5%);
+  --foreground: hsl(0, 0%, 100%);
+  --skeleton: hsl(218, 36%, 16%);
+  --border: hsl(220, 20%, 90%);
+  --btn-border: hsl(217deg, 32.6%, 17.5%);
+  --input: hsl(219, 63%, 16%);
+  --radius: 0.5rem;
+}
+
+/* Tailwind v4 version of the tailwind.config.js extension */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-skeleton: var(--skeleton);
+  --color-border: var(--btn-border);
+  --color-input: var(--input);
+
+  --shadow-input: 0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+    0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+
+  --animate-ripple: ripple 2s ease calc(var(--i, 0) * 0.2s) infinite;
+  --animate-orbit: orbit calc(var(--duration) * 1s) linear infinite;
+
+  @keyframes ripple {
+    0%,
+    100% {
+      transform: translate(-50%, -50%) scale(1);
+    }
+    50% {
+      transform: translate(-50%, -50%) scale(0.9);
+    }
+  }
+  @keyframes orbit {
+    0% {
+      transform: rotate(0deg) translateY(calc(var(--radius) * 1px)) rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg) translateY(calc(var(--radius) * 1px)) rotate(-360deg);
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .g-button {
+    @apply rounded-[var(--radius)] border;
+    border-color: var(--btn-border);
+  }
+}
+
+@keyframes chart-line-reveal {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes dashboard-hero-drift {
+  0%, 100% { background-position: 0% 45%; }
+  50% { background-position: 100% 55%; }
+}
+
+.dashboard-hero {
+  background: linear-gradient(115deg, #eff6ff 0%, #ffffff 42%, #eef2ff 72%, #dbeafe 100%);
+  background-size: 200% 200%;
+  animation: dashboard-hero-drift 18s ease-in-out infinite;
+}
+
+.dark .dashboard-hero {
+  background: linear-gradient(115deg, #101a2c 0%, #111827 48%, #172554 100%);
+  background-size: 200% 200%;
+}
+
+.theme-hover-card {
+  position: relative;
+  isolation: isolate;
+  transition: border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.theme-hover-card::after,
+.theme-hover-button::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(260px circle at var(--pointer-x, 50%) var(--pointer-y, 50%), rgb(59 130 246 / 16%), transparent 76%);
+  transition: opacity 180ms ease;
+}
+
+.theme-hover-button {
+  isolation: isolate;
+}
+
+.theme-hover-button:not(.absolute) { position: relative; }
+
+.dark .theme-hover-card::after,
+.dark .theme-hover-button::after {
+  background: radial-gradient(260px circle at var(--pointer-x, 50%) var(--pointer-y, 50%), rgb(96 165 250 / 20%), transparent 76%);
+}
+
+.theme-hover-card:hover::after,
+.theme-hover-card:focus-within::after,
+.theme-hover-card[data-glow-active]::after,
+.theme-hover-button:hover::after,
+.theme-hover-button:focus-visible::after,
+.theme-hover-button[data-glow-active]::after {
+  opacity: 1;
+}
+
+.theme-hover-card:hover,
+.theme-hover-card:focus-within {
+  border-color: rgb(96 165 250 / 75%);
+  box-shadow: 0 0 0 1px rgb(59 130 246 / 18%), 0 0 22px rgb(59 130 246 / 12%);
+}
+
+.dark .theme-hover-card:hover,
+.dark .theme-hover-card:focus-within {
+  border-color: rgb(96 165 250 / 40%);
+  box-shadow: 0 0 0 1px rgb(59 130 246 / 22%), 0 0 24px rgb(59 130 246 / 16%);
+}
+
+.line-chart-draw {
+  stroke-dashoffset: 1;
+  animation: chart-line-reveal 900ms cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .dashboard-hero { animation: none; }
+  .theme-hover-card { transition: none; }
+  .theme-hover-card::after, .theme-hover-button::after { transition: none; }
+}

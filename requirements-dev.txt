@@ -1,3 +1,5 @@
 -r requirements.txt
 -r requirements-ocr.txt
 pytest==9.1.1
+-r requirements-api.txt
+httpx==0.28.1

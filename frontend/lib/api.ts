@@ -1,0 +1,121 @@
+/**
+ * API layer: every call to the Python backend goes through here.
+ * Requests are same-origin (/api/*, proxied by next.config.mjs) so the HttpOnly session
+ * cookie is sent automatically; the token is never readable from JavaScript.
+ */
+export type User = { id: number; username: string };
+export type Business = { id: number; name: string };
+export type RunSummary = {
+  id: number;
+  label: string;
+  created_at: string;
+  digest: string;
+  summary: string;
+};
+export type ReviewDecision = "Unreviewed" | "Valid" | "Confirmed anomaly" | "Needs investigation";
+
+export type Mapping = Partial<Record<"date" | "revenue" | "expenses" | "cash_received" | "cash_paid", string>>;
+export type Preview = { columns: string[]; rows: number; sample: Record<string, string>[]; suggested_mapping: Mapping };
+export type Point = { date: string; value: number };
+export type ForecastRow = { date: string; prediction: number; lower: number | null; upper: number | null };
+export type Series = {
+  model: string;
+  actual: Point[];
+  forecast: ForecastRow[];
+  comparison: { Model: string; Status: string; "CV MAE": number | null; "CV RMSE": number | null }[];
+  notes: string[];
+  holdout: { mae: number; rmse: number } | null;
+};
+export type CashRow = { date: string; cash_received: number; cash_paid: number; net_cash: number; closing_cash: number; lower: number | null; upper: number | null };
+export type CashProjection = {
+  rows: CashRow[];
+  summary: Record<string, number | string | null>;
+  receipts_shifted_beyond_horizon: number;
+};
+export type Analysis = {
+  ok: boolean;
+  errors: string[];
+  warnings: string[];
+  period?: { from: string; to: string; months: number };
+  kpis?: Record<string, number | null>;
+  forecasts?: Record<string, Series>;
+  cash?: { buffer: number; opening_cash: number; projections: Record<string, CashProjection> } | null;
+  loan?: { emi: number; total_interest: number; schedule: { month: number; date: string; payment: number; interest: number; principal: number; remaining: number }[] } | null;
+  alerts?: { Priority: string; Finding: string; Evidence: string; Action: string }[];
+};
+export type AnalysisOptions = {
+  opening_cash?: number | null;
+  buffer?: number;
+  cash_basis?: boolean;
+  scenario?: { receipts_pct?: number; payments_pct?: number; extra_monthly_cost?: number; delay_months?: number };
+  loan?: { principal: number; annual_rate: number; months: number; upfront_spend?: number; existing_emi?: number; existing_in_paid?: boolean };
+};
+
+export class ApiError extends Error {
+  constructor(public status: number, message: string) {
+    super(message);
+    this.name = "ApiError";
+  }
+}
+
+async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
+  let response: Response;
+  try {
+    response = await fetch(`/api${path}`, {
+      credentials: "same-origin",
+      ...init,
+      headers: { "Content-Type": "application/json", ...init.headers },
+    });
+  } catch {
+    throw new ApiError(0, "Cannot reach the server. Is the Python API running?");
+  }
+  const body = await response.json().catch(() => null);
+  if (!response.ok) {
+    const detail = body?.detail;
+    // FastAPI returns a string for our errors and a list for request-validation errors.
+    const message =
+      typeof detail === "string"
+        ? detail
+        : Array.isArray(detail)
+          ? "Please check the values you entered."
+          : `Request failed (${response.status}).`;
+    throw new ApiError(response.status, message);
+  }
+  return body as T;
+}
+
+const json = (data: unknown): RequestInit => ({ body: JSON.stringify(data) });
+
+export const api = {
+  analysis: {
+    preview: (filename: string, content_b64: string) =>
+      request<Preview>("/analysis/preview", { method: "POST", ...json({ filename, content_b64 }) }),
+    run: (filename: string, content_b64: string, mapping: Mapping, options: AnalysisOptions) =>
+      request<Analysis>("/analysis/run", { method: "POST", ...json({ filename, content_b64, mapping, options }) }),
+  },
+  auth: {
+    register: (username: string, password: string) =>
+      request<{ user: User }>("/auth/register", { method: "POST", ...json({ username, password }) }),
+    login: (username: string, password: string) =>
+      request<{ user: User }>("/auth/login", { method: "POST", ...json({ username, password }) }),
+    logout: () => request<{ ok: true }>("/auth/logout", { method: "POST" }),
+    me: () => request<{ user: User }>("/auth/me"),
+  },
+  businesses: {
+    list: () => request<{ businesses: Business[] }>("/businesses"),
+    create: (name: string) => request<Business>("/businesses", { method: "POST", ...json({ name }) }),
+    rename: (id: number, name: string) => request<Business>(`/businesses/${id}`, { method: "PUT", ...json({ name }) }),
+    remove: (id: number) => request<{ ok: true }>(`/businesses/${id}`, { method: "DELETE" }),
+    runs: (id: number) => request<{ runs: RunSummary[] }>(`/businesses/${id}/runs`),
+    saveRun: (id: number, run: { label: string; digest: string; payload: object; summary: object }) =>
+      request<{ id: number }>(`/businesses/${id}/runs`, { method: "POST", ...json(run) }),
+    loadRun: (id: number, runId: number) =>
+      request<{ payload: unknown }>(`/businesses/${id}/runs/${runId}`),
+    reviews: (id: number) =>
+      request<{ reviews: Record<string, { decision: ReviewDecision; notes: string }> }>(
+        `/businesses/${id}/reviews`
+      ),
+    saveReviews: (id: number, reviews: { row_id: string; decision: ReviewDecision; notes?: string }[]) =>
+      request<{ ok: true }>(`/businesses/${id}/reviews`, { method: "PUT", ...json({ reviews }) }),
+  },
+};

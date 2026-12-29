@@ -6,3 +6,5 @@ __pycache__
 .pytest_cache
 tmp
 *.sqlite*
+frontend/node_modules
+frontend/.next

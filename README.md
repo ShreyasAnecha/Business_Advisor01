@@ -26,6 +26,35 @@ python3 -m venv .venv
 
 Direct dependencies are pinned to the tested environment. Install into a fresh environment. Internet is needed to download dependencies initially; the core analysis works locally afterward. No ChatGPT/Claude API key is required.
 
+## Web front end + API layer (new)
+
+The Streamlit app is unchanged. A FastAPI layer (`udyog/api.py`) now exposes the same Python backend (`Store`: accounts, workspaces, saved runs, reviews) over HTTP, and `frontend/` is a Next.js + TypeScript + Tailwind app with the animated sign-in page.
+
+```bash
+# 1. API (from the project root)
+python -m pip install -r requirements-api.txt
+python -m uvicorn udyog.api:app --port 8000        # docs: http://127.0.0.1:8000/api/docs
+
+# 2. Web app (second terminal)
+cd frontend
+npm install
+npm run dev                                        # http://localhost:3000
+```
+
+- The browser only talks to Next.js; `next.config.mjs` proxies `/api/*` to `BACKEND_URL` (default `http://127.0.0.1:8000`), so the session cookie is first-party and no CORS setup is needed.
+- Sessions: a random token in an `HttpOnly`, `SameSite=Lax` cookie (`udyog_session`); only its SHA-256 hash is stored in SQLite (`sessions` table, 7-day expiry). Logout deletes it server-side. Set `UDYOG_COOKIE_SECURE=true` behind HTTPS.
+- Existing accounts work unchanged (same username/password rules, PBKDF2 hashes and login lockout).
+- All front-end calls live in `frontend/lib/api.ts`.
+
+| Method & path | Purpose |
+|---|---|
+| `POST /api/auth/register`, `/login`, `/logout`; `GET /api/auth/me` | Authentication |
+| `GET/POST /api/businesses` | List / create workspaces |
+| `GET/POST /api/businesses/{id}/runs`, `GET .../runs/{run_id}` | Saved analyses |
+| `GET/PUT /api/businesses/{id}/reviews` | Transaction review decisions |
+
+Forecasting, cash, loan and transaction-screening endpoints are not exposed yet; add them in `udyog/api.py` by calling the existing modules (`forecasting.py`, `finance.py`, ...). Tests: `tests/test_api.py`.
+
 ## First use
 
 1. Create an account and sign in. There are no default login credentials.
