@@ -1,8 +1,8 @@
 /** API calls for samples, file conversion, customers, transactions, invoices, reminders and the PDF. */
-import { AnalysisOptions, ApiError, Mapping, ReviewDecision, User, json, request } from '@/lib/api';
+import { Analysis, AnalysisOptions, ApiError, Mapping, ReviewDecision, User, advisorView, json, request } from '@/lib/api';
 
 export type UploadFile = { filename: string; content_b64: string };
-export type Sample = { id: string; name: string; kind: string; story: string; shows: string; options: AnalysisOptions };
+export type Sample = { id: string; name: string; kind: string; story: string; shows: string; options: AnalysisOptions; profile: Partial<SchemeProfile> };
 export type SampleFiles = Sample & { files: { financials: UploadFile; invoices: UploadFile; transactions: UploadFile } };
 export type Converted = { kind: 'monthly' | 'converted' | 'unknown'; csv?: string; notes?: string[]; opening_cash?: number | null; header_row?: number; files?: { filename: string; kind: string }[] };
 
@@ -21,6 +21,13 @@ export type Screening = { total: number; flagged: number; duplicates: number; ro
 export type InvoiceRead = { text: string; notes: string[]; fields: { invoice_id: string; due_date: string; amount: number | null; description: string } };
 export type Reminder = { date: string; title: string; detail: string; kind: string; days_left: number };
 export type ReminderSettings = { gst: 'monthly' | 'quarterly' | 'none'; state_group: '22' | '24'; tds: boolean; advance_tax: 'regular' | 'presumptive' | 'none' };
+export type SchemeProfile = { activity: 'manufacturing' | 'food_processing' | 'services' | 'trading' | 'artisan'; udyam: boolean; women_sc_st: boolean; new_venture: boolean };
+export type SchemeLoan = { need: number; annual_rate?: number; months?: number };
+export type Scheme = { id: string; name: string; benefit: string; link: string; status: 'may_fit' | 'check' | 'closed' | 'no'; why: string[]; confirm: string[] };
+export type SchemeMatches = {
+  checked_on: string; items: Scheme[]; note: string;
+  figures: { turnover: number; estimated: boolean; size: string; average_surplus: number; affordable_principal: number; collected: number | null };
+};
 
 const post = (data: unknown): RequestInit => ({ method: 'POST', ...json(data) });
 
@@ -34,6 +41,8 @@ export const tools = {
   invoice: (file: UploadFile) => request<InvoiceRead>('/tools/invoice', post(file)),
   reminders: (s: ReminderSettings) =>
     request<{ today: string; items: Reminder[] }>(`/tools/reminders?gst=${s.gst}&state_group=${s.state_group}&tds=${s.tds}&advance_tax=${s.advance_tax}`),
+  schemes: (analysis: Analysis, profile: SchemeProfile & SchemeLoan) =>
+    request<SchemeMatches>('/tools/schemes', post({ analysis: advisorView(analysis), profile })),
   report: async (body: UploadFile & { business: string; mapping: Mapping; options: AnalysisOptions }) => {
     const response = await fetch('/api/tools/report', { ...post(body), credentials: 'same-origin', headers: { 'Content-Type': 'application/json' } });
     if (!response.ok) {

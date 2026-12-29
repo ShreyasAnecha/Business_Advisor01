@@ -8,6 +8,11 @@
     "options": {
       "opening_cash": 520000,
       "buffer": 250000
+    },
+    "profile": {
+      "activity": "trading",
+      "udyam": false,
+      "women_sc_st": false
     }
   },
   {
@@ -25,6 +30,11 @@
         "months": 36,
         "upfront_spend": 1000000
       }
+    },
+    "profile": {
+      "activity": "manufacturing",
+      "udyam": true,
+      "women_sc_st": false
     }
   },
   {
@@ -36,6 +46,11 @@
     "options": {
       "opening_cash": 520000,
       "buffer": 200000
+    },
+    "profile": {
+      "activity": "trading",
+      "udyam": true,
+      "women_sc_st": true
     }
   },
   {
@@ -53,6 +68,11 @@
         "months": 24,
         "upfront_spend": 800000
       }
+    },
+    "profile": {
+      "activity": "services",
+      "udyam": false,
+      "women_sc_st": true
     }
   },
   {
@@ -70,6 +90,11 @@
         "months": 36,
         "upfront_spend": 600000
       }
+    },
+    "profile": {
+      "activity": "services",
+      "udyam": true,
+      "women_sc_st": false
     }
   }
 ]

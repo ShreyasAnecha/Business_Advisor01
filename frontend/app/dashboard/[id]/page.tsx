@@ -2,7 +2,7 @@
 import { ChangeEvent, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
-import { ArrowUpRight, BriefcaseBusiness, FileChartColumnIncreasing, FileDown, Mail, MessageSquareShare, Upload } from 'lucide-react';
+import { ArrowUpRight, BriefcaseBusiness, FileChartColumnIncreasing, FileDown, Mail, Landmark, MessageSquareShare, Upload } from 'lucide-react';
 import { Analysis, AnalysisOptions, api, ApiError, Business, Mapping, Preview, RunSummary } from '@/lib/api';
 import { LineChart } from '@/components/line-chart';
 import { MarginGauge, MonthlyBars, RevenueDonut } from '@/components/analysis-charts';
@@ -13,6 +13,7 @@ import { CustomersPanel } from '@/components/customers-panel';
 import { InvoicePanel } from '@/components/invoice-panel';
 import { LanguageSelect } from '@/components/language-select';
 import { RemindersPanel } from '@/components/reminders-panel';
+import { SchemesPanel } from '@/components/schemes-panel';
 import { SamplePicker } from '@/components/sample-picker';
 import { Notes, button } from '@/components/tool-ui';
 import { TransactionsPanel } from '@/components/transactions-panel';
@@ -32,7 +33,7 @@ const money = (v: number | null | undefined) =>
   v === null || v === undefined ? '—' : new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 }).format(v);
 const label = (s: string) => s.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase());
 
-const TABS = [['analysis', 'Financial analysis'], ['customers', 'Customers & payments'], ['transactions', 'Transactions'], ['invoices', 'Invoices'], ['reminders', 'Reminders']] as const;
+const TABS = [['analysis', 'Financial analysis'], ['customers', 'Customers & payments'], ['transactions', 'Transactions'], ['invoices', 'Invoices'], ['schemes', 'Government schemes'], ['reminders', 'Reminders']] as const;
 type Tab = (typeof TABS)[number][0];
 
 const input = 'mt-1 h-10 w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 text-sm text-zinc-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-500/15 dark:border-white/10 dark:bg-[#0d131e] dark:text-zinc-100 dark:focus:border-blue-400';
@@ -247,6 +248,8 @@ export default function Workspace() {
       <div hidden={tab !== 'customers'}><CustomersPanel sample={sample?.files.invoices} onError={explain} /></div>
       <div hidden={tab !== 'transactions'}><TransactionsPanel businessId={Number(id)} sample={sample?.files.transactions} onError={explain} /></div>
       <div hidden={tab !== 'invoices'}><InvoicePanel onError={explain} /></div>
+      <div hidden={tab !== 'schemes'}><SchemesPanel key={sample?.id ?? 'own'} businessId={Number(id)} analysis={result?.ok ? result : undefined} sample={sample}
+        loan={loan} onStart={() => setTab('analysis')} onError={explain} /></div>
       <div hidden={tab !== 'reminders'}><RemindersPanel onError={explain} /></div>
 
       <div hidden={tab !== 'analysis'} className='space-y-5'>
@@ -489,6 +492,7 @@ export default function Workspace() {
           <div className='flex flex-wrap items-center gap-3 lg:col-span-4'>
             <button onClick={save} className='theme-hover-button inline-flex h-11 items-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-semibold text-white transition hover:bg-blue-500'>{t('Save this analysis')}</button>
             <button type='button' onClick={() => void report()} disabled={reporting} className={button}><FileDown size={16} />{reporting ? 'Preparing…' : t('Download PDF report')}</button>
+            <button type='button' onClick={() => { setTab('schemes'); window.scrollTo({ top: 0 }); }} className={button}><Landmark size={16} />{t('See government schemes')}</button>
             <a className={button} target='_blank' rel='noreferrer' href={`https://wa.me/?text=${encodeURIComponent(summaryText)}`}><MessageSquareShare size={16} />{t('Share on WhatsApp')}</a>
             <a className={button} href={`mailto:?subject=${encodeURIComponent(`${business?.name ?? 'Business'} summary`)}&body=${encodeURIComponent(summaryText)}`}><Mail size={16} />{t('Send by email')}</a>
             {saved && <span className='text-sm text-green-500'>{saved}</span>}

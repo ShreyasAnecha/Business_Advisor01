@@ -96,7 +96,7 @@ export async function request<T>(path: string, init: RequestInit = {}): Promise<
 export const json = (data: unknown): RequestInit => ({ body: JSON.stringify(data) });
 
 // Only what the advisor needs: no file name, business name or uploaded rows.
-const advisorView = ({ forecasts, cash, loan, alerts }: Analysis) => ({
+export const advisorView = ({ forecasts, cash, loan, alerts }: Analysis) => ({
   forecasts: Object.fromEntries(
     Object.entries(forecasts ?? {}).map(([k, { model, actual, forecast }]) => [k, { model, actual, forecast }])
   ),

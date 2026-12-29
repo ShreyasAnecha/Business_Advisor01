@@ -15,7 +15,7 @@ END = date(2026, 11, 30)
 
 # products: name, price, cost share, seasonal weights (Jan..Dec) or None; customers: name, share, late chance, days late, credit days
 BUSINESSES = [
-    dict(id="sharma_kirana", name="Sharma Kirana Store", kind="Grocery shop", seed=11, opening=520000, buffer=250000, drawings=.085,
+    dict(id="sharma_kirana", profile=dict(activity="trading", udyam=False, women_sc_st=False), name="Sharma Kirana Store", kind="Grocery shop", seed=11, opening=520000, buffer=250000, drawings=.085,
          story="Healthy shop with a festival peak every October and November.",
          show="Seasonal forecasting and a strong health score",
          base=640000, growth=0.007, season=[.94, .92, .97, .96, .98, .95, .97, 1.03, 1.05, 1.24, 1.20, 1.02], invoices=24,
@@ -23,7 +23,7 @@ BUSINESSES = [
          customers=[("Counter sales", .60, .0, 0, 0), ("Gokul Caterers", .14, .25, 6, 15), ("Shanti Hostel", .12, .30, 8, 15), ("Rao Tea Stall", .07, .35, 9, 7), ("Sunrise School Canteen", .07, .15, 5, 15)],
          fixed=[("Shop rent", 32000, "Rent", 5), ("Staff salaries", 41000, "Salaries", 1), ("Electricity", 9500, "Utilities", 12), ("Delivery and packing", 7000, "Logistics", 18)],
          loan=None),
-    dict(id="deccan_auto", name="Deccan Auto Components", kind="Small manufacturer", seed=23, opening=7300000, buffer=600000, drawings=.106, slowdown=1.9,
+    dict(id="deccan_auto", profile=dict(activity="manufacturing", udyam=True, women_sc_st=False), name="Deccan Auto Components", kind="Small manufacturer", seed=23, opening=7300000, buffer=600000, drawings=.106, slowdown=1.9,
          story="Profitable on paper, but big buyers pay late and cash keeps running short.",
          show="Late-payment prediction and a cash shortfall warning",
          base=1850000, growth=0.012, season=[1.02, 1.0, 1.10, .95, .96, .95, .97, .98, 1.04, 1.03, .98, 1.02], invoices=20,
@@ -31,7 +31,7 @@ BUSINESSES = [
          customers=[("Vertex Motors", .38, .78, 34, 45), ("Orbit Tractors", .22, .60, 24, 45), ("Kaveri Pumps", .16, .30, 10, 30), ("Prime Forge", .14, .15, 6, 30), ("Nova Gearworks", .10, .45, 16, 30)],
          fixed=[("Factory rent", 85000, "Rent", 5), ("Wages", 255000, "Salaries", 1), ("Power bill", 68000, "Utilities", 14), ("Transport", 36000, "Logistics", 20), ("Machine maintenance", 24000, "Maintenance", 22)],
          loan=dict(principal=1000000, annual_rate=13, months=36)),
-    dict(id="meera_boutique", name="Meera Boutique", kind="Clothing retailer", seed=37, opening=520000, buffer=200000, drawings=.075,
+    dict(id="meera_boutique", profile=dict(activity="trading", udyam=True, women_sc_st=True), name="Meera Boutique", kind="Clothing retailer", seed=37, opening=520000, buffer=200000, drawings=.075,
          story="Earns most of its profit in the wedding and festival months and loses money in summer.",
          show="Loss-making months and planning for the off season",
          base=430000, growth=0.004, season=[1.12, 1.18, .82, .78, .85, .58, .56, .80, .98, 1.55, 1.70, 1.42], invoices=26,
@@ -39,7 +39,7 @@ BUSINESSES = [
          customers=[("Walk-in customers", .68, .0, 0, 0), ("Utsav Event Planners", .14, .45, 14, 30), ("Riya Resellers", .11, .55, 18, 21), ("Anand Uniforms", .07, .20, 7, 30)],
          fixed=[("Showroom rent", 62000, "Rent", 5), ("Staff salaries", 58000, "Salaries", 1), ("Electricity", 11000, "Utilities", 12), ("Advertising", 14000, "Marketing", 16)],
          loan=None),
-    dict(id="annapurna_foods", name="Annapurna Foods", kind="Catering kitchen", seed=41, opening=1650000, buffer=300000, drawings=.02,
+    dict(id="annapurna_foods", profile=dict(activity="services", udyam=False, women_sc_st=True), name="Annapurna Foods", kind="Catering kitchen", seed=41, opening=1650000, buffer=300000, drawings=.02,
          story="Sales are flat while ingredient costs climb, so the margin is slowly disappearing.",
          show="Falling margins, a weak health score and a loan that is not affordable",
          base=920000, growth=-0.001, season=[1.04, 1.05, .98, .97, 1.02, .93, .92, .95, 1.0, 1.05, 1.08, 1.10], invoices=22,
@@ -47,7 +47,7 @@ BUSINESSES = [
          customers=[("Zenith Software Park", .34, .35, 12, 30), ("City Marriage Hall", .22, .40, 12, 15), ("Tiffin subscribers", .20, .0, 0, 0), ("Lakeview Clinic", .13, .20, 6, 30), ("Metro Coaching Classes", .11, .50, 18, 30)],
          fixed=[("Kitchen rent", 58000, "Rent", 5), ("Cook and helper wages", 142000, "Salaries", 1), ("Gas and electricity", 41000, "Utilities", 11), ("Delivery fuel", 22000, "Logistics", 19)],
          loan=dict(principal=800000, annual_rate=14, months=24)),
-    dict(id="techfix_services", name="TechFix IT Services", kind="IT support firm", seed=53, opening=900000, buffer=300000, drawings=.17,
+    dict(id="techfix_services", profile=dict(activity="services", udyam=True, women_sc_st=False), name="TechFix IT Services", kind="IT support firm", seed=53, opening=900000, buffer=300000, drawings=.17,
          story="Growing quickly on service contracts and thinking about a loan to expand.",
          show="Growth forecasting and a loan check that passes",
          base=520000, growth=0.021, season=[1.0, .99, 1.08, .97, .98, 1.0, 1.0, .99, 1.02, .98, .97, 1.02], invoices=18,
@@ -145,7 +145,8 @@ def build(b):
     print(f"{b['name']:26} revenue {sum(revenue):>12,.0f} profit {sum(revenue) - sum(expenses):>11,.0f} "
           f"cash {b['opening']:>9,} -> {balance:>11,} low {min(r[-1] for r in rows):>11,}")
     return {"id": b["id"], "name": b["name"], "kind": b["kind"], "story": b["story"], "shows": b["show"],
-            "options": {"opening_cash": b["opening"], "buffer": b["buffer"], **({"loan": {**b["loan"], "upfront_spend": b["loan"]["principal"]}} if b["loan"] else {})}}
+            "options": {"opening_cash": b["opening"], "buffer": b["buffer"], **({"loan": {**b["loan"], "upfront_spend": b["loan"]["principal"]}} if b["loan"] else {})},
+            "profile": b["profile"]}
 
 
 def everyday_files():

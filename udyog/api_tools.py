@@ -5,8 +5,8 @@ from typing import Any, Literal
 from fastapi import Depends, HTTPException, Response
 from pydantic import BaseModel, Field
 
-from . import advice, analysis, customers, imports, samples
-from .ai import RateLimiter
+from . import advice, analysis, customers, imports, samples, schemes
+from .ai import RateLimiter, read_analysis
 from .anomalies import reviewed_metrics, screen_transactions
 from .config import load_config
 from .data import validate_transactions
@@ -29,6 +29,21 @@ class ReportIn(Upload):
     business: str = Field(min_length=1, max_length=120)
     mapping: dict[str, str | None]
     options: dict[str, Any] = Field(default_factory=dict)
+
+
+class SchemeProfile(BaseModel):
+    activity: Literal["manufacturing", "food_processing", "services", "trading", "artisan"]
+    udyam: bool = False
+    women_sc_st: bool = False
+    new_venture: bool = False
+    need: float = Field(default=0, ge=0, le=1e12, allow_inf_nan=False)
+    annual_rate: float = Field(default=12, ge=0, le=100, allow_inf_nan=False)
+    months: int = Field(default=36, ge=1, le=600)
+
+
+class SchemesIn(BaseModel):
+    analysis: dict[str, Any]
+    profile: SchemeProfile
 
 
 def add_tools(app, current_user, guarded, set_session):
@@ -126,6 +141,10 @@ def add_tools(app, current_user, guarded, set_session):
         today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date()  # Indian calendar day, wherever hosted
         return {"today": today.isoformat(), "items": advice.reminders(
             today, gst=gst, state_group=int(state_group), tds=tds, advance_tax=advance_tax)}
+
+    @app.post("/api/tools/schemes")
+    def scheme_list(body: SchemesIn, user: dict = Depends(current_user)):
+        return guarded(lambda: analysis.jsonable(schemes.suggest(read_analysis(body.analysis), body.profile.model_dump())))
 
     @app.post("/api/tools/report")
     def report(body: ReportIn, user: dict = Depends(current_user)):
