@@ -161,7 +161,7 @@ export default function LoginPage() {
       {/* Left Side */}
       <span className='relative flex h-[100dvh] flex-col justify-center w-1/2 max-lg:hidden'>
         <Ripple mainCircleSize={100} />
-        <TechOrbitDisplay iconsArray={iconsArray} text='Udyog Mitra' />
+        <TechOrbitDisplay iconsArray={iconsArray} text='Udyog Mitra' tagline='Hisaab Aapka, Salaah Hamari' />
       </span>
 
       {/* Right Side */}

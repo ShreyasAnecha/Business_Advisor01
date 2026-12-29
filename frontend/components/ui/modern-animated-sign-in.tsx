@@ -282,11 +282,16 @@ type IconConfig = {
 type TechnologyOrbitDisplayProps = {
   iconsArray: IconConfig[];
   text?: string;
+  tagline?: string;
 };
+
+// Fades the circling icons where they pass behind the tagline, so it stays readable.
+const TAGLINE_MASK = 'radial-gradient(ellipse 210px 34px at 50% calc(50% + 60px), rgb(0 0 0 / 0.12) 70%, black 100%)';
 
 const TechOrbitDisplay = memo(function TechOrbitDisplay({
   iconsArray,
   text = 'Animated Login',
+  tagline,
 }: TechnologyOrbitDisplayProps) {
   return (
     <section className='relative flex h-full w-full flex-col items-center justify-center overflow-hidden rounded-lg'>
@@ -294,19 +299,30 @@ const TechOrbitDisplay = memo(function TechOrbitDisplay({
         {text}
       </span>
 
-      {iconsArray.map((icon, index) => (
-        <OrbitingCircles
-          key={index}
-          className={icon.className}
-          duration={icon.duration}
-          delay={icon.delay}
-          radius={icon.radius}
-          path={icon.path}
-          reverse={icon.reverse}
-        >
-          {icon.component()}
-        </OrbitingCircles>
-      ))}
+      {tagline && (
+        <p className='pointer-events-none absolute left-1/2 top-[calc(50%+46px)] z-10 -translate-x-1/2 whitespace-nowrap text-xl font-medium text-neutral-600 dark:text-neutral-300'>
+          {tagline}
+        </p>
+      )}
+
+      <div
+        className='absolute inset-0 flex items-center justify-center'
+        style={tagline ? { maskImage: TAGLINE_MASK, WebkitMaskImage: TAGLINE_MASK } : undefined}
+      >
+        {iconsArray.map((icon, index) => (
+          <OrbitingCircles
+            key={index}
+            className={icon.className}
+            duration={icon.duration}
+            delay={icon.delay}
+            radius={icon.radius}
+            path={icon.path}
+            reverse={icon.reverse}
+          >
+            {icon.component()}
+          </OrbitingCircles>
+        ))}
+      </div>
     </section>
   );
 });
