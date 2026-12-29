@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 from . import ai, analysis, mailer
 from .api_tools import add_tools
 from .config import database_path, load_config
-from .storage import EMAIL, Store
+from .storage import EMAIL, Store, WRONG_LOGIN
 
 COOKIE = "udyog_session"
 SESSION_TTL = 7 * 24 * 3600
@@ -82,7 +82,7 @@ class ReviewsIn(BaseModel):
 def create_app(store: Store | None = None) -> FastAPI:
     app = FastAPI(title="Udyog Mitra API", version="1.0.0", docs_url="/api/docs", openapi_url="/api/openapi.json")
     if store is None:
-        store = Store(database_path(), load_config()["security"])
+        store = Store(database_path(), load_config()["security"], os.environ.get("DATABASE_URL", "").strip() or None)
     app.state.store = store
     secure_cookie = os.environ.get("UDYOG_COOKIE_SECURE", "").lower() in {"1", "true", "yes"}
 
@@ -99,12 +99,17 @@ def create_app(store: Store | None = None) -> FastAPI:
     def current_user(request: Request) -> dict:
         user = app.state.store.session_user(request.cookies.get(COOKIE))
         if not user:
-            raise HTTPException(401, "Not signed in.")
+            # Drop a dead cookie (expired, or the free host erased the account); the web app
+            # sends any browser that still holds one away from the login page.
+            expired = Response()
+            expired.delete_cookie(COOKIE, path="/")
+            raise HTTPException(401, "Not signed in.", headers={"set-cookie": expired.headers["set-cookie"]})
         return user
 
     @app.get("/api/health")
     def health():
-        return {"status": "ok"}
+        # No database query: hosts call this every few seconds, which would keep a sleeping database awake.
+        return {"status": "ok", "accounts": "permanent" if app.state.store.postgres else "local"}
 
     # ---------------- auth ----------------
     @app.post("/api/auth/register", status_code=201)
@@ -121,6 +126,12 @@ def create_app(store: Store | None = None) -> FastAPI:
     @app.post("/api/auth/login")
     def login(body: Credentials, response: Response):
         user, error = app.state.store.login(body.username, body.password)
+        if error == WRONG_LOGIN:
+            # The same words for every address, so they do not reveal who has an account.
+            error = "Incorrect email or password. "
+            error += ("This free site erases accounts when it restarts. If yours worked before, create it again."
+                      if os.environ.get("RENDER") and not app.state.store.postgres
+                      else "If you do not have an account yet, create one first.")
         if error:
             raise HTTPException(429 if error.startswith("Too many") else 401, error)
         set_session(response, user["id"])

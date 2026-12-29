@@ -9,4 +9,6 @@ reportlab==4.4.9
 python-dotenv==1.2.4
 fastapi==0.170.1
 uvicorn==0.58.0
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
 -r requirements-ocr.txt
