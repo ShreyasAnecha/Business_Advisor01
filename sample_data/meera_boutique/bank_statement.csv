@@ -1,0 +1,1185 @@
+date,description,vendor,category,transaction_id,withdrawal,deposit,balance
+2023-12-01,Receipt INV-1001,Walk-in customers,Customer receipt,TXN3700000,,20780,540780
+2023-12-01,Staff salaries,Staff salaries,Salaries,TXN3700001,58409,,482371
+2023-12-03,Receipt INV-1005,Walk-in customers,Customer receipt,TXN3700002,,27520,509891
+2023-12-03,Receipt INV-1006,Walk-in customers,Customer receipt,TXN3700003,,16060,525951
+2023-12-05,Showroom rent,Showroom rent,Rent,TXN3700004,62519,,463432
+2023-12-06,Receipt INV-1007,Walk-in customers,Customer receipt,TXN3700005,,24130,487562
+2023-12-07,Receipt INV-1008,Walk-in customers,Customer receipt,TXN3700006,,26290,513852
+2023-12-07,Receipt INV-1009,Walk-in customers,Customer receipt,TXN3700007,,15140,528992
+2023-12-08,Receipt INV-1010,Walk-in customers,Customer receipt,TXN3700008,,28140,557132
+2023-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700009,192650,,364482
+2023-12-10,Receipt INV-1012,Walk-in customers,Customer receipt,TXN3700010,,28160,392642
+2023-12-11,Receipt INV-1013,Walk-in customers,Customer receipt,TXN3700011,,21950,414592
+2023-12-12,Electricity,Electricity,Utilities,TXN3700012,11196,,403396
+2023-12-13,Receipt INV-1015,Walk-in customers,Customer receipt,TXN3700013,,35200,438596
+2023-12-14,Receipt INV-1016,Walk-in customers,Customer receipt,TXN3700014,,16380,454976
+2023-12-15,Receipt INV-1017,Walk-in customers,Customer receipt,TXN3700015,,18240,473216
+2023-12-16,Advertising,Advertising,Marketing,TXN3700016,13813,,459403
+2023-12-17,Receipt INV-1018,Walk-in customers,Customer receipt,TXN3700017,,25270,484673
+2023-12-18,Receipt INV-1019,Walk-in customers,Customer receipt,TXN3700018,,20020,504693
+2023-12-19,Receipt INV-1020,Walk-in customers,Customer receipt,TXN3700019,,25760,530453
+2023-12-19,Receipt INV-1021,Walk-in customers,Customer receipt,TXN3700020,,24630,555083
+2023-12-22,Receipt INV-1022,Walk-in customers,Customer receipt,TXN3700021,,26690,581773
+2023-12-23,Receipt INV-1003,Riya Resellers,Customer receipt,TXN3700022,,36070,617843
+2023-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700023,157623,,460220
+2023-12-25,Receipt INV-1002,Utsav Event Planners,Customer receipt,TXN3700024,,27350,487570
+2023-12-27,Receipt INV-1024,Walk-in customers,Customer receipt,TXN3700025,,21010,508580
+2023-12-28,Owner drawings and tax,Proprietor,Drawings,TXN3700026,46300,,462280
+2023-12-30,Receipt INV-1004,Anand Uniforms,Customer receipt,TXN3700027,,17950,480230
+2024-01-01,Staff salaries,Staff salaries,Salaries,TXN3700028,57025,,423205
+2024-01-03,Receipt INV-1027,Walk-in customers,Customer receipt,TXN3700029,,18970,442175
+2024-01-05,Receipt INV-1011,Anand Uniforms,Customer receipt,TXN3700030,,15630,457805
+2024-01-05,Showroom rent,Showroom rent,Rent,TXN3700031,62401,,395404
+2024-01-06,Receipt INV-1014,Utsav Event Planners,Customer receipt,TXN3700032,,14530,409934
+2024-01-08,Receipt INV-1031,Walk-in customers,Customer receipt,TXN3700033,,15010,424944
+2024-01-08,Receipt INV-1032,Walk-in customers,Customer receipt,TXN3700034,,24960,449904
+2024-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700035,158531,,291373
+2024-01-10,Receipt INV-1033,Walk-in customers,Customer receipt,TXN3700036,,19420,310793
+2024-01-12,Electricity,Electricity,Utilities,TXN3700037,11036,,299757
+2024-01-12,Receipt INV-1035,Walk-in customers,Customer receipt,TXN3700038,,18550,318307
+2024-01-13,Receipt INV-1036,Walk-in customers,Customer receipt,TXN3700039,,15470,333777
+2024-01-14,Receipt INV-1038,Walk-in customers,Customer receipt,TXN3700040,,17170,350947
+2024-01-15,Receipt INV-1039,Walk-in customers,Customer receipt,TXN3700041,,23820,374767
+2024-01-16,Advertising,Advertising,Marketing,TXN3700042,13858,,360909
+2024-01-21,Receipt INV-1042,Walk-in customers,Customer receipt,TXN3700043,,20320,381229
+2024-01-21,Receipt INV-1043,Walk-in customers,Customer receipt,TXN3700044,,19990,401219
+2024-01-22,Receipt INV-1025,Utsav Event Planners,Customer receipt,TXN3700045,,17920,419139
+2024-01-23,Receipt INV-1044,Walk-in customers,Customer receipt,TXN3700046,,12160,431299
+2024-01-23,Receipt INV-1045,Walk-in customers,Customer receipt,TXN3700047,,23040,454339
+2024-01-24,Receipt INV-1046,Walk-in customers,Customer receipt,TXN3700048,,20400,474739
+2024-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700049,129707,,345032
+2024-01-26,Receipt INV-1029,Riya Resellers,Customer receipt,TXN3700050,,17480,362512
+2024-01-28,Owner drawings and tax,Proprietor,Drawings,TXN3700051,35700,,326812
+2024-01-28,Receipt INV-1047,Walk-in customers,Customer receipt,TXN3700052,,14570,341382
+2024-01-28,Receipt INV-1048,Walk-in customers,Customer receipt,TXN3700053,,18650,360032
+2024-01-28,Receipt INV-1049,Walk-in customers,Customer receipt,TXN3700054,,25450,385482
+2024-01-28,Receipt INV-1050,Walk-in customers,Customer receipt,TXN3700055,,20990,406472
+2024-02-01,Staff salaries,Staff salaries,Salaries,TXN3700056,57462,,349010
+2024-02-02,Receipt INV-1041,Riya Resellers,Customer receipt,TXN3700057,,19220,368230
+2024-02-02,Receipt INV-1053,Walk-in customers,Customer receipt,TXN3700058,,18120,386350
+2024-02-05,Receipt INV-1030,Anand Uniforms,Customer receipt,TXN3700059,,13070,399420
+2024-02-05,Showroom rent,Showroom rent,Rent,TXN3700060,61858,,337562
+2024-02-06,Receipt INV-1023,Utsav Event Planners,Customer receipt,TXN3700061,,24120,361682
+2024-02-06,Receipt INV-1058,Walk-in customers,Customer receipt,TXN3700062,,22290,383972
+2024-02-07,Receipt INV-1026,Riya Resellers,Customer receipt,TXN3700063,,42320,426292
+2024-02-07,Receipt INV-1037,Anand Uniforms,Customer receipt,TXN3700064,,20220,446512
+2024-02-08,Receipt INV-1059,Walk-in customers,Customer receipt,TXN3700065,,17840,464352
+2024-02-10,Material purchase,Bharat Supplies,Materials,TXN3700066,172410,,291942
+2024-02-10,Receipt INV-1060,Walk-in customers,Customer receipt,TXN3700067,,15040,306982
+2024-02-12,Electricity,Electricity,Utilities,TXN3700068,11153,,295829
+2024-02-12,Receipt INV-1061,Walk-in customers,Customer receipt,TXN3700069,,17440,313269
+2024-02-13,Receipt INV-1062,Walk-in customers,Customer receipt,TXN3700070,,12930,326199
+2024-02-13,Receipt INV-1063,Walk-in customers,Customer receipt,TXN3700071,,13660,339859
+2024-02-13,Receipt INV-1064,Walk-in customers,Customer receipt,TXN3700072,,23380,363239
+2024-02-14,Receipt INV-1065,Walk-in customers,Customer receipt,TXN3700073,,18160,381399
+2024-02-15,Receipt INV-1067,Walk-in customers,Customer receipt,TXN3700074,,17960,399359
+2024-02-16,Advertising,Advertising,Marketing,TXN3700075,14158,,385201
+2024-02-17,Receipt INV-1068,Walk-in customers,Customer receipt,TXN3700076,,13920,399121
+2024-02-18,Receipt INV-1028,Utsav Event Planners,Customer receipt,TXN3700077,,11640,410761
+2024-02-18,Receipt INV-1070,Walk-in customers,Customer receipt,TXN3700078,,11370,422131
+2024-02-20,Receipt INV-1071,Walk-in customers,Customer receipt,TXN3700079,,20030,442161
+2024-02-20,Receipt INV-1072,Walk-in customers,Customer receipt,TXN3700080,,15780,457941
+2024-02-21,Receipt INV-1073,Walk-in customers,Customer receipt,TXN3700081,,21220,479161
+2024-02-22,Receipt INV-1074,Walk-in customers,Customer receipt,TXN3700082,,15960,495121
+2024-02-24,Receipt INV-1040,Utsav Event Planners,Customer receipt,TXN3700083,,17600,512721
+2024-02-25,Material purchase,Bharat Supplies,Materials,TXN3700084,141062,,371659
+2024-02-25,Receipt INV-1034,Utsav Event Planners,Customer receipt,TXN3700085,,13000,384659
+2024-02-27,Receipt INV-1075,Walk-in customers,Customer receipt,TXN3700086,,22830,407489
+2024-02-27,Receipt INV-1076,Walk-in customers,Customer receipt,TXN3700087,,25050,432539
+2024-02-28,Owner drawings and tax,Proprietor,Drawings,TXN3700088,38800,,393739
+2024-02-29,Receipt INV-1078,Walk-in customers,Customer receipt,TXN3700089,,20450,414189
+2024-03-01,Staff salaries,Staff salaries,Salaries,TXN3700090,57793,,356396
+2024-03-02,Receipt INV-1056,Anand Uniforms,Customer receipt,TXN3700091,,10610,367006
+2024-03-04,Receipt INV-1079,Walk-in customers,Customer receipt,TXN3700092,,14250,381256
+2024-03-05,Showroom rent,Showroom rent,Rent,TXN3700093,63419,,317837
+2024-03-09,Receipt INV-1086,Walk-in customers,Customer receipt,TXN3700094,,18260,336097
+2024-03-09,Receipt INV-1087,Walk-in customers,Customer receipt,TXN3700095,,9590,345687
+2024-03-09,Receipt INV-1088,Walk-in customers,Customer receipt,TXN3700096,,12370,358057
+2024-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700097,114063,,243994
+2024-03-10,Receipt INV-1055,Riya Resellers,Customer receipt,TXN3700098,,79940,323934
+2024-03-10,Receipt INV-1066,Anand Uniforms,Customer receipt,TXN3700099,,11700,335634
+2024-03-12,Electricity,Electricity,Utilities,TXN3700100,11254,,324380
+2024-03-12,Receipt INV-1090,Walk-in customers,Customer receipt,TXN3700101,,15740,340120
+2024-03-12,Receipt INV-1091,Walk-in customers,Customer receipt,TXN3700102,,17370,357490
+2024-03-14,Receipt INV-1092,Walk-in customers,Customer receipt,TXN3700103,,15390,372880
+2024-03-14,Receipt INV-1093,Walk-in customers,Customer receipt,TXN3700104,,16550,389430
+2024-03-14,Receipt INV-1094,Walk-in customers,Customer receipt,TXN3700105,,9240,398670
+2024-03-15,Receipt INV-1054,Utsav Event Planners,Customer receipt,TXN3700106,,22530,421200
+2024-03-15,Receipt INV-1057,Anand Uniforms,Customer receipt,TXN3700107,,10700,431900
+2024-03-15,Receipt INV-1069,Utsav Event Planners,Customer receipt,TXN3700108,,16940,448840
+2024-03-15,Receipt INV-1096,Walk-in customers,Customer receipt,TXN3700109,,16940,465780
+2024-03-16,Advertising,Advertising,Marketing,TXN3700110,14170,,451610
+2024-03-17,Receipt INV-1099,Walk-in customers,Customer receipt,TXN3700111,,13430,465040
+2024-03-18,Receipt INV-1051,Riya Resellers,Customer receipt,TXN3700112,,17860,482900
+2024-03-20,Receipt INV-1052,Utsav Event Planners,Customer receipt,TXN3700113,,16760,499660
+2024-03-21,Receipt INV-1100,Walk-in customers,Customer receipt,TXN3700114,,18160,517820
+2024-03-22,Receipt INV-1101,Walk-in customers,Customer receipt,TXN3700115,,18440,536260
+2024-03-23,Receipt INV-1102,Walk-in customers,Customer receipt,TXN3700116,,11130,547390
+2024-03-24,Receipt INV-1077,Utsav Event Planners,Customer receipt,TXN3700117,,21830,569220
+2024-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700118,93325,,475895
+2024-03-25,Receipt INV-1089,Riya Resellers,Customer receipt,TXN3700119,,11880,487775
+2024-03-27,Receipt INV-1103,Walk-in customers,Customer receipt,TXN3700120,,19430,507205
+2024-03-28,Owner drawings and tax,Proprietor,Drawings,TXN3700121,26700,,480505
+2024-03-30,Receipt INV-1104,Walk-in customers,Customer receipt,TXN3700122,,19460,499965
+2024-04-01,Staff salaries,Staff salaries,Salaries,TXN3700123,57901,,442064
+2024-04-02,Receipt INV-1080,Utsav Event Planners,Customer receipt,TXN3700124,,26530,468594
+2024-04-02,Receipt INV-1105,Walk-in customers,Customer receipt,TXN3700125,,10530,479124
+2024-04-03,Receipt INV-1082,Anand Uniforms,Customer receipt,TXN3700126,,5010,484134
+2024-04-04,Receipt INV-1085,Anand Uniforms,Customer receipt,TXN3700127,,6330,490464
+2024-04-05,Receipt INV-1084,Utsav Event Planners,Customer receipt,TXN3700128,,23120,513584
+2024-04-05,Receipt INV-1095,Anand Uniforms,Customer receipt,TXN3700129,,3940,517524
+2024-04-05,Receipt INV-1098,Riya Resellers,Customer receipt,TXN3700130,,7670,525194
+2024-04-05,Showroom rent,Showroom rent,Rent,TXN3700131,63796,,461398
+2024-04-09,Receipt INV-1081,Riya Resellers,Customer receipt,TXN3700132,,7810,469208
+2024-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700133,111366,,357842
+2024-04-10,Receipt INV-1111,Walk-in customers,Customer receipt,TXN3700134,,13950,371792
+2024-04-10,Receipt INV-1113,Walk-in customers,Customer receipt,TXN3700135,,21820,393612
+2024-04-12,Electricity,Electricity,Utilities,TXN3700136,11116,,382496
+2024-04-14,Receipt INV-1115,Walk-in customers,Customer receipt,TXN3700137,,21860,404356
+2024-04-15,Receipt INV-1116,Walk-in customers,Customer receipt,TXN3700138,,11730,416086
+2024-04-16,Advertising,Advertising,Marketing,TXN3700139,13984,,402102
+2024-04-16,Receipt INV-1117,Walk-in customers,Customer receipt,TXN3700140,,15450,417552
+2024-04-17,Receipt INV-1118,Walk-in customers,Customer receipt,TXN3700141,,18430,435982
+2024-04-17,Receipt INV-1119,Walk-in customers,Customer receipt,TXN3700142,,14530,450512
+2024-04-19,Receipt INV-1083,Riya Resellers,Customer receipt,TXN3700143,,11130,461642
+2024-04-19,Receipt INV-1097,Anand Uniforms,Customer receipt,TXN3700144,,6810,468452
+2024-04-19,Receipt INV-1121,Walk-in customers,Customer receipt,TXN3700145,,11390,479842
+2024-04-20,Receipt INV-1122,Walk-in customers,Customer receipt,TXN3700146,,14860,494702
+2024-04-21,Receipt INV-1124,Walk-in customers,Customer receipt,TXN3700147,,15450,510152
+2024-04-21,Receipt INV-1125,Walk-in customers,Customer receipt,TXN3700148,,10890,521042
+2024-04-24,Receipt INV-1126,Walk-in customers,Customer receipt,TXN3700149,,14670,535712
+2024-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700150,91117,,444595
+2024-04-25,Receipt INV-1106,Utsav Event Planners,Customer receipt,TXN3700151,,6960,451555
+2024-04-28,Owner drawings and tax,Proprietor,Drawings,TXN3700152,25900,,425655
+2024-04-28,Receipt INV-1128,Walk-in customers,Customer receipt,TXN3700153,,20290,445945
+2024-04-30,Receipt INV-1130,Walk-in customers,Customer receipt,TXN3700154,,17940,463885
+2024-05-01,Staff salaries,Staff salaries,Salaries,TXN3700155,59348,,404537
+2024-05-03,Receipt INV-1131,Walk-in customers,Customer receipt,TXN3700156,,20940,425477
+2024-05-04,Receipt INV-1109,Utsav Event Planners,Customer receipt,TXN3700157,,7330,432807
+2024-05-04,Receipt INV-1110,Anand Uniforms,Customer receipt,TXN3700158,,14600,447407
+2024-05-05,Receipt INV-1108,Anand Uniforms,Customer receipt,TXN3700159,,12380,459787
+2024-05-05,Showroom rent,Showroom rent,Rent,TXN3700160,62002,,397785
+2024-05-07,Receipt INV-1136,Walk-in customers,Customer receipt,TXN3700161,,30460,428245
+2024-05-09,Receipt INV-1114,Utsav Event Planners,Customer receipt,TXN3700162,,10390,438635
+2024-05-09,Receipt INV-1138,Walk-in customers,Customer receipt,TXN3700163,,21940,460575
+2024-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700164,122269,,338306
+2024-05-10,Receipt INV-1140,Walk-in customers,Customer receipt,TXN3700165,,26260,364566
+2024-05-12,Electricity,Electricity,Utilities,TXN3700166,11132,,353434
+2024-05-12,Receipt INV-1143,Walk-in customers,Customer receipt,TXN3700167,,25900,379334
+2024-05-14,Receipt INV-1127,Riya Resellers,Customer receipt,TXN3700168,,8280,387614
+2024-05-15,Receipt INV-1107,Riya Resellers,Customer receipt,TXN3700169,,12630,400244
+2024-05-16,Advertising,Advertising,Marketing,TXN3700170,14390,,385854
+2024-05-16,Receipt INV-1123,Utsav Event Planners,Customer receipt,TXN3700171,,11720,397574
+2024-05-16,Receipt INV-1145,Walk-in customers,Customer receipt,TXN3700172,,26230,423804
+2024-05-16,Receipt INV-1146,Walk-in customers,Customer receipt,TXN3700173,,30110,453914
+2024-05-17,Receipt INV-1120,Utsav Event Planners,Customer receipt,TXN3700174,,7340,461254
+2024-05-17,Receipt INV-1147,Walk-in customers,Customer receipt,TXN3700175,,28920,490174
+2024-05-19,Receipt INV-1149,Walk-in customers,Customer receipt,TXN3700176,,16720,506894
+2024-05-23,Receipt INV-1112,Utsav Event Planners,Customer receipt,TXN3700177,,9190,516084
+2024-05-25,Material purchase,Bharat Supplies,Materials,TXN3700178,100039,,416045
+2024-05-26,Receipt INV-1151,Walk-in customers,Customer receipt,TXN3700179,,16220,432265
+2024-05-27,Receipt INV-1142,Riya Resellers,Customer receipt,TXN3700180,,6880,439145
+2024-05-27,Receipt INV-1153,Walk-in customers,Customer receipt,TXN3700181,,29870,469015
+2024-05-28,Owner drawings and tax,Proprietor,Drawings,TXN3700182,28600,,440415
+2024-05-30,Receipt INV-1129,Riya Resellers,Customer receipt,TXN3700183,,10260,450675
+2024-06-01,Receipt INV-1157,Walk-in customers,Customer receipt,TXN3700184,,15410,466085
+2024-06-01,Staff salaries,Staff salaries,Salaries,TXN3700185,59253,,406832
+2024-06-02,Receipt INV-1132,Utsav Event Planners,Customer receipt,TXN3700186,,9320,416152
+2024-06-05,Showroom rent,Showroom rent,Rent,TXN3700187,62995,,353157
+2024-06-06,Receipt INV-1137,Anand Uniforms,Customer receipt,TXN3700188,,10420,363577
+2024-06-09,Receipt INV-1152,Riya Resellers,Customer receipt,TXN3700189,,4100,367677
+2024-06-09,Receipt INV-1162,Walk-in customers,Customer receipt,TXN3700190,,17500,385177
+2024-06-09,Receipt INV-1163,Walk-in customers,Customer receipt,TXN3700191,,19450,404627
+2024-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700192,82300,,322327
+2024-06-10,Receipt INV-1164,Walk-in customers,Customer receipt,TXN3700193,,19340,341667
+2024-06-11,Receipt INV-1134,Anand Uniforms,Customer receipt,TXN3700194,,8370,350037
+2024-06-12,Electricity,Electricity,Utilities,TXN3700195,11209,,338828
+2024-06-14,Receipt INV-1167,Walk-in customers,Customer receipt,TXN3700196,,8920,347748
+2024-06-14,Receipt INV-1168,Walk-in customers,Customer receipt,TXN3700197,,13640,361388
+2024-06-14,Receipt INV-1169,Walk-in customers,Customer receipt,TXN3700198,,11630,373018
+2024-06-16,Advertising,Advertising,Marketing,TXN3700199,14048,,358970
+2024-06-17,Receipt INV-1135,Riya Resellers,Customer receipt,TXN3700200,,4980,363950
+2024-06-19,Receipt INV-1133,Riya Resellers,Customer receipt,TXN3700201,,5370,369320
+2024-06-19,Receipt INV-1159,Riya Resellers,Customer receipt,TXN3700202,,12680,382000
+2024-06-20,Receipt INV-1141,Riya Resellers,Customer receipt,TXN3700203,,5530,387530
+2024-06-21,Receipt INV-1139,Riya Resellers,Customer receipt,TXN3700204,,3370,390900
+2024-06-22,Receipt INV-1154,Utsav Event Planners,Customer receipt,TXN3700205,,13410,404310
+2024-06-22,Receipt INV-1173,Walk-in customers,Customer receipt,TXN3700206,,17480,421790
+2024-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700207,67336,,354454
+2024-06-25,Receipt INV-1177,Walk-in customers,Customer receipt,TXN3700208,,13650,368104
+2024-06-25,Receipt INV-1178,Walk-in customers,Customer receipt,TXN3700209,,17080,385184
+2024-06-26,Receipt INV-1156,Anand Uniforms,Customer receipt,TXN3700210,,6090,391274
+2024-06-28,Owner drawings and tax,Proprietor,Drawings,TXN3700211,19500,,371774
+2024-06-28,Receipt INV-1144,Utsav Event Planners,Customer receipt,TXN3700212,,11670,383444
+2024-06-28,Receipt INV-1166,Riya Resellers,Customer receipt,TXN3700213,,9650,393094
+2024-06-29,Receipt INV-1180,Walk-in customers,Customer receipt,TXN3700214,,16550,409644
+2024-06-30,Receipt INV-1181,Walk-in customers,Customer receipt,TXN3700215,,11870,421514
+2024-07-01,Receipt INV-1183,Walk-in customers,Customer receipt,TXN3700216,,12500,434014
+2024-07-01,Staff salaries,Staff salaries,Salaries,TXN3700217,58308,,375706
+2024-07-02,Receipt INV-1148,Riya Resellers,Customer receipt,TXN3700218,,5060,380766
+2024-07-05,Showroom rent,Showroom rent,Rent,TXN3700219,62822,,317944
+2024-07-06,Receipt INV-1150,Utsav Event Planners,Customer receipt,TXN3700220,,9650,327594
+2024-07-09,Receipt INV-1155,Riya Resellers,Customer receipt,TXN3700221,,3240,330834
+2024-07-09,Receipt INV-1187,Walk-in customers,Customer receipt,TXN3700222,,9390,340224
+2024-07-09,Receipt INV-1189,Walk-in customers,Customer receipt,TXN3700223,,6960,347184
+2024-07-10,Material purchase,Bharat Supplies,Materials,TXN3700224,76244,,270940
+2024-07-10,Receipt INV-1165,Utsav Event Planners,Customer receipt,TXN3700225,,7880,278820
+2024-07-11,Receipt INV-1158,Utsav Event Planners,Customer receipt,TXN3700226,,4520,283340
+2024-07-11,Receipt INV-1190,Walk-in customers,Customer receipt,TXN3700227,,5720,289060
+2024-07-12,Electricity,Electricity,Utilities,TXN3700228,11417,,277643
+2024-07-12,Receipt INV-1172,Utsav Event Planners,Customer receipt,TXN3700229,,4620,282263
+2024-07-13,Receipt INV-1191,Walk-in customers,Customer receipt,TXN3700230,,8470,290733
+2024-07-13,Receipt INV-1192,Walk-in customers,Customer receipt,TXN3700231,,6730,297463
+2024-07-14,Receipt INV-1171,Anand Uniforms,Customer receipt,TXN3700232,,3320,300783
+2024-07-14,Receipt INV-1193,Walk-in customers,Customer receipt,TXN3700233,,11320,312103
+2024-07-15,Receipt INV-1170,Anand Uniforms,Customer receipt,TXN3700234,,3050,315153
+2024-07-16,Advertising,Advertising,Marketing,TXN3700235,14550,,300603
+2024-07-16,Receipt INV-1175,Utsav Event Planners,Customer receipt,TXN3700236,,3640,304243
+2024-07-16,Receipt INV-1194,Walk-in customers,Customer receipt,TXN3700237,,7630,311873
+2024-07-18,Receipt INV-1195,Walk-in customers,Customer receipt,TXN3700238,,9880,321753
+2024-07-19,Receipt INV-1174,Anand Uniforms,Customer receipt,TXN3700239,,3460,325213
+2024-07-19,Receipt INV-1196,Walk-in customers,Customer receipt,TXN3700240,,12290,337503
+2024-07-19,Receipt INV-1198,Walk-in customers,Customer receipt,TXN3700241,,11410,348913
+2024-07-20,Receipt INV-1160,Anand Uniforms,Customer receipt,TXN3700242,,3920,352833
+2024-07-20,Receipt INV-1161,Utsav Event Planners,Customer receipt,TXN3700243,,7770,360603
+2024-07-22,Receipt INV-1179,Anand Uniforms,Customer receipt,TXN3700244,,3680,364283
+2024-07-23,Receipt INV-1182,Anand Uniforms,Customer receipt,TXN3700245,,2940,367223
+2024-07-24,Receipt INV-1185,Riya Resellers,Customer receipt,TXN3700246,,18580,385803
+2024-07-24,Receipt INV-1200,Walk-in customers,Customer receipt,TXN3700247,,12000,397803
+2024-07-24,Receipt INV-1201,Walk-in customers,Customer receipt,TXN3700248,,12420,410223
+2024-07-25,Material purchase,Bharat Supplies,Materials,TXN3700249,62381,,347842
+2024-07-27,Receipt INV-1203,Walk-in customers,Customer receipt,TXN3700250,,10680,358522
+2024-07-27,Receipt INV-1204,Walk-in customers,Customer receipt,TXN3700251,,9480,368002
+2024-07-28,Owner drawings and tax,Proprietor,Drawings,TXN3700252,18500,,349502
+2024-07-28,Receipt INV-1205,Walk-in customers,Customer receipt,TXN3700253,,8120,357622
+2024-07-30,Receipt INV-1207,Walk-in customers,Customer receipt,TXN3700254,,11110,368732
+2024-07-30,Receipt INV-1208,Walk-in customers,Customer receipt,TXN3700255,,8160,376892
+2024-08-01,Receipt INV-1209,Walk-in customers,Customer receipt,TXN3700256,,18870,395762
+2024-08-01,Staff salaries,Staff salaries,Salaries,TXN3700257,59985,,335777
+2024-08-02,Receipt INV-1213,Walk-in customers,Customer receipt,TXN3700258,,17220,352997
+2024-08-03,Receipt INV-1214,Walk-in customers,Customer receipt,TXN3700259,,15740,368737
+2024-08-04,Receipt INV-1176,Utsav Event Planners,Customer receipt,TXN3700260,,6930,375667
+2024-08-04,Receipt INV-1186,Anand Uniforms,Customer receipt,TXN3700261,,3550,379217
+2024-08-04,Receipt INV-1216,Walk-in customers,Customer receipt,TXN3700262,,9440,388657
+2024-08-05,Receipt INV-1217,Walk-in customers,Customer receipt,TXN3700263,,19560,408217
+2024-08-05,Receipt INV-1218,Walk-in customers,Customer receipt,TXN3700264,,17760,425977
+2024-08-05,Showroom rent,Showroom rent,Rent,TXN3700265,62551,,363426
+2024-08-06,Receipt INV-1219,Walk-in customers,Customer receipt,TXN3700266,,11370,374796
+2024-08-06,Receipt INV-1220,Walk-in customers,Customer receipt,TXN3700267,,10580,385376
+2024-08-08,Receipt INV-1222,Walk-in customers,Customer receipt,TXN3700268,,12120,397496
+2024-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700269,113788,,283708
+2024-08-12,Electricity,Electricity,Utilities,TXN3700270,11179,,272529
+2024-08-12,Receipt INV-1184,Utsav Event Planners,Customer receipt,TXN3700271,,9730,282259
+2024-08-13,Receipt INV-1188,Utsav Event Planners,Customer receipt,TXN3700272,,14000,296259
+2024-08-13,Receipt INV-1224,Walk-in customers,Customer receipt,TXN3700273,,17240,313499
+2024-08-15,Receipt INV-1197,Anand Uniforms,Customer receipt,TXN3700274,,4340,317839
+2024-08-15,Receipt INV-1225,Walk-in customers,Customer receipt,TXN3700275,,17320,335159
+2024-08-16,Advertising,Advertising,Marketing,TXN3700276,14053,,321106
+2024-08-19,Receipt INV-1227,Walk-in customers,Customer receipt,TXN3700277,,9990,331096
+2024-08-21,Receipt INV-1228,Walk-in customers,Customer receipt,TXN3700278,,15820,346916
+2024-08-23,Receipt INV-1229,Walk-in customers,Customer receipt,TXN3700279,,10250,357166
+2024-08-24,Receipt INV-1202,Utsav Event Planners,Customer receipt,TXN3700280,,7960,365126
+2024-08-24,Receipt INV-1212,Anand Uniforms,Customer receipt,TXN3700281,,6540,371666
+2024-08-25,Material purchase,Bharat Supplies,Materials,TXN3700282,93100,,278566
+2024-08-26,Receipt INV-1206,Anand Uniforms,Customer receipt,TXN3700283,,4770,283336
+2024-08-26,Receipt INV-1230,Walk-in customers,Customer receipt,TXN3700284,,8500,291836
+2024-08-27,Receipt INV-1232,Walk-in customers,Customer receipt,TXN3700285,,17180,309016
+2024-08-27,Receipt INV-1233,Walk-in customers,Customer receipt,TXN3700286,,11400,320416
+2024-08-28,Owner drawings and tax,Proprietor,Drawings,TXN3700287,26100,,294316
+2024-08-28,Receipt INV-1215,Utsav Event Planners,Customer receipt,TXN3700288,,11050,305366
+2024-08-30,Receipt INV-1234,Walk-in customers,Customer receipt,TXN3700289,,10330,315696
+2024-08-31,Receipt INV-1221,Anand Uniforms,Customer receipt,TXN3700290,,5650,321346
+2024-09-01,Staff salaries,Staff salaries,Salaries,TXN3700291,60342,,261004
+2024-09-02,Receipt INV-1235,Walk-in customers,Customer receipt,TXN3700292,,16990,277994
+2024-09-05,Receipt INV-1239,Walk-in customers,Customer receipt,TXN3700293,,13780,291774
+2024-09-05,Showroom rent,Showroom rent,Rent,TXN3700294,63907,,227867
+2024-09-06,Receipt INV-1240,Walk-in customers,Customer receipt,TXN3700295,,23880,251747
+2024-09-07,Receipt INV-1199,Riya Resellers,Customer receipt,TXN3700296,,9220,260967
+2024-09-08,Receipt INV-1211,Riya Resellers,Customer receipt,TXN3700297,,13350,274317
+2024-09-08,Receipt INV-1223,Utsav Event Planners,Customer receipt,TXN3700298,,22570,296887
+2024-09-08,Receipt INV-1241,Walk-in customers,Customer receipt,TXN3700299,,20000,316887
+2024-09-10,Material purchase,Bharat Supplies,Materials,TXN3700300,132590,,184297
+2024-09-12,Electricity,Electricity,Utilities,TXN3700301,11354,,172943
+2024-09-12,Receipt INV-1242,Walk-in customers,Customer receipt,TXN3700302,,14470,187413
+2024-09-12,Receipt INV-1243,Walk-in customers,Customer receipt,TXN3700303,,13630,201043
+2024-09-16,Advertising,Advertising,Marketing,TXN3700304,14209,,186834
+2024-09-16,Receipt INV-1210,Utsav Event Planners,Customer receipt,TXN3700305,,12510,199344
+2024-09-17,Receipt INV-1248,Walk-in customers,Customer receipt,TXN3700306,,12190,211534
+2024-09-19,Receipt INV-1231,Anand Uniforms,Customer receipt,TXN3700307,,5960,217494
+2024-09-19,Receipt INV-1250,Walk-in customers,Customer receipt,TXN3700308,,26620,244114
+2024-09-20,Receipt INV-1226,Riya Resellers,Customer receipt,TXN3700309,,19290,263404
+2024-09-22,Receipt INV-1251,Walk-in customers,Customer receipt,TXN3700310,,24070,287474
+2024-09-23,Receipt INV-1252,Walk-in customers,Customer receipt,TXN3700311,,23000,310474
+2024-09-24,Receipt INV-1253,Walk-in customers,Customer receipt,TXN3700312,,18250,328724
+2024-09-25,Material purchase,Bharat Supplies,Materials,TXN3700313,108482,,220242
+2024-09-27,Receipt INV-1255,Walk-in customers,Customer receipt,TXN3700314,,21760,242002
+2024-09-27,Receipt INV-1256,Walk-in customers,Customer receipt,TXN3700315,,11960,253962
+2024-09-28,Owner drawings and tax,Proprietor,Drawings,TXN3700316,32100,,221862
+2024-09-28,Receipt INV-1258,Walk-in customers,Customer receipt,TXN3700317,,14490,236352
+2024-09-30,Receipt INV-1259,Walk-in customers,Customer receipt,TXN3700318,,25750,262102
+2024-09-30,Receipt INV-1260,Walk-in customers,Customer receipt,TXN3700319,,26350,288452
+2024-10-01,Receipt INV-1261,Walk-in customers,Customer receipt,TXN3700320,,24980,313432
+2024-10-01,Staff salaries,Staff salaries,Salaries,TXN3700321,60725,,252707
+2024-10-04,Receipt INV-1244,Utsav Event Planners,Customer receipt,TXN3700322,,13710,266417
+2024-10-05,Receipt INV-1238,Anand Uniforms,Customer receipt,TXN3700323,,5890,272307
+2024-10-05,Showroom rent,Showroom rent,Rent,TXN3700324,64160,,208147
+2024-10-06,Receipt INV-1245,Anand Uniforms,Customer receipt,TXN3700325,,5200,213347
+2024-10-06,Receipt INV-1265,Walk-in customers,Customer receipt,TXN3700326,,20890,234237
+2024-10-09,Receipt INV-1266,Walk-in customers,Customer receipt,TXN3700327,,35300,269537
+2024-10-10,Material purchase,Bharat Supplies,Materials,TXN3700328,218710,,50827
+2024-10-10,Receipt INV-1267,Walk-in customers,Customer receipt,TXN3700329,,20550,71377
+2024-10-10,Receipt INV-1268,Walk-in customers,Customer receipt,TXN3700330,,33230,104607
+2024-10-11,Receipt INV-1269,Walk-in customers,Customer receipt,TXN3700331,,29080,133687
+2024-10-12,Electricity,Electricity,Utilities,TXN3700332,11493,,122194
+2024-10-12,Receipt INV-1270,Walk-in customers,Customer receipt,TXN3700333,,35460,157654
+2024-10-13,Receipt INV-1271,Walk-in customers,Customer receipt,TXN3700334,,34560,192214
+2024-10-13,Receipt INV-1272,Walk-in customers,Customer receipt,TXN3700335,,30160,222374
+2024-10-14,Receipt INV-1273,Walk-in customers,Customer receipt,TXN3700336,,15720,238094
+2024-10-15,Receipt INV-1237,Riya Resellers,Customer receipt,TXN3700337,,19490,257584
+2024-10-15,Receipt INV-1257,Riya Resellers,Customer receipt,TXN3700338,,13940,271524
+2024-10-16,Advertising,Advertising,Marketing,TXN3700339,14154,,257370
+2024-10-16,Receipt INV-1249,Anand Uniforms,Customer receipt,TXN3700340,,6820,264190
+2024-10-17,Receipt INV-1247,Anand Uniforms,Customer receipt,TXN3700341,,6000,270190
+2024-10-17,Receipt INV-1276,Walk-in customers,Customer receipt,TXN3700342,,21290,291480
+2024-10-18,Receipt INV-1236,Utsav Event Planners,Customer receipt,TXN3700343,,13620,305100
+2024-10-19,Receipt INV-1254,Utsav Event Planners,Customer receipt,TXN3700344,,16600,321700
+2024-10-20,Receipt INV-1263,Riya Resellers,Customer receipt,TXN3700345,,24920,346620
+2024-10-22,Receipt INV-1278,Walk-in customers,Customer receipt,TXN3700346,,25740,372360
+2024-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700347,178945,,193415
+2024-10-25,Receipt INV-1246,Riya Resellers,Customer receipt,TXN3700348,,19510,212925
+2024-10-25,Receipt INV-1280,Walk-in customers,Customer receipt,TXN3700349,,19830,232755
+2024-10-25,Receipt INV-1281,Walk-in customers,Customer receipt,TXN3700350,,34390,267145
+2024-10-26,Receipt INV-1282,Walk-in customers,Customer receipt,TXN3700351,,24710,291855
+2024-10-28,Owner drawings and tax,Proprietor,Drawings,TXN3700352,51300,,240555
+2024-10-28,Receipt INV-1283,Walk-in customers,Customer receipt,TXN3700353,,26010,266565
+2024-10-30,Receipt INV-1262,Utsav Event Planners,Customer receipt,TXN3700354,,19640,286205
+2024-10-30,Receipt INV-1284,Walk-in customers,Customer receipt,TXN3700355,,22630,308835
+2024-10-31,Receipt INV-1285,Walk-in customers,Customer receipt,TXN3700356,,32730,341565
+2024-11-01,Staff salaries,Staff salaries,Salaries,TXN3700357,58847,,282718
+2024-11-02,Receipt INV-1287,Walk-in customers,Customer receipt,TXN3700358,,46380,329098
+2024-11-03,Receipt INV-1264,Anand Uniforms,Customer receipt,TXN3700359,,31520,360618
+2024-11-05,Showroom rent,Showroom rent,Rent,TXN3700360,65240,,295378
+2024-11-08,Receipt INV-1275,Utsav Event Planners,Customer receipt,TXN3700361,,21790,317168
+2024-11-08,Receipt INV-1291,Walk-in customers,Customer receipt,TXN3700362,,40930,358098
+2024-11-08,Receipt INV-1292,Walk-in customers,Customer receipt,TXN3700363,,53960,412058
+2024-11-09,Receipt INV-1293,Walk-in customers,Customer receipt,TXN3700364,,51900,463958
+2024-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700365,250094,,213864
+2024-11-11,Receipt INV-1274,Utsav Event Planners,Customer receipt,TXN3700366,,18830,232694
+2024-11-12,Electricity,Electricity,Utilities,TXN3700367,11552,,221142
+2024-11-16,Advertising,Advertising,Marketing,TXN3700368,14521,,206621
+2024-11-16,Receipt INV-1297,Walk-in customers,Customer receipt,TXN3700369,,44370,250991
+2024-11-16,Receipt INV-1298,Walk-in customers,Customer receipt,TXN3700370,,51280,302271
+2024-11-18,Receipt INV-1286,Riya Resellers,Customer receipt,TXN3700371,,31270,333541
+2024-11-19,Receipt INV-1279,Anand Uniforms,Customer receipt,TXN3700372,,15930,349471
+2024-11-19,Receipt INV-1301,Walk-in customers,Customer receipt,TXN3700373,,55650,405121
+2024-11-20,Receipt INV-1302,Walk-in customers,Customer receipt,TXN3700374,,56600,461721
+2024-11-22,Receipt INV-1304,Walk-in customers,Customer receipt,TXN3700375,,30630,492351
+2024-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700376,204623,,287728
+2024-11-26,Receipt INV-1294,Riya Resellers,Customer receipt,TXN3700377,,10320,298048
+2024-11-27,Receipt INV-1290,Anand Uniforms,Customer receipt,TXN3700378,,45320,343368
+2024-11-28,Owner drawings and tax,Proprietor,Drawings,TXN3700379,57800,,285568
+2024-11-28,Receipt INV-1310,Walk-in customers,Customer receipt,TXN3700380,,60050,345618
+2024-11-29,Receipt INV-1277,Utsav Event Planners,Customer receipt,TXN3700381,,32870,378488
+2024-11-29,Receipt INV-1311,Walk-in customers,Customer receipt,TXN3700382,,37640,416128
+2024-12-01,Staff salaries,Staff salaries,Salaries,TXN3700383,60511,,355617
+2024-12-03,Receipt INV-1313,Walk-in customers,Customer receipt,TXN3700384,,25340,380957
+2024-12-05,Receipt INV-1305,Riya Resellers,Customer receipt,TXN3700385,,12980,393937
+2024-12-05,Showroom rent,Showroom rent,Rent,TXN3700386,65139,,328798
+2024-12-06,Receipt INV-1317,Walk-in customers,Customer receipt,TXN3700387,,27960,356758
+2024-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700388,208236,,148522
+2024-12-10,Receipt INV-1320,Walk-in customers,Customer receipt,TXN3700389,,25830,174352
+2024-12-11,Receipt INV-1322,Walk-in customers,Customer receipt,TXN3700390,,21390,195742
+2024-12-11,Receipt INV-1323,Walk-in customers,Customer receipt,TXN3700391,,32120,227862
+2024-12-12,Electricity,Electricity,Utilities,TXN3700392,11614,,216248
+2024-12-13,Receipt INV-1312,Riya Resellers,Customer receipt,TXN3700393,,6140,222388
+2024-12-13,Receipt INV-1324,Walk-in customers,Customer receipt,TXN3700394,,33230,255618
+2024-12-14,Receipt INV-1299,Utsav Event Planners,Customer receipt,TXN3700395,,23460,279078
+2024-12-14,Receipt INV-1325,Walk-in customers,Customer receipt,TXN3700396,,30200,309278
+2024-12-16,Advertising,Advertising,Marketing,TXN3700397,14426,,294852
+2024-12-16,Receipt INV-1326,Walk-in customers,Customer receipt,TXN3700398,,30030,324882
+2024-12-16,Receipt INV-1327,Walk-in customers,Customer receipt,TXN3700399,,28670,353552
+2024-12-17,Receipt INV-1307,Utsav Event Planners,Customer receipt,TXN3700400,,29460,383012
+2024-12-17,Receipt INV-1328,Walk-in customers,Customer receipt,TXN3700401,,16350,399362
+2024-12-18,Receipt INV-1300,Utsav Event Planners,Customer receipt,TXN3700402,,16680,416042
+2024-12-20,Receipt INV-1288,Utsav Event Planners,Customer receipt,TXN3700403,,15910,431952
+2024-12-20,Receipt INV-1308,Utsav Event Planners,Customer receipt,TXN3700404,,29560,461512
+2024-12-21,Receipt INV-1295,Riya Resellers,Customer receipt,TXN3700405,,7400,468912
+2024-12-21,Receipt INV-1296,Riya Resellers,Customer receipt,TXN3700406,,7800,476712
+2024-12-22,Receipt INV-1289,Riya Resellers,Customer receipt,TXN3700407,,10470,487182
+2024-12-23,Receipt INV-1330,Walk-in customers,Customer receipt,TXN3700408,,28560,515742
+2024-12-23,Receipt INV-1331,Walk-in customers,Customer receipt,TXN3700409,,20910,536652
+2024-12-24,Receipt INV-1306,Riya Resellers,Customer receipt,TXN3700410,,11660,548312
+2024-12-24,Receipt INV-1332,Walk-in customers,Customer receipt,TXN3700411,,29880,578192
+2024-12-25,Material purchase,Bharat Supplies,Materials,TXN3700412,170374,,407818
+2024-12-26,Receipt INV-1335,Walk-in customers,Customer receipt,TXN3700413,,21550,429368
+2024-12-28,Owner drawings and tax,Proprietor,Drawings,TXN3700414,49000,,380368
+2024-12-28,Receipt INV-1303,Riya Resellers,Customer receipt,TXN3700415,,7150,387518
+2024-12-28,Receipt INV-1336,Walk-in customers,Customer receipt,TXN3700416,,26880,414398
+2024-12-29,Receipt INV-1316,Anand Uniforms,Customer receipt,TXN3700417,,16990,431388
+2024-12-29,Receipt INV-1337,Walk-in customers,Customer receipt,TXN3700418,,26650,458038
+2024-12-31,Receipt INV-1309,Riya Resellers,Customer receipt,TXN3700419,,7040,465078
+2024-12-31,Receipt INV-1338,Walk-in customers,Customer receipt,TXN3700420,,20270,485348
+2025-01-01,Staff salaries,Staff salaries,Salaries,TXN3700421,59238,,426110
+2025-01-02,Receipt INV-1321,Anand Uniforms,Customer receipt,TXN3700422,,11120,437230
+2025-01-02,Receipt INV-1339,Walk-in customers,Customer receipt,TXN3700423,,18950,456180
+2025-01-03,Receipt INV-1314,Utsav Event Planners,Customer receipt,TXN3700424,,20370,476550
+2025-01-05,Showroom rent,Showroom rent,Rent,TXN3700425,63324,,413226
+2025-01-07,Receipt INV-1343,Walk-in customers,Customer receipt,TXN3700426,,26500,439726
+2025-01-08,Receipt INV-1329,Utsav Event Planners,Customer receipt,TXN3700427,,17780,457506
+2025-01-08,Receipt INV-1344,Walk-in customers,Customer receipt,TXN3700428,,15160,472666
+2025-01-09,Receipt INV-1315,Riya Resellers,Customer receipt,TXN3700429,,32430,505096
+2025-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700430,160173,,344923
+2025-01-11,Receipt INV-1346,Walk-in customers,Customer receipt,TXN3700431,,26880,371803
+2025-01-11,Receipt INV-1347,Walk-in customers,Customer receipt,TXN3700432,,33770,405573
+2025-01-11,Receipt INV-1349,Walk-in customers,Customer receipt,TXN3700433,,24530,430103
+2025-01-12,Electricity,Electricity,Utilities,TXN3700434,11378,,418725
+2025-01-12,Receipt INV-1350,Walk-in customers,Customer receipt,TXN3700435,,29400,448125
+2025-01-14,Receipt INV-1352,Walk-in customers,Customer receipt,TXN3700436,,24290,472415
+2025-01-16,Advertising,Advertising,Marketing,TXN3700437,14776,,457639
+2025-01-16,Receipt INV-1334,Utsav Event Planners,Customer receipt,TXN3700438,,27270,484909
+2025-01-16,Receipt INV-1353,Walk-in customers,Customer receipt,TXN3700439,,26690,511599
+2025-01-16,Receipt INV-1355,Walk-in customers,Customer receipt,TXN3700440,,27110,538709
+2025-01-17,Receipt INV-1318,Riya Resellers,Customer receipt,TXN3700441,,35760,574469
+2025-01-17,Receipt INV-1319,Anand Uniforms,Customer receipt,TXN3700442,,20050,594519
+2025-01-20,Receipt INV-1358,Walk-in customers,Customer receipt,TXN3700443,,34230,628749
+2025-01-24,Receipt INV-1360,Walk-in customers,Customer receipt,TXN3700444,,15540,644289
+2025-01-24,Receipt INV-1361,Walk-in customers,Customer receipt,TXN3700445,,26730,671019
+2025-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700446,131051,,539968
+2025-01-26,Receipt INV-1362,Walk-in customers,Customer receipt,TXN3700447,,18460,558428
+2025-01-28,Owner drawings and tax,Proprietor,Drawings,TXN3700448,37700,,520728
+2025-02-01,Staff salaries,Staff salaries,Salaries,TXN3700449,60240,,460488
+2025-02-02,Receipt INV-1365,Walk-in customers,Customer receipt,TXN3700450,,26790,487278
+2025-02-03,Receipt INV-1333,Utsav Event Planners,Customer receipt,TXN3700451,,25150,512428
+2025-02-04,Receipt INV-1342,Anand Uniforms,Customer receipt,TXN3700452,,9370,521798
+2025-02-04,Receipt INV-1348,Anand Uniforms,Customer receipt,TXN3700453,,8040,529838
+2025-02-05,Receipt INV-1369,Walk-in customers,Customer receipt,TXN3700454,,29640,559478
+2025-02-05,Showroom rent,Showroom rent,Rent,TXN3700455,65157,,494321
+2025-02-06,Receipt INV-1359,Riya Resellers,Customer receipt,TXN3700456,,12260,506581
+2025-02-07,Receipt INV-1345,Utsav Event Planners,Customer receipt,TXN3700457,,29860,536441
+2025-02-07,Receipt INV-1354,Anand Uniforms,Customer receipt,TXN3700458,,4780,541221
+2025-02-07,Receipt INV-1370,Walk-in customers,Customer receipt,TXN3700459,,21870,563091
+2025-02-08,Receipt INV-1371,Walk-in customers,Customer receipt,TXN3700460,,15580,578671
+2025-02-10,Material purchase,Bharat Supplies,Materials,TXN3700461,172535,,406136
+2025-02-10,Receipt INV-1351,Utsav Event Planners,Customer receipt,TXN3700462,,15810,421946
+2025-02-10,Receipt INV-1375,Walk-in customers,Customer receipt,TXN3700463,,33190,455136
+2025-02-12,Electricity,Electricity,Utilities,TXN3700464,11411,,443725
+2025-02-12,Receipt INV-1341,Riya Resellers,Customer receipt,TXN3700465,,8920,452645
+2025-02-12,Receipt INV-1356,Anand Uniforms,Customer receipt,TXN3700466,,9760,462405
+2025-02-13,Receipt INV-1377,Walk-in customers,Customer receipt,TXN3700467,,21620,484025
+2025-02-14,Receipt INV-1378,Walk-in customers,Customer receipt,TXN3700468,,27250,511275
+2025-02-15,Receipt INV-1364,Riya Resellers,Customer receipt,TXN3700469,,8960,520235
+2025-02-16,Advertising,Advertising,Marketing,TXN3700470,14345,,505890
+2025-02-16,Receipt INV-1379,Walk-in customers,Customer receipt,TXN3700471,,32630,538520
+2025-02-17,Receipt INV-1357,Anand Uniforms,Customer receipt,TXN3700472,,5940,544460
+2025-02-19,Receipt INV-1381,Walk-in customers,Customer receipt,TXN3700473,,25380,569840
+2025-02-19,Receipt INV-1382,Walk-in customers,Customer receipt,TXN3700474,,35150,604990
+2025-02-19,Receipt INV-1383,Walk-in customers,Customer receipt,TXN3700475,,21540,626530
+2025-02-20,Receipt INV-1340,Utsav Event Planners,Customer receipt,TXN3700476,,21900,648430
+2025-02-25,Material purchase,Bharat Supplies,Materials,TXN3700477,141165,,507265
+2025-02-27,Receipt INV-1388,Walk-in customers,Customer receipt,TXN3700478,,26390,533655
+2025-02-28,Owner drawings and tax,Proprietor,Drawings,TXN3700479,41100,,492555
+2025-02-28,Receipt INV-1368,Anand Uniforms,Customer receipt,TXN3700480,,8400,500955
+2025-02-28,Receipt INV-1389,Walk-in customers,Customer receipt,TXN3700481,,15240,516195
+2025-02-28,Receipt INV-1390,Walk-in customers,Customer receipt,TXN3700482,,27750,543945
+2025-03-01,Receipt INV-1391,Walk-in customers,Customer receipt,TXN3700483,,13830,557775
+2025-03-01,Staff salaries,Staff salaries,Salaries,TXN3700484,61287,,496488
+2025-03-05,Receipt INV-1395,Walk-in customers,Customer receipt,TXN3700485,,17530,514018
+2025-03-05,Showroom rent,Showroom rent,Rent,TXN3700486,65142,,448876
+2025-03-08,Receipt INV-1397,Walk-in customers,Customer receipt,TXN3700487,,15410,464286
+2025-03-08,Receipt INV-1398,Walk-in customers,Customer receipt,TXN3700488,,8920,473206
+2025-03-08,Receipt INV-1399,Walk-in customers,Customer receipt,TXN3700489,,19850,493056
+2025-03-09,Receipt INV-1400,Walk-in customers,Customer receipt,TXN3700490,,9780,502836
+2025-03-09,Receipt INV-1401,Walk-in customers,Customer receipt,TXN3700491,,15790,518626
+2025-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700492,112212,,406414
+2025-03-10,Receipt INV-1363,Riya Resellers,Customer receipt,TXN3700493,,18940,425354
+2025-03-10,Receipt INV-1380,Riya Resellers,Customer receipt,TXN3700494,,15240,440594
+2025-03-11,Receipt INV-1374,Anand Uniforms,Customer receipt,TXN3700495,,7530,448124
+2025-03-12,Electricity,Electricity,Utilities,TXN3700496,11491,,436633
+2025-03-12,Receipt INV-1367,Riya Resellers,Customer receipt,TXN3700497,,23660,460293
+2025-03-13,Receipt INV-1403,Walk-in customers,Customer receipt,TXN3700498,,16480,476773
+2025-03-13,Receipt INV-1404,Walk-in customers,Customer receipt,TXN3700499,,8880,485653
+2025-03-14,Receipt INV-1373,Utsav Event Planners,Customer receipt,TXN3700500,,22470,508123
+2025-03-14,Receipt INV-1384,Anand Uniforms,Customer receipt,TXN3700501,,6660,514783
+2025-03-14,Receipt INV-1405,Walk-in customers,Customer receipt,TXN3700502,,15890,530673
+2025-03-16,Advertising,Advertising,Marketing,TXN3700503,14381,,516292
+2025-03-16,Receipt INV-1406,Walk-in customers,Customer receipt,TXN3700504,,11820,528112
+2025-03-16,Receipt INV-1407,Walk-in customers,Customer receipt,TXN3700505,,9040,537152
+2025-03-16,Receipt INV-1408,Walk-in customers,Customer receipt,TXN3700506,,14390,551542
+2025-03-17,Receipt INV-1366,Utsav Event Planners,Customer receipt,TXN3700507,,19740,571282
+2025-03-17,Receipt INV-1372,Anand Uniforms,Customer receipt,TXN3700508,,9120,580402
+2025-03-20,Receipt INV-1410,Walk-in customers,Customer receipt,TXN3700509,,16320,596722
+2025-03-21,Receipt INV-1386,Anand Uniforms,Customer receipt,TXN3700510,,10090,606812
+2025-03-23,Receipt INV-1392,Utsav Event Planners,Customer receipt,TXN3700511,,12140,618952
+2025-03-23,Receipt INV-1411,Walk-in customers,Customer receipt,TXN3700512,,11560,630512
+2025-03-24,Receipt INV-1412,Walk-in customers,Customer receipt,TXN3700513,,18960,649472
+2025-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700514,91809,,557663
+2025-03-27,Receipt INV-1376,Utsav Event Planners,Customer receipt,TXN3700515,,18730,576393
+2025-03-28,Owner drawings and tax,Proprietor,Drawings,TXN3700516,27300,,549093
+2025-03-28,Receipt INV-1415,Walk-in customers,Customer receipt,TXN3700517,,11450,560543
+2025-03-29,Receipt INV-1416,Walk-in customers,Customer receipt,TXN3700518,,14480,575023
+2025-04-01,Staff salaries,Staff salaries,Salaries,TXN3700519,61166,,513857
+2025-04-02,Receipt INV-1394,Anand Uniforms,Customer receipt,TXN3700520,,11820,525677
+2025-04-02,Receipt INV-1396,Utsav Event Planners,Customer receipt,TXN3700521,,20460,546137
+2025-04-02,Receipt INV-1417,Walk-in customers,Customer receipt,TXN3700522,,8730,554867
+2025-04-05,Showroom rent,Showroom rent,Rent,TXN3700523,64601,,490266
+2025-04-08,Receipt INV-1421,Walk-in customers,Customer receipt,TXN3700524,,17490,507756
+2025-04-09,Receipt INV-1422,Walk-in customers,Customer receipt,TXN3700525,,19630,527386
+2025-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700526,110403,,416983
+2025-04-10,Receipt INV-1423,Walk-in customers,Customer receipt,TXN3700527,,19910,436893
+2025-04-10,Receipt INV-1424,Walk-in customers,Customer receipt,TXN3700528,,18380,455273
+2025-04-11,Receipt INV-1393,Riya Resellers,Customer receipt,TXN3700529,,8590,463863
+2025-04-12,Electricity,Electricity,Utilities,TXN3700530,11412,,452451
+2025-04-12,Receipt INV-1425,Walk-in customers,Customer receipt,TXN3700531,,11430,463881
+2025-04-14,Receipt INV-1429,Walk-in customers,Customer receipt,TXN3700532,,12180,476061
+2025-04-15,Receipt INV-1385,Utsav Event Planners,Customer receipt,TXN3700533,,24220,500281
+2025-04-16,Advertising,Advertising,Marketing,TXN3700534,14856,,485425
+2025-04-16,Receipt INV-1387,Riya Resellers,Customer receipt,TXN3700535,,21570,506995
+2025-04-16,Receipt INV-1409,Utsav Event Planners,Customer receipt,TXN3700536,,16560,523555
+2025-04-19,Receipt INV-1432,Walk-in customers,Customer receipt,TXN3700537,,9690,533245
+2025-04-19,Receipt INV-1433,Walk-in customers,Customer receipt,TXN3700538,,12590,545835
+2025-04-21,Receipt INV-1414,Anand Uniforms,Customer receipt,TXN3700539,,15050,560885
+2025-04-23,Receipt INV-1419,Riya Resellers,Customer receipt,TXN3700540,,14900,575785
+2025-04-23,Receipt INV-1434,Walk-in customers,Customer receipt,TXN3700541,,14160,589945
+2025-04-24,Receipt INV-1402,Riya Resellers,Customer receipt,TXN3700542,,18100,608045
+2025-04-24,Receipt INV-1435,Walk-in customers,Customer receipt,TXN3700543,,10870,618915
+2025-04-24,Receipt INV-1436,Walk-in customers,Customer receipt,TXN3700544,,19420,638335
+2025-04-25,Material purchase,Bharat Supplies,Materials,TXN3700545,90330,,548005
+2025-04-25,Receipt INV-1437,Walk-in customers,Customer receipt,TXN3700546,,14270,562275
+2025-04-26,Receipt INV-1418,Utsav Event Planners,Customer receipt,TXN3700547,,6730,569005
+2025-04-27,Receipt INV-1438,Walk-in customers,Customer receipt,TXN3700548,,15510,584515
+2025-04-27,Receipt INV-1439,Walk-in customers,Customer receipt,TXN3700549,,18460,602975
+2025-04-28,Owner drawings and tax,Proprietor,Drawings,TXN3700550,26800,,576175
+2025-04-28,Receipt INV-1413,Riya Resellers,Customer receipt,TXN3700551,,10440,586615
+2025-04-28,Receipt INV-1426,Riya Resellers,Customer receipt,TXN3700552,,18710,605325
+2025-04-28,Receipt INV-1441,Walk-in customers,Customer receipt,TXN3700553,,9450,614775
+2025-04-28,Receipt INV-1442,Walk-in customers,Customer receipt,TXN3700554,,19410,634185
+2025-05-01,Staff salaries,Staff salaries,Salaries,TXN3700555,60089,,574096
+2025-05-03,Receipt INV-1420,Anand Uniforms,Customer receipt,TXN3700556,,21400,595496
+2025-05-05,Showroom rent,Showroom rent,Rent,TXN3700557,65777,,529719
+2025-05-08,Receipt INV-1443,Walk-in customers,Customer receipt,TXN3700558,,15870,545589
+2025-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700559,123220,,422369
+2025-05-10,Receipt INV-1428,Utsav Event Planners,Customer receipt,TXN3700560,,10680,433049
+2025-05-11,Receipt INV-1448,Walk-in customers,Customer receipt,TXN3700561,,8900,441949
+2025-05-12,Electricity,Electricity,Utilities,TXN3700562,11427,,430522
+2025-05-14,Receipt INV-1449,Walk-in customers,Customer receipt,TXN3700563,,13710,444232
+2025-05-15,Receipt INV-1451,Walk-in customers,Customer receipt,TXN3700564,,15380,459612
+2025-05-16,Advertising,Advertising,Marketing,TXN3700565,14778,,444834
+2025-05-19,Receipt INV-1453,Walk-in customers,Customer receipt,TXN3700566,,15130,459964
+2025-05-21,Receipt INV-1427,Utsav Event Planners,Customer receipt,TXN3700567,,7710,467674
+2025-05-21,Receipt INV-1454,Walk-in customers,Customer receipt,TXN3700568,,17770,485444
+2025-05-23,Receipt INV-1455,Walk-in customers,Customer receipt,TXN3700569,,12370,497814
+2025-05-23,Receipt INV-1456,Walk-in customers,Customer receipt,TXN3700570,,8420,506234
+2025-05-23,Receipt INV-1457,Walk-in customers,Customer receipt,TXN3700571,,13220,519454
+2025-05-24,Receipt INV-1458,Walk-in customers,Customer receipt,TXN3700572,,8910,528364
+2025-05-24,Receipt INV-1459,Walk-in customers,Customer receipt,TXN3700573,,17110,545474
+2025-05-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700574,100817,,444657
+2025-05-25,Receipt INV-1460,Walk-in customers,Customer receipt,TXN3700575,,14310,458967
+2025-05-27,Receipt INV-1461,Walk-in customers,Customer receipt,TXN3700576,,15310,474277
+2025-05-27,Receipt INV-1462,Walk-in customers,Customer receipt,TXN3700577,,15100,489377
+2025-05-28,Owner drawings and tax,Proprietor,Drawings,TXN3700578,29200,,460177
+2025-05-28,Receipt INV-1430,Utsav Event Planners,Customer receipt,TXN3700579,,9350,469527
+2025-05-29,Receipt INV-1463,Walk-in customers,Customer receipt,TXN3700580,,16780,486307
+2025-05-30,Receipt INV-1465,Walk-in customers,Customer receipt,TXN3700581,,12620,498927
+2025-05-30,Receipt INV-1466,Walk-in customers,Customer receipt,TXN3700582,,19460,518387
+2025-05-30,Receipt INV-1467,Walk-in customers,Customer receipt,TXN3700583,,12570,530957
+2025-05-31,Receipt INV-1468,Walk-in customers,Customer receipt,TXN3700584,,11130,542087
+2025-06-01,Receipt INV-1444,Utsav Event Planners,Customer receipt,TXN3700585,,12110,554197
+2025-06-01,Receipt INV-1446,Anand Uniforms,Customer receipt,TXN3700586,,12640,566837
+2025-06-01,Receipt INV-1447,Utsav Event Planners,Customer receipt,TXN3700587,,18550,585387
+2025-06-01,Receipt INV-1469,Walk-in customers,Customer receipt,TXN3700588,,12880,598267
+2025-06-01,Staff salaries,Staff salaries,Salaries,TXN3700589,62252,,536015
+2025-06-04,Receipt INV-1440,Utsav Event Planners,Customer receipt,TXN3700590,,5120,541135
+2025-06-04,Receipt INV-1473,Walk-in customers,Customer receipt,TXN3700591,,7720,548855
+2025-06-04,Receipt INV-1474,Walk-in customers,Customer receipt,TXN3700592,,12080,560935
+2025-06-05,Showroom rent,Showroom rent,Rent,TXN3700593,65387,,495548
+2025-06-06,Receipt INV-1475,Walk-in customers,Customer receipt,TXN3700594,,11560,507108
+2025-06-07,Receipt INV-1445,Riya Resellers,Customer receipt,TXN3700595,,29160,536268
+2025-06-07,Receipt INV-1476,Walk-in customers,Customer receipt,TXN3700596,,14410,550678
+2025-06-08,Receipt INV-1477,Walk-in customers,Customer receipt,TXN3700597,,8560,559238
+2025-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700598,87438,,471800
+2025-06-10,Receipt INV-1479,Walk-in customers,Customer receipt,TXN3700599,,9310,481110
+2025-06-11,Receipt INV-1431,Utsav Event Planners,Customer receipt,TXN3700600,,10710,491820
+2025-06-12,Electricity,Electricity,Utilities,TXN3700601,11601,,480219
+2025-06-13,Receipt INV-1481,Walk-in customers,Customer receipt,TXN3700602,,14480,494699
+2025-06-13,Receipt INV-1482,Walk-in customers,Customer receipt,TXN3700603,,12990,507689
+2025-06-15,Receipt INV-1452,Utsav Event Planners,Customer receipt,TXN3700604,,17620,525309
+2025-06-15,Receipt INV-1484,Walk-in customers,Customer receipt,TXN3700605,,7420,532729
+2025-06-16,Advertising,Advertising,Marketing,TXN3700606,15038,,517691
+2025-06-16,Receipt INV-1450,Riya Resellers,Customer receipt,TXN3700607,,26660,544351
+2025-06-16,Receipt INV-1485,Walk-in customers,Customer receipt,TXN3700608,,7170,551521
+2025-06-16,Receipt INV-1486,Walk-in customers,Customer receipt,TXN3700609,,7300,558821
+2025-06-17,Receipt INV-1487,Walk-in customers,Customer receipt,TXN3700610,,12180,571001
+2025-06-17,Receipt INV-1488,Walk-in customers,Customer receipt,TXN3700611,,12890,583891
+2025-06-19,Receipt INV-1489,Walk-in customers,Customer receipt,TXN3700612,,8960,592851
+2025-06-23,Receipt INV-1471,Riya Resellers,Customer receipt,TXN3700613,,6660,599511
+2025-06-24,Receipt INV-1470,Utsav Event Planners,Customer receipt,TXN3700614,,39020,638531
+2025-06-25,Material purchase,Bharat Supplies,Materials,TXN3700615,71541,,566990
+2025-06-27,Receipt INV-1472,Anand Uniforms,Customer receipt,TXN3700616,,6110,573100
+2025-06-27,Receipt INV-1491,Walk-in customers,Customer receipt,TXN3700617,,7720,580820
+2025-06-27,Receipt INV-1492,Walk-in customers,Customer receipt,TXN3700618,,14120,594940
+2025-06-28,Owner drawings and tax,Proprietor,Drawings,TXN3700619,20700,,574240
+2025-06-30,Receipt INV-1494,Walk-in customers,Customer receipt,TXN3700620,,6960,581200
+2025-07-01,Receipt INV-1495,Walk-in customers,Customer receipt,TXN3700621,,10380,591580
+2025-07-01,Staff salaries,Staff salaries,Salaries,TXN3700622,60918,,530662
+2025-07-02,Receipt INV-1480,Riya Resellers,Customer receipt,TXN3700623,,8170,538832
+2025-07-05,Showroom rent,Showroom rent,Rent,TXN3700624,64848,,473984
+2025-07-06,Receipt INV-1478,Anand Uniforms,Customer receipt,TXN3700625,,4490,478474
+2025-07-06,Receipt INV-1501,Walk-in customers,Customer receipt,TXN3700626,,11260,489734
+2025-07-07,Receipt INV-1502,Walk-in customers,Customer receipt,TXN3700627,,10210,499944
+2025-07-07,Receipt INV-1503,Walk-in customers,Customer receipt,TXN3700628,,15290,515234
+2025-07-07,Receipt INV-1504,Walk-in customers,Customer receipt,TXN3700629,,13830,529064
+2025-07-08,Receipt INV-1464,Anand Uniforms,Customer receipt,TXN3700630,,8860,537924
+2025-07-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700631,82316,,455608
+2025-07-10,Receipt INV-1505,Walk-in customers,Customer receipt,TXN3700632,,16150,471758
+2025-07-11,Receipt INV-1483,Anand Uniforms,Customer receipt,TXN3700633,,6530,478288
+2025-07-12,Electricity,Electricity,Utilities,TXN3700634,11700,,466588
+2025-07-16,Advertising,Advertising,Marketing,TXN3700635,14574,,452014
+2025-07-18,Receipt INV-1510,Walk-in customers,Customer receipt,TXN3700636,,12220,464234
+2025-07-19,Receipt INV-1511,Walk-in customers,Customer receipt,TXN3700637,,15560,479794
+2025-07-19,Receipt INV-1512,Walk-in customers,Customer receipt,TXN3700638,,11740,491534
+2025-07-22,Receipt INV-1500,Riya Resellers,Customer receipt,TXN3700639,,5760,497294
+2025-07-22,Receipt INV-1514,Walk-in customers,Customer receipt,TXN3700640,,15530,512824
+2025-07-23,Receipt INV-1516,Walk-in customers,Customer receipt,TXN3700641,,10210,523034
+2025-07-24,Receipt INV-1496,Utsav Event Planners,Customer receipt,TXN3700642,,7180,530214
+2025-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700643,67350,,462864
+2025-07-25,Receipt INV-1517,Walk-in customers,Customer receipt,TXN3700644,,15720,478584
+2025-07-26,Receipt INV-1493,Anand Uniforms,Customer receipt,TXN3700645,,4580,483164
+2025-07-26,Receipt INV-1499,Utsav Event Planners,Customer receipt,TXN3700646,,4130,487294
+2025-07-26,Receipt INV-1518,Walk-in customers,Customer receipt,TXN3700647,,14900,502194
+2025-07-28,Owner drawings and tax,Proprietor,Drawings,TXN3700648,19700,,482494
+2025-07-29,Receipt INV-1490,Riya Resellers,Customer receipt,TXN3700649,,11640,494134
+2025-07-29,Receipt INV-1520,Walk-in customers,Customer receipt,TXN3700650,,13780,507914
+2025-08-01,Receipt INV-1498,Anand Uniforms,Customer receipt,TXN3700651,,4440,512354
+2025-08-01,Staff salaries,Staff salaries,Salaries,TXN3700652,60847,,451507
+2025-08-02,Receipt INV-1521,Walk-in customers,Customer receipt,TXN3700653,,10600,462107
+2025-08-05,Showroom rent,Showroom rent,Rent,TXN3700654,65356,,396751
+2025-08-06,Receipt INV-1507,Anand Uniforms,Customer receipt,TXN3700655,,5520,402271
+2025-08-07,Receipt INV-1508,Utsav Event Planners,Customer receipt,TXN3700656,,6660,408931
+2025-08-08,Receipt INV-1506,Utsav Event Planners,Customer receipt,TXN3700657,,5240,414171
+2025-08-08,Receipt INV-1525,Walk-in customers,Customer receipt,TXN3700658,,14920,429091
+2025-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700659,116559,,312532
+2025-08-10,Receipt INV-1526,Walk-in customers,Customer receipt,TXN3700660,,9800,322332
+2025-08-10,Receipt INV-1527,Walk-in customers,Customer receipt,TXN3700661,,10150,332482
+2025-08-11,Receipt INV-1528,Walk-in customers,Customer receipt,TXN3700662,,19220,351702
+2025-08-11,Receipt INV-1529,Walk-in customers,Customer receipt,TXN3700663,,9160,360862
+2025-08-11,Receipt INV-1530,Walk-in customers,Customer receipt,TXN3700664,,12650,373512
+2025-08-12,Electricity,Electricity,Utilities,TXN3700665,11611,,361901
+2025-08-12,Receipt INV-1531,Walk-in customers,Customer receipt,TXN3700666,,20320,382221
+2025-08-15,Receipt INV-1497,Riya Resellers,Customer receipt,TXN3700667,,7370,389591
+2025-08-16,Advertising,Advertising,Marketing,TXN3700668,14991,,374600
+2025-08-16,Receipt INV-1532,Walk-in customers,Customer receipt,TXN3700669,,14000,388600
+2025-08-16,Receipt INV-1533,Walk-in customers,Customer receipt,TXN3700670,,21180,409780
+2025-08-17,Receipt INV-1509,Anand Uniforms,Customer receipt,TXN3700671,,6060,415840
+2025-08-18,Receipt INV-1513,Utsav Event Planners,Customer receipt,TXN3700672,,3840,419680
+2025-08-19,Receipt INV-1515,Utsav Event Planners,Customer receipt,TXN3700673,,7690,427370
+2025-08-21,Receipt INV-1523,Riya Resellers,Customer receipt,TXN3700674,,9060,436430
+2025-08-24,Receipt INV-1539,Walk-in customers,Customer receipt,TXN3700675,,17770,454200
+2025-08-24,Receipt INV-1540,Walk-in customers,Customer receipt,TXN3700676,,11790,465990
+2025-08-25,Material purchase,Bharat Supplies,Materials,TXN3700677,95367,,370623
+2025-08-28,Owner drawings and tax,Proprietor,Drawings,TXN3700678,27900,,342723
+2025-08-29,Receipt INV-1541,Walk-in customers,Customer receipt,TXN3700679,,20270,362993
+2025-08-30,Receipt INV-1542,Walk-in customers,Customer receipt,TXN3700680,,10240,373233
+2025-08-30,Receipt INV-1543,Walk-in customers,Customer receipt,TXN3700681,,19100,392333
+2025-08-30,Receipt INV-1544,Walk-in customers,Customer receipt,TXN3700682,,19900,412233
+2025-08-31,Receipt INV-1546,Walk-in customers,Customer receipt,TXN3700683,,16250,428483
+2025-09-01,Receipt INV-1547,Walk-in customers,Customer receipt,TXN3700684,,13260,441743
+2025-09-01,Staff salaries,Staff salaries,Salaries,TXN3700685,60586,,381157
+2025-09-05,Receipt INV-1524,Anand Uniforms,Customer receipt,TXN3700686,,5530,386687
+2025-09-05,Receipt INV-1551,Walk-in customers,Customer receipt,TXN3700687,,13550,400237
+2025-09-05,Showroom rent,Showroom rent,Rent,TXN3700688,65643,,334594
+2025-09-09,Receipt INV-1519,Riya Resellers,Customer receipt,TXN3700689,,12260,346854
+2025-09-09,Receipt INV-1535,Riya Resellers,Customer receipt,TXN3700690,,18740,365594
+2025-09-09,Receipt INV-1552,Walk-in customers,Customer receipt,TXN3700691,,21370,386964
+2025-09-09,Receipt INV-1553,Walk-in customers,Customer receipt,TXN3700692,,17670,404634
+2025-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700693,143091,,261543
+2025-09-10,Receipt INV-1534,Utsav Event Planners,Customer receipt,TXN3700694,,17600,279143
+2025-09-10,Receipt INV-1555,Walk-in customers,Customer receipt,TXN3700695,,23430,302573
+2025-09-11,Receipt INV-1556,Walk-in customers,Customer receipt,TXN3700696,,18380,320953
+2025-09-12,Electricity,Electricity,Utilities,TXN3700697,11947,,309006
+2025-09-14,Receipt INV-1538,Anand Uniforms,Customer receipt,TXN3700698,,11970,320976
+2025-09-14,Receipt INV-1557,Walk-in customers,Customer receipt,TXN3700699,,21970,342946
+2025-09-15,Receipt INV-1558,Walk-in customers,Customer receipt,TXN3700700,,24140,367086
+2025-09-16,Advertising,Advertising,Marketing,TXN3700701,14952,,352134
+2025-09-20,Receipt INV-1549,Riya Resellers,Customer receipt,TXN3700702,,15190,367324
+2025-09-21,Receipt INV-1561,Walk-in customers,Customer receipt,TXN3700703,,26770,394094
+2025-09-22,Receipt INV-1545,Anand Uniforms,Customer receipt,TXN3700704,,8320,402414
+2025-09-24,Receipt INV-1536,Riya Resellers,Customer receipt,TXN3700705,,16290,418704
+2025-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700706,117074,,301630
+2025-09-25,Receipt INV-1563,Walk-in customers,Customer receipt,TXN3700707,,16980,318610
+2025-09-26,Receipt INV-1565,Walk-in customers,Customer receipt,TXN3700708,,14230,332840
+2025-09-26,Receipt INV-1566,Walk-in customers,Customer receipt,TXN3700709,,24690,357530
+2025-09-27,Receipt INV-1537,Utsav Event Planners,Customer receipt,TXN3700710,,14610,372140
+2025-09-27,Receipt INV-1569,Walk-in customers,Customer receipt,TXN3700711,,19220,391360
+2025-09-28,Owner drawings and tax,Proprietor,Drawings,TXN3700712,33600,,357760
+2025-09-28,Receipt INV-1550,Anand Uniforms,Customer receipt,TXN3700713,,7000,364760
+2025-09-28,Receipt INV-1571,Walk-in customers,Customer receipt,TXN3700714,,26500,391260
+2025-09-28,Receipt INV-1572,Walk-in customers,Customer receipt,TXN3700715,,23290,414550
+2025-09-29,Receipt INV-1522,Utsav Event Planners,Customer receipt,TXN3700716,,12670,427220
+2025-10-01,Receipt INV-1573,Walk-in customers,Customer receipt,TXN3700717,,27530,454750
+2025-10-01,Staff salaries,Staff salaries,Salaries,TXN3700718,60762,,393988
+2025-10-05,Showroom rent,Showroom rent,Rent,TXN3700719,65179,,328809
+2025-10-06,Receipt INV-1580,Walk-in customers,Customer receipt,TXN3700720,,27080,355889
+2025-10-07,Receipt INV-1554,Utsav Event Planners,Customer receipt,TXN3700721,,18700,374589
+2025-10-07,Receipt INV-1581,Walk-in customers,Customer receipt,TXN3700722,,39210,413799
+2025-10-07,Receipt INV-1582,Walk-in customers,Customer receipt,TXN3700723,,38650,452449
+2025-10-08,Receipt INV-1584,Walk-in customers,Customer receipt,TXN3700724,,29180,481629
+2025-10-08,Receipt INV-1585,Walk-in customers,Customer receipt,TXN3700725,,47770,529399
+2025-10-08,Receipt INV-1586,Walk-in customers,Customer receipt,TXN3700726,,44940,574339
+2025-10-09,Receipt INV-1587,Walk-in customers,Customer receipt,TXN3700727,,41020,615359
+2025-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700728,228637,,386722
+2025-10-10,Receipt INV-1588,Walk-in customers,Customer receipt,TXN3700729,,40950,427672
+2025-10-12,Electricity,Electricity,Utilities,TXN3700730,11745,,415927
+2025-10-13,Receipt INV-1590,Walk-in customers,Customer receipt,TXN3700731,,45300,461227
+2025-10-14,Receipt INV-1548,Utsav Event Planners,Customer receipt,TXN3700732,,28870,490097
+2025-10-16,Advertising,Advertising,Marketing,TXN3700733,14729,,475368
+2025-10-18,Receipt INV-1567,Utsav Event Planners,Customer receipt,TXN3700734,,14190,489558
+2025-10-22,Receipt INV-1570,Anand Uniforms,Customer receipt,TXN3700735,,8060,497618
+2025-10-23,Receipt INV-1559,Riya Resellers,Customer receipt,TXN3700736,,13170,510788
+2025-10-23,Receipt INV-1583,Riya Resellers,Customer receipt,TXN3700737,,14330,525118
+2025-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700738,187066,,338052
+2025-10-25,Receipt INV-1564,Riya Resellers,Customer receipt,TXN3700739,,15830,353882
+2025-10-26,Receipt INV-1593,Walk-in customers,Customer receipt,TXN3700740,,43250,397132
+2025-10-28,Owner drawings and tax,Proprietor,Drawings,TXN3700741,54800,,342332
+2025-10-28,Receipt INV-1579,Utsav Event Planners,Customer receipt,TXN3700742,,15390,357722
+2025-10-29,Receipt INV-1595,Walk-in customers,Customer receipt,TXN3700743,,36740,394462
+2025-10-30,Receipt INV-1560,Anand Uniforms,Customer receipt,TXN3700744,,6260,400722
+2025-10-30,Receipt INV-1576,Anand Uniforms,Customer receipt,TXN3700745,,35200,435922
+2025-10-30,Receipt INV-1596,Walk-in customers,Customer receipt,TXN3700746,,33570,469492
+2025-11-01,Receipt INV-1599,Walk-in customers,Customer receipt,TXN3700747,,49580,519072
+2025-11-01,Staff salaries,Staff salaries,Salaries,TXN3700748,61529,,457543
+2025-11-04,Receipt INV-1568,Anand Uniforms,Customer receipt,TXN3700749,,6850,464393
+2025-11-05,Receipt INV-1603,Walk-in customers,Customer receipt,TXN3700750,,32880,497273
+2025-11-05,Receipt INV-1604,Walk-in customers,Customer receipt,TXN3700751,,38170,535443
+2025-11-05,Showroom rent,Showroom rent,Rent,TXN3700752,65777,,469666
+2025-11-06,Receipt INV-1605,Walk-in customers,Customer receipt,TXN3700753,,36690,506356
+2025-11-06,Receipt INV-1606,Walk-in customers,Customer receipt,TXN3700754,,45800,552156
+2025-11-07,Receipt INV-1607,Walk-in customers,Customer receipt,TXN3700755,,32000,584156
+2025-11-08,Receipt INV-1562,Riya Resellers,Customer receipt,TXN3700756,,8240,592396
+2025-11-08,Receipt INV-1608,Walk-in customers,Customer receipt,TXN3700757,,29080,621476
+2025-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700758,250749,,370727
+2025-11-11,Receipt INV-1610,Walk-in customers,Customer receipt,TXN3700759,,22240,392967
+2025-11-12,Electricity,Electricity,Utilities,TXN3700760,11661,,381306
+2025-11-12,Receipt INV-1612,Walk-in customers,Customer receipt,TXN3700761,,32730,414036
+2025-11-13,Receipt INV-1613,Walk-in customers,Customer receipt,TXN3700762,,40050,454086
+2025-11-15,Receipt INV-1616,Walk-in customers,Customer receipt,TXN3700763,,48970,503056
+2025-11-16,Advertising,Advertising,Marketing,TXN3700764,15192,,487864
+2025-11-16,Receipt INV-1577,Utsav Event Planners,Customer receipt,TXN3700765,,8820,496684
+2025-11-17,Receipt INV-1575,Riya Resellers,Customer receipt,TXN3700766,,20150,516834
+2025-11-19,Receipt INV-1574,Utsav Event Planners,Customer receipt,TXN3700767,,14970,531804
+2025-11-22,Receipt INV-1598,Utsav Event Planners,Customer receipt,TXN3700768,,12270,544074
+2025-11-22,Receipt INV-1618,Walk-in customers,Customer receipt,TXN3700769,,42940,587014
+2025-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700770,205158,,381856
+2025-11-25,Receipt INV-1591,Utsav Event Planners,Customer receipt,TXN3700771,,13520,395376
+2025-11-26,Receipt INV-1578,Utsav Event Planners,Customer receipt,TXN3700772,,18510,413886
+2025-11-26,Receipt INV-1597,Utsav Event Planners,Customer receipt,TXN3700773,,9040,422926
+2025-11-27,Receipt INV-1589,Utsav Event Planners,Customer receipt,TXN3700774,,19570,442496
+2025-11-27,Receipt INV-1619,Walk-in customers,Customer receipt,TXN3700775,,35290,477786
+2025-11-28,Owner drawings and tax,Proprietor,Drawings,TXN3700776,60300,,417486
+2025-11-28,Receipt INV-1609,Riya Resellers,Customer receipt,TXN3700777,,16200,433686
+2025-11-29,Receipt INV-1623,Walk-in customers,Customer receipt,TXN3700778,,46930,480616
+2025-11-30,Receipt INV-1592,Riya Resellers,Customer receipt,TXN3700779,,21810,502426
+2025-11-30,Receipt INV-1602,Anand Uniforms,Customer receipt,TXN3700780,,34450,536876
+2025-12-01,Receipt INV-1625,Walk-in customers,Customer receipt,TXN3700781,,24520,561396
+2025-12-01,Staff salaries,Staff salaries,Salaries,TXN3700782,62452,,498944
+2025-12-03,Receipt INV-1615,Riya Resellers,Customer receipt,TXN3700783,,19260,518204
+2025-12-05,Receipt INV-1594,Riya Resellers,Customer receipt,TXN3700784,,31760,549964
+2025-12-05,Showroom rent,Showroom rent,Rent,TXN3700785,66326,,483638
+2025-12-09,Receipt INV-1601,Riya Resellers,Customer receipt,TXN3700786,,18480,502118
+2025-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700787,215387,,286731
+2025-12-11,Receipt INV-1629,Walk-in customers,Customer receipt,TXN3700788,,26130,312861
+2025-12-12,Electricity,Electricity,Utilities,TXN3700789,11854,,301007
+2025-12-12,Receipt INV-1617,Utsav Event Planners,Customer receipt,TXN3700790,,21000,322007
+2025-12-13,Receipt INV-1621,Riya Resellers,Customer receipt,TXN3700791,,10130,332137
+2025-12-15,Receipt INV-1631,Walk-in customers,Customer receipt,TXN3700792,,21410,353547
+2025-12-16,Advertising,Advertising,Marketing,TXN3700793,15310,,338237
+2025-12-17,Receipt INV-1632,Walk-in customers,Customer receipt,TXN3700794,,27900,366137
+2025-12-18,Receipt INV-1633,Walk-in customers,Customer receipt,TXN3700795,,28010,394147
+2025-12-19,Receipt INV-1636,Walk-in customers,Customer receipt,TXN3700796,,34970,429117
+2025-12-20,Receipt INV-1637,Walk-in customers,Customer receipt,TXN3700797,,27330,456447
+2025-12-20,Receipt INV-1638,Walk-in customers,Customer receipt,TXN3700798,,17310,473757
+2025-12-20,Receipt INV-1639,Walk-in customers,Customer receipt,TXN3700799,,21010,494767
+2025-12-23,Receipt INV-1640,Walk-in customers,Customer receipt,TXN3700800,,24030,518797
+2025-12-24,Receipt INV-1626,Utsav Event Planners,Customer receipt,TXN3700801,,43200,561997
+2025-12-24,Receipt INV-1641,Walk-in customers,Customer receipt,TXN3700802,,33680,595677
+2025-12-25,Material purchase,Bharat Supplies,Materials,TXN3700803,176226,,419451
+2025-12-25,Receipt INV-1614,Riya Resellers,Customer receipt,TXN3700804,,14270,433721
+2025-12-25,Receipt INV-1642,Walk-in customers,Customer receipt,TXN3700805,,27740,461461
+2025-12-25,Receipt INV-1643,Walk-in customers,Customer receipt,TXN3700806,,17390,478851
+2025-12-25,Receipt INV-1644,Walk-in customers,Customer receipt,TXN3700807,,34080,512931
+2025-12-25,Receipt INV-1645,Walk-in customers,Customer receipt,TXN3700808,,29870,542801
+2025-12-27,Receipt INV-1600,Utsav Event Planners,Customer receipt,TXN3700809,,28440,571241
+2025-12-28,Owner drawings and tax,Proprietor,Drawings,TXN3700810,51900,,519341
+2025-12-28,Receipt INV-1611,Utsav Event Planners,Customer receipt,TXN3700811,,31210,550551
+2025-12-28,Receipt INV-1624,Utsav Event Planners,Customer receipt,TXN3700812,,24260,574811
+2025-12-28,Receipt INV-1646,Walk-in customers,Customer receipt,TXN3700813,,26200,601011
+2025-12-29,Receipt INV-1647,Walk-in customers,Customer receipt,TXN3700814,,30660,631671
+2025-12-31,Receipt INV-1650,Walk-in customers,Customer receipt,TXN3700815,,25640,657311
+2026-01-01,Staff salaries,Staff salaries,Salaries,TXN3700816,61403,,595908
+2026-01-04,Receipt INV-1651,Walk-in customers,Customer receipt,TXN3700817,,31860,627768
+2026-01-05,Receipt INV-1628,Anand Uniforms,Customer receipt,TXN3700818,,21710,649478
+2026-01-05,Showroom rent,Showroom rent,Rent,TXN3700819,68134,,581344
+2026-01-06,Receipt INV-1635,Riya Resellers,Customer receipt,TXN3700820,,28690,610034
+2026-01-07,Receipt INV-1630,Anand Uniforms,Customer receipt,TXN3700821,,13850,623884
+2026-01-08,Receipt INV-1622,Anand Uniforms,Customer receipt,TXN3700822,,33080,656964
+2026-01-10,Material purchase,Bharat Supplies,Materials,TXN3700823,177172,,479792
+2026-01-10,Receipt INV-1620,Riya Resellers,Customer receipt,TXN3700824,,19290,499082
+2026-01-11,Receipt INV-1656,Walk-in customers,Customer receipt,TXN3700825,,26010,525092
+2026-01-12,Electricity,Electricity,Utilities,TXN3700826,11940,,513152
+2026-01-13,Receipt INV-1659,Walk-in customers,Customer receipt,TXN3700827,,23880,537032
+2026-01-13,Receipt INV-1660,Walk-in customers,Customer receipt,TXN3700828,,33080,570112
+2026-01-13,Receipt INV-1661,Walk-in customers,Customer receipt,TXN3700829,,15140,585252
+2026-01-14,Receipt INV-1662,Walk-in customers,Customer receipt,TXN3700830,,18020,603272
+2026-01-14,Receipt INV-1663,Walk-in customers,Customer receipt,TXN3700831,,19840,623112
+2026-01-16,Advertising,Advertising,Marketing,TXN3700832,14962,,608150
+2026-01-16,Receipt INV-1627,Riya Resellers,Customer receipt,TXN3700833,,40380,648530
+2026-01-16,Receipt INV-1634,Utsav Event Planners,Customer receipt,TXN3700834,,22510,671040
+2026-01-17,Receipt INV-1664,Walk-in customers,Customer receipt,TXN3700835,,32890,703930
+2026-01-18,Receipt INV-1666,Walk-in customers,Customer receipt,TXN3700836,,28490,732420
+2026-01-19,Receipt INV-1667,Walk-in customers,Customer receipt,TXN3700837,,32480,764900
+2026-01-20,Receipt INV-1668,Walk-in customers,Customer receipt,TXN3700838,,30400,795300
+2026-01-24,Receipt INV-1670,Walk-in customers,Customer receipt,TXN3700839,,19060,814360
+2026-01-24,Receipt INV-1671,Walk-in customers,Customer receipt,TXN3700840,,32900,847260
+2026-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700841,144959,,702301
+2026-01-26,Receipt INV-1649,Anand Uniforms,Customer receipt,TXN3700842,,21280,723581
+2026-01-27,Receipt INV-1674,Walk-in customers,Customer receipt,TXN3700843,,34450,758031
+2026-01-28,Owner drawings and tax,Proprietor,Drawings,TXN3700844,39900,,718131
+2026-01-28,Receipt INV-1648,Utsav Event Planners,Customer receipt,TXN3700845,,21940,740071
+2026-02-01,Receipt INV-1677,Walk-in customers,Customer receipt,TXN3700846,,21200,761271
+2026-02-01,Staff salaries,Staff salaries,Salaries,TXN3700847,63252,,698019
+2026-02-02,Receipt INV-1655,Anand Uniforms,Customer receipt,TXN3700848,,9470,707489
+2026-02-02,Receipt INV-1658,Riya Resellers,Customer receipt,TXN3700849,,25430,732919
+2026-02-04,Receipt INV-1652,Utsav Event Planners,Customer receipt,TXN3700850,,13040,745959
+2026-02-05,Showroom rent,Showroom rent,Rent,TXN3700851,67694,,678265
+2026-02-06,Receipt INV-1654,Anand Uniforms,Customer receipt,TXN3700852,,7570,685835
+2026-02-08,Receipt INV-1681,Walk-in customers,Customer receipt,TXN3700853,,20500,706335
+2026-02-09,Receipt INV-1653,Riya Resellers,Customer receipt,TXN3700854,,30140,736475
+2026-02-09,Receipt INV-1682,Walk-in customers,Customer receipt,TXN3700855,,20530,757005
+2026-02-09,Receipt INV-1683,Walk-in customers,Customer receipt,TXN3700856,,14190,771195
+2026-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700857,177109,,594086
+2026-02-10,Receipt INV-1684,Walk-in customers,Customer receipt,TXN3700858,,21380,615466
+2026-02-11,Receipt INV-1669,Utsav Event Planners,Customer receipt,TXN3700859,,9460,624926
+2026-02-12,Electricity,Electricity,Utilities,TXN3700860,11975,,612951
+2026-02-12,Receipt INV-1685,Walk-in customers,Customer receipt,TXN3700861,,16570,629521
+2026-02-13,Receipt INV-1686,Walk-in customers,Customer receipt,TXN3700862,,14760,644281
+2026-02-14,Receipt INV-1687,Walk-in customers,Customer receipt,TXN3700863,,23690,667971
+2026-02-16,Advertising,Advertising,Marketing,TXN3700864,15379,,652592
+2026-02-16,Receipt INV-1665,Utsav Event Planners,Customer receipt,TXN3700865,,9360,661952
+2026-02-16,Receipt INV-1690,Walk-in customers,Customer receipt,TXN3700866,,24510,686462
+2026-02-16,Receipt INV-1691,Walk-in customers,Customer receipt,TXN3700867,,21870,708332
+2026-02-18,Receipt INV-1657,Utsav Event Planners,Customer receipt,TXN3700868,,7020,715352
+2026-02-19,Receipt INV-1692,Walk-in customers,Customer receipt,TXN3700869,,21990,737342
+2026-02-20,Receipt INV-1679,Riya Resellers,Customer receipt,TXN3700870,,26830,764172
+2026-02-20,Receipt INV-1693,Walk-in customers,Customer receipt,TXN3700871,,23150,787322
+2026-02-21,Receipt INV-1696,Walk-in customers,Customer receipt,TXN3700872,,30680,818002
+2026-02-23,Receipt INV-1698,Walk-in customers,Customer receipt,TXN3700873,,26170,844172
+2026-02-24,Receipt INV-1673,Utsav Event Planners,Customer receipt,TXN3700874,,11920,856092
+2026-02-25,Material purchase,Bharat Supplies,Materials,TXN3700875,144908,,711184
+2026-02-26,Receipt INV-1700,Walk-in customers,Customer receipt,TXN3700876,,17640,728824
+2026-02-27,Receipt INV-1701,Walk-in customers,Customer receipt,TXN3700877,,30120,758944
+2026-02-27,Receipt INV-1702,Walk-in customers,Customer receipt,TXN3700878,,17250,776194
+2026-02-28,Owner drawings and tax,Proprietor,Drawings,TXN3700879,41000,,735194
+2026-02-28,Receipt INV-1688,Riya Resellers,Customer receipt,TXN3700880,,33910,769104
+2026-03-01,Staff salaries,Staff salaries,Salaries,TXN3700881,63178,,705926
+2026-03-02,Receipt INV-1703,Walk-in customers,Customer receipt,TXN3700882,,10090,716016
+2026-03-05,Receipt INV-1672,Utsav Event Planners,Customer receipt,TXN3700883,,10790,726806
+2026-03-05,Showroom rent,Showroom rent,Rent,TXN3700884,68088,,658718
+2026-03-06,Receipt INV-1707,Walk-in customers,Customer receipt,TXN3700885,,10820,669538
+2026-03-06,Receipt INV-1708,Walk-in customers,Customer receipt,TXN3700886,,20860,690398
+2026-03-06,Receipt INV-1710,Walk-in customers,Customer receipt,TXN3700887,,16960,707358
+2026-03-08,Receipt INV-1711,Walk-in customers,Customer receipt,TXN3700888,,20000,727358
+2026-03-09,Receipt INV-1680,Anand Uniforms,Customer receipt,TXN3700889,,15730,743088
+2026-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700890,128627,,614461
+2026-03-10,Receipt INV-1675,Utsav Event Planners,Customer receipt,TXN3700891,,8320,622781
+2026-03-10,Receipt INV-1712,Walk-in customers,Customer receipt,TXN3700892,,20940,643721
+2026-03-11,Receipt INV-1713,Walk-in customers,Customer receipt,TXN3700893,,21870,665591
+2026-03-11,Receipt INV-1714,Walk-in customers,Customer receipt,TXN3700894,,10400,675991
+2026-03-12,Electricity,Electricity,Utilities,TXN3700895,12114,,663877
+2026-03-13,Receipt INV-1676,Anand Uniforms,Customer receipt,TXN3700896,,10710,674587
+2026-03-14,Receipt INV-1715,Walk-in customers,Customer receipt,TXN3700897,,15410,689997
+2026-03-14,Receipt INV-1716,Walk-in customers,Customer receipt,TXN3700898,,13650,703647
+2026-03-16,Advertising,Advertising,Marketing,TXN3700899,15353,,688294
+2026-03-16,Receipt INV-1718,Walk-in customers,Customer receipt,TXN3700900,,17820,706114
+2026-03-16,Receipt INV-1719,Walk-in customers,Customer receipt,TXN3700901,,18150,724264
+2026-03-17,Receipt INV-1720,Walk-in customers,Customer receipt,TXN3700902,,15490,739754
+2026-03-19,Receipt INV-1678,Utsav Event Planners,Customer receipt,TXN3700903,,22710,762464
+2026-03-19,Receipt INV-1694,Utsav Event Planners,Customer receipt,TXN3700904,,24920,787384
+2026-03-19,Receipt INV-1699,Utsav Event Planners,Customer receipt,TXN3700905,,12810,800194
+2026-03-19,Receipt INV-1721,Walk-in customers,Customer receipt,TXN3700906,,11390,811584
+2026-03-19,Receipt INV-1722,Walk-in customers,Customer receipt,TXN3700907,,10300,821884
+2026-03-21,Receipt INV-1724,Walk-in customers,Customer receipt,TXN3700908,,13430,835314
+2026-03-23,Receipt INV-1689,Anand Uniforms,Customer receipt,TXN3700909,,8930,844244
+2026-03-23,Receipt INV-1695,Anand Uniforms,Customer receipt,TXN3700910,,10430,854674
+2026-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700911,105240,,749434
+2026-03-26,Cash withdrawal,Self,Miscellaneous,TXN3700912,38700,,710734
+2026-03-28,Owner drawings and tax,Proprietor,Drawings,TXN3700913,29700,,681034
+2026-03-29,Receipt INV-1704,Utsav Event Planners,Customer receipt,TXN3700914,,9600,690634
+2026-03-29,Receipt INV-1728,Walk-in customers,Customer receipt,TXN3700915,,19060,709694
+2026-04-01,Receipt INV-1706,Anand Uniforms,Customer receipt,TXN3700916,,12140,721834
+2026-04-01,Staff salaries,Staff salaries,Salaries,TXN3700917,62121,,659713
+2026-04-02,Receipt INV-1729,Walk-in customers,Customer receipt,TXN3700918,,10270,669983
+2026-04-05,Receipt INV-1705,Riya Resellers,Customer receipt,TXN3700919,,30020,700003
+2026-04-05,Receipt INV-1733,Walk-in customers,Customer receipt,TXN3700920,,13770,713773
+2026-04-05,Receipt INV-1734,Walk-in customers,Customer receipt,TXN3700921,,14690,728463
+2026-04-05,Showroom rent,Showroom rent,Rent,TXN3700922,67897,,660566
+2026-04-06,Receipt INV-1735,Walk-in customers,Customer receipt,TXN3700923,,16000,676566
+2026-04-08,Receipt INV-1717,Anand Uniforms,Customer receipt,TXN3700924,,16360,692926
+2026-04-10,Material purchase,Bharat Supplies,Materials,TXN3700925,121591,,571335
+2026-04-12,Electricity,Electricity,Utilities,TXN3700926,11852,,559483
+2026-04-12,Receipt INV-1723,Utsav Event Planners,Customer receipt,TXN3700927,,7550,567033
+2026-04-12,Receipt INV-1737,Walk-in customers,Customer receipt,TXN3700928,,16600,583633
+2026-04-13,Receipt INV-1738,Walk-in customers,Customer receipt,TXN3700929,,13330,596963
+2026-04-16,Advertising,Advertising,Marketing,TXN3700930,14940,,582023
+2026-04-16,Receipt INV-1741,Walk-in customers,Customer receipt,TXN3700931,,12990,595013
+2026-04-16,Receipt INV-1742,Walk-in customers,Customer receipt,TXN3700932,,14990,610003
+2026-04-17,Receipt INV-1709,Riya Resellers,Customer receipt,TXN3700933,,24630,634633
+2026-04-19,Receipt INV-1697,Utsav Event Planners,Customer receipt,TXN3700934,,23840,658473
+2026-04-19,Receipt INV-1744,Walk-in customers,Customer receipt,TXN3700935,,11560,670033
+2026-04-19,Receipt INV-1745,Walk-in customers,Customer receipt,TXN3700936,,13710,683743
+2026-04-20,Receipt INV-1746,Walk-in customers,Customer receipt,TXN3700937,,19580,703323
+2026-04-21,Receipt INV-1747,Walk-in customers,Customer receipt,TXN3700938,,17650,720973
+2026-04-22,Receipt INV-1726,Utsav Event Planners,Customer receipt,TXN3700939,,7920,728893
+2026-04-23,Receipt INV-1748,Walk-in customers,Customer receipt,TXN3700940,,9920,738813
+2026-04-23,Receipt INV-1749,Walk-in customers,Customer receipt,TXN3700941,,9280,748093
+2026-04-25,Material purchase,Bharat Supplies,Materials,TXN3700942,99483,,648610
+2026-04-26,Receipt INV-1727,Utsav Event Planners,Customer receipt,TXN3700943,,12860,661470
+2026-04-26,Receipt INV-1750,Walk-in customers,Customer receipt,TXN3700944,,9820,671290
+2026-04-27,Receipt INV-1751,Walk-in customers,Customer receipt,TXN3700945,,10020,681310
+2026-04-28,Owner drawings and tax,Proprietor,Drawings,TXN3700946,28600,,652710
+2026-04-28,Receipt INV-1732,Anand Uniforms,Customer receipt,TXN3700947,,27400,680110
+2026-04-29,Receipt INV-1725,Utsav Event Planners,Customer receipt,TXN3700948,,7930,688040
+2026-04-29,Receipt INV-1753,Walk-in customers,Customer receipt,TXN3700949,,13010,701050
+2026-04-30,Receipt INV-1754,Walk-in customers,Customer receipt,TXN3700950,,14520,715570
+2026-05-01,Receipt INV-1755,Walk-in customers,Customer receipt,TXN3700951,,18920,734490
+2026-05-01,Staff salaries,Staff salaries,Salaries,TXN3700952,63107,,671383
+2026-05-04,Receipt INV-1759,Walk-in customers,Customer receipt,TXN3700953,,20450,691833
+2026-05-05,Showroom rent,Showroom rent,Rent,TXN3700954,67772,,624061
+2026-05-08,Receipt INV-1761,Walk-in customers,Customer receipt,TXN3700955,,23670,647731
+2026-05-10,Material purchase,Bharat Supplies,Materials,TXN3700956,131501,,516230
+2026-05-10,Receipt INV-1740,Utsav Event Planners,Customer receipt,TXN3700957,,20850,537080
+2026-05-10,Receipt INV-1762,Walk-in customers,Customer receipt,TXN3700958,,22850,559930
+2026-05-11,Receipt INV-1764,Walk-in customers,Customer receipt,TXN3700959,,13730,573660
+2026-05-11,Receipt INV-1765,Walk-in customers,Customer receipt,TXN3700960,,24350,598010
+2026-05-11,Receipt INV-1766,Walk-in customers,Customer receipt,TXN3700961,,15730,613740
+2026-05-12,Electricity,Electricity,Utilities,TXN3700962,12064,,601676
+2026-05-14,Receipt INV-1767,Walk-in customers,Customer receipt,TXN3700963,,16420,618096
+2026-05-14,Receipt INV-1768,Walk-in customers,Customer receipt,TXN3700964,,24910,643006
+2026-05-14,Receipt INV-1769,Walk-in customers,Customer receipt,TXN3700965,,13100,656106
+2026-05-15,Receipt INV-1770,Walk-in customers,Customer receipt,TXN3700966,,17750,673856
+2026-05-16,Advertising,Advertising,Marketing,TXN3700967,15083,,658773
+2026-05-16,Receipt INV-1739,Riya Resellers,Customer receipt,TXN3700968,,12580,671353
+2026-05-17,Receipt INV-1731,Riya Resellers,Customer receipt,TXN3700969,,12280,683633
+2026-05-18,Receipt INV-1743,Riya Resellers,Customer receipt,TXN3700970,,13550,697183
+2026-05-19,Receipt INV-1730,Utsav Event Planners,Customer receipt,TXN3700971,,16630,713813
+2026-05-23,Receipt INV-1736,Riya Resellers,Customer receipt,TXN3700972,,13320,727133
+2026-05-25,Material purchase,Mahalaxmi Traders,Materials,TXN3700973,107592,,619541
+2026-05-26,Receipt INV-1775,Walk-in customers,Customer receipt,TXN3700974,,20450,639991
+2026-05-26,Receipt INV-1776,Walk-in customers,Customer receipt,TXN3700975,,11720,651711
+2026-05-27,Receipt INV-1752,Utsav Event Planners,Customer receipt,TXN3700976,,22380,674091
+2026-05-27,Receipt INV-1756,Utsav Event Planners,Customer receipt,TXN3700977,,11220,685311
+2026-05-27,Receipt INV-1777,Walk-in customers,Customer receipt,TXN3700978,,13660,698971
+2026-05-27,Receipt INV-1778,Walk-in customers,Customer receipt,TXN3700979,,18320,717291
+2026-05-28,Owner drawings and tax,Proprietor,Drawings,TXN3700980,31000,,686291
+2026-05-30,Receipt INV-1758,Anand Uniforms,Customer receipt,TXN3700981,,8250,694541
+2026-06-01,Receipt INV-1760,Utsav Event Planners,Customer receipt,TXN3700982,,8680,703221
+2026-06-01,Staff salaries,Staff salaries,Salaries,TXN3700983,64239,,638982
+2026-06-02,Receipt INV-1781,Walk-in customers,Customer receipt,TXN3700984,,12520,651502
+2026-06-05,Receipt INV-1785,Walk-in customers,Customer receipt,TXN3700985,,13880,665382
+2026-06-05,Showroom rent,Showroom rent,Rent,TXN3700986,67204,,598178
+2026-06-06,Receipt INV-1763,Anand Uniforms,Customer receipt,TXN3700987,,8400,606578
+2026-06-06,Receipt INV-1771,Anand Uniforms,Customer receipt,TXN3700988,,5220,611798
+2026-06-07,Receipt INV-1757,Riya Resellers,Customer receipt,TXN3700989,,54400,666198
+2026-06-08,Receipt INV-1786,Walk-in customers,Customer receipt,TXN3700990,,8720,674918
+2026-06-08,Receipt INV-1787,Walk-in customers,Customer receipt,TXN3700991,,12600,687518
+2026-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN3700992,95086,,592432
+2026-06-10,Receipt INV-1789,Walk-in customers,Customer receipt,TXN3700993,,8080,600512
+2026-06-10,Receipt INV-1790,Walk-in customers,Customer receipt,TXN3700994,,14380,614892
+2026-06-10,Receipt INV-1791,Walk-in customers,Customer receipt,TXN3700995,,13230,628122
+2026-06-12,Electricity,Electricity,Utilities,TXN3700996,11803,,616319
+2026-06-12,Receipt INV-1792,Walk-in customers,Customer receipt,TXN3700997,,10530,626849
+2026-06-13,Receipt INV-1772,Utsav Event Planners,Customer receipt,TXN3700998,,6560,633409
+2026-06-13,Receipt INV-1793,Walk-in customers,Customer receipt,TXN3700999,,14570,647979
+2026-06-13,Receipt INV-1795,Walk-in customers,Customer receipt,TXN3701000,,13590,661569
+2026-06-14,Receipt INV-1773,Anand Uniforms,Customer receipt,TXN3701001,,6100,667669
+2026-06-16,Advertising,Advertising,Marketing,TXN3701002,15395,,652274
+2026-06-17,Receipt INV-1774,Utsav Event Planners,Customer receipt,TXN3701003,,7870,660144
+2026-06-18,Receipt INV-1797,Walk-in customers,Customer receipt,TXN3701004,,8580,668724
+2026-06-20,Receipt INV-1798,Walk-in customers,Customer receipt,TXN3701005,,13010,681734
+2026-06-21,Receipt INV-1799,Walk-in customers,Customer receipt,TXN3701006,,13490,695224
+2026-06-21,Receipt INV-1800,Walk-in customers,Customer receipt,TXN3701007,,12950,708174
+2026-06-21,Receipt INV-1801,Walk-in customers,Customer receipt,TXN3701008,,10290,718464
+2026-06-21,Receipt INV-1802,Walk-in customers,Customer receipt,TXN3701009,,14620,733084
+2026-06-25,Material purchase,Bharat Supplies,Materials,TXN3701010,77798,,655286
+2026-06-26,Receipt INV-1782,Utsav Event Planners,Customer receipt,TXN3701011,,14030,669316
+2026-06-28,Owner drawings and tax,Proprietor,Drawings,TXN3701012,21600,,647716
+2026-06-28,Receipt INV-1805,Walk-in customers,Customer receipt,TXN3701013,,13520,661236
+2026-07-01,Receipt INV-1788,Riya Resellers,Customer receipt,TXN3701014,,3860,665096
+2026-07-01,Receipt INV-1807,Walk-in customers,Customer receipt,TXN3701015,,11670,676766
+2026-07-01,Staff salaries,Staff salaries,Salaries,TXN3701016,64737,,612029
+2026-07-03,Receipt INV-1784,Anand Uniforms,Customer receipt,TXN3701017,,8530,620559
+2026-07-05,Receipt INV-1811,Walk-in customers,Customer receipt,TXN3701018,,6590,627149
+2026-07-05,Showroom rent,Showroom rent,Rent,TXN3701019,67358,,559791
+2026-07-07,Receipt INV-1812,Walk-in customers,Customer receipt,TXN3701020,,12250,572041
+2026-07-08,Receipt INV-1813,Walk-in customers,Customer receipt,TXN3701021,,12260,584301
+2026-07-09,Receipt INV-1814,Walk-in customers,Customer receipt,TXN3701022,,9970,594271
+2026-07-10,Material purchase,Bharat Supplies,Materials,TXN3701023,90512,,503759
+2026-07-11,Receipt INV-1783,Riya Resellers,Customer receipt,TXN3701024,,6150,509909
+2026-07-11,Receipt INV-1816,Walk-in customers,Customer receipt,TXN3701025,,8820,518729
+2026-07-12,Electricity,Electricity,Utilities,TXN3701026,11973,,506756
+2026-07-13,Receipt INV-1817,Walk-in customers,Customer receipt,TXN3701027,,11480,518236
+2026-07-15,Receipt INV-1779,Utsav Event Planners,Customer receipt,TXN3701028,,11920,530156
+2026-07-15,Receipt INV-1794,Utsav Event Planners,Customer receipt,TXN3701029,,14300,544456
+2026-07-16,Advertising,Advertising,Marketing,TXN3701030,15597,,528859
+2026-07-16,Receipt INV-1818,Walk-in customers,Customer receipt,TXN3701031,,12940,541799
+2026-07-17,Receipt INV-1780,Utsav Event Planners,Customer receipt,TXN3701032,,9200,550999
+2026-07-18,Receipt INV-1819,Walk-in customers,Customer receipt,TXN3701033,,9910,560909
+2026-07-18,Receipt INV-1820,Walk-in customers,Customer receipt,TXN3701034,,11800,572709
+2026-07-20,Receipt INV-1821,Walk-in customers,Customer receipt,TXN3701035,,11170,583879
+2026-07-21,Receipt INV-1822,Walk-in customers,Customer receipt,TXN3701036,,8770,592649
+2026-07-22,Receipt INV-1823,Walk-in customers,Customer receipt,TXN3701037,,10340,602989
+2026-07-22,Receipt INV-1824,Walk-in customers,Customer receipt,TXN3701038,,7550,610539
+2026-07-22,Receipt INV-1825,Walk-in customers,Customer receipt,TXN3701039,,7540,618079
+2026-07-23,Receipt INV-1796,Riya Resellers,Customer receipt,TXN3701040,,6630,624709
+2026-07-23,Receipt INV-1803,Anand Uniforms,Customer receipt,TXN3701041,,10810,635519
+2026-07-23,Receipt INV-1826,Walk-in customers,Customer receipt,TXN3701042,,7410,642929
+2026-07-24,Receipt INV-1828,Walk-in customers,Customer receipt,TXN3701043,,13500,656429
+2026-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN3701044,74055,,582374
+2026-07-27,Urgent advance,Quick Deal Agency,Miscellaneous,TXN3701045,94600,,487774
+2026-07-28,Owner drawings and tax,Proprietor,Drawings,TXN3701046,21000,,466774
+2026-07-28,Receipt INV-1808,Utsav Event Planners,Customer receipt,TXN3701047,,13890,480664
+2026-07-28,Receipt INV-1810,Anand Uniforms,Customer receipt,TXN3701048,,19630,500294
+2026-07-29,Receipt INV-1830,Walk-in customers,Customer receipt,TXN3701049,,8200,508494
+2026-07-30,Receipt INV-1832,Walk-in customers,Customer receipt,TXN3701050,,11130,519624
+2026-07-31,Receipt INV-1806,Riya Resellers,Customer receipt,TXN3701051,,7710,527334
+2026-08-01,Receipt INV-1833,Walk-in customers,Customer receipt,TXN3701052,,11440,538774
+2026-08-01,Staff salaries,Staff salaries,Salaries,TXN3701053,63726,,475048
+2026-08-03,Receipt INV-1804,Riya Resellers,Customer receipt,TXN3701054,,7040,482088
+2026-08-05,Receipt INV-1809,Riya Resellers,Customer receipt,TXN3701055,,13470,495558
+2026-08-05,Showroom rent,Showroom rent,Rent,TXN3701056,68951,,426607
+2026-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN3701057,120969,,305638
+2026-08-10,Receipt INV-1838,Walk-in customers,Customer receipt,TXN3701058,,21950,327588
+2026-08-10,Receipt INV-1839,Walk-in customers,Customer receipt,TXN3701059,,25550,353138
+2026-08-10,Receipt INV-1841,Walk-in customers,Customer receipt,TXN3701060,,14900,368038
+2026-08-10,Receipt INV-1842,Walk-in customers,Customer receipt,TXN3701061,,12420,380458
+2026-08-12,Electricity,Electricity,Utilities,TXN3701062,11943,,368515
+2026-08-14,Receipt INV-1843,Walk-in customers,Customer receipt,TXN3701063,,25160,393675
+2026-08-16,Advertising,Advertising,Marketing,TXN3701064,15481,,378194
+2026-08-20,Receipt INV-1848,Walk-in customers,Customer receipt,TXN3701065,,24250,402444
+2026-08-21,Receipt INV-1815,Riya Resellers,Customer receipt,TXN3701066,,7040,409484
+2026-08-21,Receipt INV-1829,Utsav Event Planners,Customer receipt,TXN3701067,,9810,419294
+2026-08-21,Receipt INV-1831,Utsav Event Planners,Customer receipt,TXN3701068,,11180,430474
+2026-08-22,Receipt INV-1851,Walk-in customers,Customer receipt,TXN3701069,,17030,447504
+2026-08-23,Receipt INV-1840,Riya Resellers,Customer receipt,TXN3701070,,7440,454944
+2026-08-24,Receipt INV-1852,Walk-in customers,Customer receipt,TXN3701071,,21780,476724
+2026-08-25,Material purchase,Bharat Supplies,Materials,TXN3701072,98975,,377749
+2026-08-25,Receipt INV-1853,Walk-in customers,Customer receipt,TXN3701073,,23340,401089
+2026-08-25,Receipt INV-1854,Walk-in customers,Customer receipt,TXN3701074,,12890,413979
+2026-08-26,Receipt INV-1855,Walk-in customers,Customer receipt,TXN3701075,,16500,430479
+2026-08-28,Owner drawings and tax,Proprietor,Drawings,TXN3701076,29200,,401279
+2026-08-28,Receipt INV-1857,Walk-in customers,Customer receipt,TXN3701077,,23380,424659
+2026-08-29,Receipt INV-1827,Riya Resellers,Customer receipt,TXN3701078,,11740,436399
+2026-08-29,Receipt INV-1836,Anand Uniforms,Customer receipt,TXN3701079,,13130,449529
+2026-08-31,Receipt INV-1858,Walk-in customers,Customer receipt,TXN3701080,,17320,466849
+2026-09-01,Staff salaries,Staff salaries,Salaries,TXN3701081,64372,,402477
+2026-09-02,Receipt INV-1859,Walk-in customers,Customer receipt,TXN3701082,,26590,429067
+2026-09-04,Receipt INV-1844,Riya Resellers,Customer receipt,TXN3701083,,10240,439307
+2026-09-05,Receipt INV-1837,Anand Uniforms,Customer receipt,TXN3701084,,14810,454117
+2026-09-05,Showroom rent,Showroom rent,Rent,TXN3701085,69474,,384643
+2026-09-06,Receipt INV-1845,Riya Resellers,Customer receipt,TXN3701086,,5550,390193
+2026-09-09,Receipt INV-1834,Utsav Event Planners,Customer receipt,TXN3701087,,10950,401143
+2026-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN3701088,155516,,245627
+2026-09-11,Receipt INV-1849,Utsav Event Planners,Customer receipt,TXN3701089,,8410,254037
+2026-09-12,Electricity,Electricity,Utilities,TXN3701090,12351,,241686
+2026-09-13,Receipt INV-1867,Walk-in customers,Customer receipt,TXN3701091,,26120,267806
+2026-09-15,Receipt INV-1835,Riya Resellers,Customer receipt,TXN3701092,,6730,274536
+2026-09-16,Advertising,Advertising,Marketing,TXN3701093,15563,,258973
+2026-09-16,Receipt INV-1870,Walk-in customers,Customer receipt,TXN3701094,,25360,284333
+2026-09-17,Receipt INV-1872,Walk-in customers,Customer receipt,TXN3701095,,27810,312143
+2026-09-18,Receipt INV-1847,Utsav Event Planners,Customer receipt,TXN3701096,,7060,319203
+2026-09-18,Receipt INV-1873,Walk-in customers,Customer receipt,TXN3701097,,22660,341863
+2026-09-18,Receipt INV-1874,Walk-in customers,Customer receipt,TXN3701098,,21200,363063
+2026-09-18,Receipt INV-1876,Walk-in customers,Customer receipt,TXN3701099,,32660,395723
+2026-09-18,Receipt INV-1877,Walk-in customers,Customer receipt,TXN3701100,,39590,435313
+2026-09-18,Receipt INV-1878,Walk-in customers,Customer receipt,TXN3701101,,27020,462333
+2026-09-19,Receipt INV-1880,Walk-in customers,Customer receipt,TXN3701102,,33970,496303
+2026-09-20,Receipt INV-1881,Walk-in customers,Customer receipt,TXN3701103,,38880,535183
+2026-09-23,Receipt INV-1850,Riya Resellers,Customer receipt,TXN3701104,,10970,546153
+2026-09-23,Receipt INV-1856,Utsav Event Planners,Customer receipt,TXN3701105,,12900,559053
+2026-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN3701106,127240,,431813
+2026-09-27,Receipt INV-1860,Utsav Event Planners,Customer receipt,TXN3701107,,14210,446023
+2026-09-28,Owner drawings and tax,Proprietor,Drawings,TXN3701108,36700,,409323
+2026-09-28,Receipt INV-1846,Utsav Event Planners,Customer receipt,TXN3701109,,13860,423183
+2026-10-01,Receipt INV-1885,Walk-in customers,Customer receipt,TXN3701110,,27450,450633
+2026-10-01,Staff salaries,Staff salaries,Salaries,TXN3701111,63423,,387210
+2026-10-05,Receipt INV-1863,Anand Uniforms,Customer receipt,TXN3701112,,5400,392610
+2026-10-05,Showroom rent,Showroom rent,Rent,TXN3701113,69355,,323255
+2026-10-06,Receipt INV-1862,Anand Uniforms,Customer receipt,TXN3701114,,4450,327705
+2026-10-07,Receipt INV-1868,Anand Uniforms,Customer receipt,TXN3701115,,4940,332645
+2026-10-08,Receipt INV-1891,Walk-in customers,Customer receipt,TXN3701116,,33130,365775
+2026-10-08,Receipt INV-1892,Walk-in customers,Customer receipt,TXN3701117,,41740,407515
+2026-10-09,Receipt INV-1893,Walk-in customers,Customer receipt,TXN3701118,,43320,450835
+2026-10-10,Material purchase,Bharat Supplies,Materials,TXN3701119,255191,,195644
+2026-10-10,Receipt INV-1865,Anand Uniforms,Customer receipt,TXN3701120,,4270,199914
+2026-10-12,Electricity,Electricity,Utilities,TXN3701121,12126,,187788
+2026-10-12,Receipt INV-1861,Riya Resellers,Customer receipt,TXN3701122,,23640,211428
+2026-10-13,Receipt INV-1866,Anand Uniforms,Customer receipt,TXN3701123,,6250,217678
+2026-10-13,Receipt INV-1871,Utsav Event Planners,Customer receipt,TXN3701124,,10700,228378
+2026-10-13,Receipt INV-1896,Walk-in customers,Customer receipt,TXN3701125,,28860,257238
+2026-10-13,Receipt INV-1897,Walk-in customers,Customer receipt,TXN3701126,,27830,285068
+2026-10-15,Receipt INV-1882,Riya Resellers,Customer receipt,TXN3701127,,13680,298748
+2026-10-15,Receipt INV-1898,Walk-in customers,Customer receipt,TXN3701128,,40060,338808
+2026-10-15,Receipt INV-1899,Walk-in customers,Customer receipt,TXN3701129,,25330,364138
+2026-10-16,Advertising,Advertising,Marketing,TXN3701130,15297,,348841
+2026-10-16,Receipt INV-1879,Utsav Event Planners,Customer receipt,TXN3701131,,7720,356561
+2026-10-18,Receipt INV-1875,Utsav Event Planners,Customer receipt,TXN3701132,,16000,372561
+2026-10-18,Receipt INV-1900,Walk-in customers,Customer receipt,TXN3701133,,30200,402761
+2026-10-19,Receipt INV-1901,Walk-in customers,Customer receipt,TXN3701134,,22490,425251
+2026-10-21,Receipt INV-1864,Riya Resellers,Customer receipt,TXN3701135,,22150,447401
+2026-10-21,Receipt INV-1889,Riya Resellers,Customer receipt,TXN3701136,,14370,461771
+2026-10-22,Receipt INV-1903,Walk-in customers,Customer receipt,TXN3701137,,44280,506051
+2026-10-25,Material purchase,Bharat Supplies,Materials,TXN3701138,208792,,297259
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN3701139,25800,,271459
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN3701140,25800,,245659
+2026-10-25,Receipt INV-1905,Walk-in customers,Customer receipt,TXN3701141,,28990,274649
+2026-10-26,Receipt INV-1890,Riya Resellers,Customer receipt,TXN3701142,,14110,288759
+2026-10-26,Receipt INV-1906,Walk-in customers,Customer receipt,TXN3701143,,24560,313319
+2026-10-26,Receipt INV-1907,Walk-in customers,Customer receipt,TXN3701144,,31820,345139
+2026-10-27,Receipt INV-1869,Utsav Event Planners,Customer receipt,TXN3701145,,16170,361309
+2026-10-27,Receipt INV-1908,Walk-in customers,Customer receipt,TXN3701146,,45630,406939
+2026-10-28,Owner drawings and tax,Proprietor,Drawings,TXN3701147,57500,,349439
+2026-10-28,Receipt INV-1884,Anand Uniforms,Customer receipt,TXN3701148,,8190,357629
+2026-10-29,Receipt INV-1909,Walk-in customers,Customer receipt,TXN3701149,,20010,377639
+2026-10-30,Receipt INV-1883,Utsav Event Planners,Customer receipt,TXN3701150,,10150,387789
+2026-10-31,Receipt INV-1888,Anand Uniforms,Customer receipt,TXN3701151,,24470,412259
+2026-11-01,Staff salaries,Staff salaries,Salaries,TXN3701152,64163,,348096
+2026-11-02,Receipt INV-1911,Walk-in customers,Customer receipt,TXN3701153,,44980,393076
+2026-11-05,Receipt INV-1915,Walk-in customers,Customer receipt,TXN3701154,,24560,417636
+2026-11-05,Showroom rent,Showroom rent,Rent,TXN3701155,67834,,349802
+2026-11-06,Receipt INV-1916,Walk-in customers,Customer receipt,TXN3701156,,36660,386462
+2026-11-08,Receipt INV-1917,Walk-in customers,Customer receipt,TXN3701157,,20660,407122
+2026-11-10,Material purchase,Bharat Supplies,Materials,TXN3701158,281063,,126059
+2026-11-10,Receipt INV-1887,Riya Resellers,Customer receipt,TXN3701159,,17020,143079
+2026-11-10,Receipt INV-1904,Riya Resellers,Customer receipt,TXN3701160,,18470,161549
+2026-11-12,Electricity,Electricity,Utilities,TXN3701161,12092,,149457
+2026-11-12,Receipt INV-1886,Utsav Event Planners,Customer receipt,TXN3701162,,106540,255997
+2026-11-14,Receipt INV-1920,Walk-in customers,Customer receipt,TXN3701163,,35140,291137
+2026-11-15,Receipt INV-1902,Anand Uniforms,Customer receipt,TXN3701164,,14080,305217
+2026-11-16,Advertising,Advertising,Marketing,TXN3701165,15403,,289814
+2026-11-17,Receipt INV-1921,Walk-in customers,Customer receipt,TXN3701166,,24670,314484
+2026-11-19,Receipt INV-1922,Walk-in customers,Customer receipt,TXN3701167,,37220,351704
+2026-11-21,Receipt INV-1894,Riya Resellers,Customer receipt,TXN3701168,,15630,367334
+2026-11-21,Receipt INV-1925,Walk-in customers,Customer receipt,TXN3701169,,43880,411214
+2026-11-22,Receipt INV-1910,Anand Uniforms,Customer receipt,TXN3701170,,16050,427264
+2026-11-22,Receipt INV-1926,Walk-in customers,Customer receipt,TXN3701171,,25140,452404
+2026-11-24,Receipt INV-1928,Walk-in customers,Customer receipt,TXN3701172,,31350,483754
+2026-11-24,Receipt INV-1929,Walk-in customers,Customer receipt,TXN3701173,,26060,509814
+2026-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN3701174,229961,,279853
+2026-11-26,Receipt INV-1895,Riya Resellers,Customer receipt,TXN3701175,,10430,290283
+2026-11-27,Receipt INV-1930,Walk-in customers,Customer receipt,TXN3701176,,27260,317543
+2026-11-28,Owner drawings and tax,Proprietor,Drawings,TXN3701177,64800,,252743
+2026-11-28,Receipt INV-1931,Walk-in customers,Customer receipt,TXN3701178,,35900,288643
+2026-11-28,Receipt INV-1932,Walk-in customers,Customer receipt,TXN3701179,,30970,319613
+2026-11-29,Receipt INV-1933,Walk-in customers,Customer receipt,TXN3701180,,37810,357423
+2026-11-30,Receipt INV-1934,Walk-in customers,Customer receipt,TXN3701181,,42070,399493
+2026-11-30,Receipt INV-1935,Walk-in customers,Customer receipt,TXN3701182,,27060,426553
+2026-11-30,Receipt INV-1936,Walk-in customers,Customer receipt,TXN3701183,,41490,468043

@@ -1,0 +1,886 @@
+date,description,vendor,category,transaction_id,withdrawal,deposit,balance
+2023-12-01,Engineer salaries,Engineer salaries,Salaries,TXN5300000,149071,,750929
+2023-12-05,Office rent,Office rent,Rent,TXN5300001,37462,,713467
+2023-12-07,Receipt INV-1005,Walk-in repairs,Customer receipt,TXN5300002,,30590,744057
+2023-12-09,Internet and software,Internet and software,Utilities,TXN5300003,16932,,727125
+2023-12-10,Material purchase,Bharat Supplies,Materials,TXN5300004,120667,,606458
+2023-12-21,Travel,Travel,Logistics,TXN5300005,13181,,593277
+2023-12-22,Receipt INV-1015,Walk-in repairs,Customer receipt,TXN5300006,,35740,629017
+2023-12-25,Material purchase,Bharat Supplies,Materials,TXN5300007,98728,,530289
+2023-12-28,Owner drawings and tax,Proprietor,Drawings,TXN5300008,90800,,439489
+2023-12-30,Receipt INV-1002,Medicare Labs,Customer receipt,TXN5300009,,29570,469059
+2023-12-31,Receipt INV-1006,Harbor Logistics,Customer receipt,TXN5300010,,17540,486599
+2024-01-01,Engineer salaries,Engineer salaries,Salaries,TXN5300011,152701,,333898
+2024-01-02,Receipt INV-1004,Harbor Logistics,Customer receipt,TXN5300012,,25250,359148
+2024-01-03,Receipt INV-1001,Greenfield Schools,Customer receipt,TXN5300013,,58940,418088
+2024-01-04,Receipt INV-1009,Harbor Logistics,Customer receipt,TXN5300014,,14330,432418
+2024-01-05,Office rent,Office rent,Rent,TXN5300015,39220,,393198
+2024-01-08,Receipt INV-1023,Walk-in repairs,Customer receipt,TXN5300016,,32320,425518
+2024-01-09,Internet and software,Internet and software,Utilities,TXN5300017,17540,,407978
+2024-01-09,Receipt INV-1008,Greenfield Schools,Customer receipt,TXN5300018,,37750,445728
+2024-01-10,Material purchase,Bharat Supplies,Materials,TXN5300019,132699,,313029
+2024-01-11,Receipt INV-1012,Greenfield Schools,Customer receipt,TXN5300020,,60620,373649
+2024-01-12,Receipt INV-1024,Walk-in repairs,Customer receipt,TXN5300021,,24290,397939
+2024-01-13,Receipt INV-1013,Skyline Realty,Customer receipt,TXN5300022,,23800,421739
+2024-01-14,Receipt INV-1010,Harbor Logistics,Customer receipt,TXN5300023,,12540,434279
+2024-01-15,Receipt INV-1014,Medicare Labs,Customer receipt,TXN5300024,,24070,458349
+2024-01-20,Receipt INV-1007,Harbor Logistics,Customer receipt,TXN5300025,,27380,485729
+2024-01-21,Receipt INV-1016,Medicare Labs,Customer receipt,TXN5300026,,21120,506849
+2024-01-21,Travel,Travel,Logistics,TXN5300027,13209,,493640
+2024-01-23,Receipt INV-1017,Skyline Realty,Customer receipt,TXN5300028,,29240,522880
+2024-01-23,Receipt INV-1018,Medicare Labs,Customer receipt,TXN5300029,,22230,545110
+2024-01-23,Receipt INV-1034,Walk-in repairs,Customer receipt,TXN5300030,,24790,569900
+2024-01-25,Material purchase,Bharat Supplies,Materials,TXN5300031,108572,,461328
+2024-01-25,Receipt INV-1011,Medicare Labs,Customer receipt,TXN5300032,,27870,489198
+2024-01-28,Owner drawings and tax,Proprietor,Drawings,TXN5300033,90800,,398398
+2024-01-30,Receipt INV-1003,Skyline Realty,Customer receipt,TXN5300034,,35550,433948
+2024-02-01,Engineer salaries,Engineer salaries,Salaries,TXN5300035,151096,,282852
+2024-02-01,Receipt INV-1021,Skyline Realty,Customer receipt,TXN5300036,,30780,313632
+2024-02-03,Receipt INV-1020,Medicare Labs,Customer receipt,TXN5300037,,20460,334092
+2024-02-05,Office rent,Office rent,Rent,TXN5300038,39412,,294680
+2024-02-06,Receipt INV-1022,Harbor Logistics,Customer receipt,TXN5300039,,19560,314240
+2024-02-06,Receipt INV-1041,Walk-in repairs,Customer receipt,TXN5300040,,15810,330050
+2024-02-06,Receipt INV-1042,Walk-in repairs,Customer receipt,TXN5300041,,7580,337630
+2024-02-09,Internet and software,Internet and software,Utilities,TXN5300042,17511,,320119
+2024-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300043,104429,,215690
+2024-02-10,Receipt INV-1019,Greenfield Schools,Customer receipt,TXN5300044,,38640,254330
+2024-02-10,Receipt INV-1028,Greenfield Schools,Customer receipt,TXN5300045,,43300,297630
+2024-02-11,Receipt INV-1044,Walk-in repairs,Customer receipt,TXN5300046,,7520,305150
+2024-02-12,Receipt INV-1026,Harbor Logistics,Customer receipt,TXN5300047,,18020,323170
+2024-02-14,Receipt INV-1027,Skyline Realty,Customer receipt,TXN5300048,,37750,360920
+2024-02-15,Receipt INV-1045,Walk-in repairs,Customer receipt,TXN5300049,,11240,372160
+2024-02-16,Receipt INV-1030,Greenfield Schools,Customer receipt,TXN5300050,,37560,409720
+2024-02-16,Receipt INV-1035,Greenfield Schools,Customer receipt,TXN5300051,,31490,441210
+2024-02-17,Receipt INV-1046,Walk-in repairs,Customer receipt,TXN5300052,,13660,454870
+2024-02-18,Receipt INV-1031,Harbor Logistics,Customer receipt,TXN5300053,,33990,488860
+2024-02-19,Receipt INV-1025,Medicare Labs,Customer receipt,TXN5300054,,24260,513120
+2024-02-21,Travel,Travel,Logistics,TXN5300055,13564,,499556
+2024-02-22,Receipt INV-1036,Medicare Labs,Customer receipt,TXN5300056,,28060,527616
+2024-02-25,Material purchase,Bharat Supplies,Materials,TXN5300057,85442,,442174
+2024-02-26,Receipt INV-1053,Walk-in repairs,Customer receipt,TXN5300058,,10240,452414
+2024-02-28,Owner drawings and tax,Proprietor,Drawings,TXN5300059,89000,,363414
+2024-02-28,Receipt INV-1029,Harbor Logistics,Customer receipt,TXN5300060,,32310,395724
+2024-02-29,Receipt INV-1037,Greenfield Schools,Customer receipt,TXN5300061,,32630,428354
+2024-03-01,Engineer salaries,Engineer salaries,Salaries,TXN5300062,153378,,274976
+2024-03-03,Receipt INV-1043,Medicare Labs,Customer receipt,TXN5300063,,52330,327306
+2024-03-05,Office rent,Office rent,Rent,TXN5300064,39677,,287629
+2024-03-05,Receipt INV-1038,Medicare Labs,Customer receipt,TXN5300065,,27450,315079
+2024-03-05,Receipt INV-1040,Harbor Logistics,Customer receipt,TXN5300066,,83130,398209
+2024-03-07,Receipt INV-1033,Medicare Labs,Customer receipt,TXN5300067,,22150,420359
+2024-03-08,Receipt INV-1032,Skyline Realty,Customer receipt,TXN5300068,,34510,454869
+2024-03-09,Internet and software,Internet and software,Utilities,TXN5300069,17650,,437219
+2024-03-10,Material purchase,Bharat Supplies,Materials,TXN5300070,136499,,300720
+2024-03-11,Receipt INV-1059,Walk-in repairs,Customer receipt,TXN5300071,,16320,317040
+2024-03-15,Receipt INV-1039,Skyline Realty,Customer receipt,TXN5300072,,30790,347830
+2024-03-16,Receipt INV-1064,Walk-in repairs,Customer receipt,TXN5300073,,15900,363730
+2024-03-17,Receipt INV-1051,Greenfield Schools,Customer receipt,TXN5300074,,24920,388650
+2024-03-18,Receipt INV-1066,Walk-in repairs,Customer receipt,TXN5300075,,16230,404880
+2024-03-19,Receipt INV-1049,Greenfield Schools,Customer receipt,TXN5300076,,29500,434380
+2024-03-21,Travel,Travel,Logistics,TXN5300077,13312,,421068
+2024-03-22,Receipt INV-1054,Medicare Labs,Customer receipt,TXN5300078,,33530,454598
+2024-03-25,Material purchase,Bharat Supplies,Materials,TXN5300079,111681,,342917
+2024-03-25,Receipt INV-1069,Walk-in repairs,Customer receipt,TXN5300080,,15860,358777
+2024-03-27,Receipt INV-1048,Greenfield Schools,Customer receipt,TXN5300081,,24950,383727
+2024-03-27,Receipt INV-1055,Greenfield Schools,Customer receipt,TXN5300082,,69250,452977
+2024-03-28,Owner drawings and tax,Proprietor,Drawings,TXN5300083,103000,,349977
+2024-03-29,Receipt INV-1071,Walk-in repairs,Customer receipt,TXN5300084,,24250,374227
+2024-03-31,Receipt INV-1050,Greenfield Schools,Customer receipt,TXN5300085,,34350,408577
+2024-04-01,Engineer salaries,Engineer salaries,Salaries,TXN5300086,155777,,252800
+2024-04-01,Receipt INV-1057,Skyline Realty,Customer receipt,TXN5300087,,33990,286790
+2024-04-03,Receipt INV-1058,Harbor Logistics,Customer receipt,TXN5300088,,31070,317860
+2024-04-05,Office rent,Office rent,Rent,TXN5300089,40495,,277365
+2024-04-05,Receipt INV-1060,Medicare Labs,Customer receipt,TXN5300090,,59760,337125
+2024-04-07,Receipt INV-1052,Skyline Realty,Customer receipt,TXN5300091,,49290,386415
+2024-04-07,Receipt INV-1077,Walk-in repairs,Customer receipt,TXN5300092,,33350,419765
+2024-04-09,Internet and software,Internet and software,Utilities,TXN5300093,17592,,402173
+2024-04-10,Material purchase,Bharat Supplies,Materials,TXN5300094,109052,,293121
+2024-04-11,Receipt INV-1062,Greenfield Schools,Customer receipt,TXN5300095,,45680,338801
+2024-04-13,Receipt INV-1068,Harbor Logistics,Customer receipt,TXN5300096,,19690,358491
+2024-04-13,Receipt INV-1082,Walk-in repairs,Customer receipt,TXN5300097,,24480,382971
+2024-04-14,Receipt INV-1047,Skyline Realty,Customer receipt,TXN5300098,,34440,417411
+2024-04-15,Receipt INV-1056,Medicare Labs,Customer receipt,TXN5300099,,55770,473181
+2024-04-17,Receipt INV-1061,Skyline Realty,Customer receipt,TXN5300100,,54400,527581
+2024-04-21,Travel,Travel,Logistics,TXN5300101,13731,,513850
+2024-04-23,Receipt INV-1070,Greenfield Schools,Customer receipt,TXN5300102,,40260,554110
+2024-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300103,89225,,464885
+2024-04-27,Receipt INV-1065,Harbor Logistics,Customer receipt,TXN5300104,,31580,496465
+2024-04-28,Owner drawings and tax,Proprietor,Drawings,TXN5300105,91400,,405065
+2024-04-30,Receipt INV-1075,Skyline Realty,Customer receipt,TXN5300106,,36050,441115
+2024-05-01,Engineer salaries,Engineer salaries,Salaries,TXN5300107,157631,,283484
+2024-05-02,Receipt INV-1067,Harbor Logistics,Customer receipt,TXN5300108,,19490,302974
+2024-05-04,Receipt INV-1095,Walk-in repairs,Customer receipt,TXN5300109,,26120,329094
+2024-05-05,Office rent,Office rent,Rent,TXN5300110,40292,,288802
+2024-05-05,Receipt INV-1076,Harbor Logistics,Customer receipt,TXN5300111,,92220,381022
+2024-05-06,Receipt INV-1078,Medicare Labs,Customer receipt,TXN5300112,,25500,406522
+2024-05-06,Receipt INV-1081,Greenfield Schools,Customer receipt,TXN5300113,,23880,430402
+2024-05-07,Receipt INV-1063,Harbor Logistics,Customer receipt,TXN5300114,,27310,457712
+2024-05-09,Internet and software,Internet and software,Utilities,TXN5300115,18131,,439581
+2024-05-09,Receipt INV-1074,Medicare Labs,Customer receipt,TXN5300116,,31070,470651
+2024-05-10,Material purchase,Bharat Supplies,Materials,TXN5300117,120822,,349829
+2024-05-10,Receipt INV-1073,Greenfield Schools,Customer receipt,TXN5300118,,23700,373529
+2024-05-11,Receipt INV-1080,Skyline Realty,Customer receipt,TXN5300119,,36650,410179
+2024-05-11,Receipt INV-1084,Medicare Labs,Customer receipt,TXN5300120,,16120,426299
+2024-05-16,Receipt INV-1087,Medicare Labs,Customer receipt,TXN5300121,,20400,446699
+2024-05-17,Receipt INV-1085,Greenfield Schools,Customer receipt,TXN5300122,,24160,470859
+2024-05-21,Travel,Travel,Logistics,TXN5300123,13749,,457110
+2024-05-25,Material purchase,Bharat Supplies,Materials,TXN5300124,98855,,358255
+2024-05-25,Receipt INV-1089,Greenfield Schools,Customer receipt,TXN5300125,,23230,381485
+2024-05-25,Receipt INV-1091,Greenfield Schools,Customer receipt,TXN5300126,,16800,398285
+2024-05-26,Receipt INV-1083,Greenfield Schools,Customer receipt,TXN5300127,,16230,414515
+2024-05-27,Receipt INV-1092,Medicare Labs,Customer receipt,TXN5300128,,32870,447385
+2024-05-28,Owner drawings and tax,Proprietor,Drawings,TXN5300129,97200,,350185
+2024-05-28,Receipt INV-1086,Greenfield Schools,Customer receipt,TXN5300130,,15290,365475
+2024-05-29,Receipt INV-1094,Harbor Logistics,Customer receipt,TXN5300131,,20580,386055
+2024-05-31,Receipt INV-1108,Walk-in repairs,Customer receipt,TXN5300132,,37040,423095
+2024-06-01,Engineer salaries,Engineer salaries,Salaries,TXN5300133,160542,,262553
+2024-06-03,Receipt INV-1096,Greenfield Schools,Customer receipt,TXN5300134,,13960,276513
+2024-06-05,Office rent,Office rent,Rent,TXN5300135,40652,,235861
+2024-06-05,Receipt INV-1088,Medicare Labs,Customer receipt,TXN5300136,,27110,262971
+2024-06-06,Receipt INV-1072,Skyline Realty,Customer receipt,TXN5300137,,29350,292321
+2024-06-06,Receipt INV-1090,Greenfield Schools,Customer receipt,TXN5300138,,26760,319081
+2024-06-09,Internet and software,Internet and software,Utilities,TXN5300139,18106,,300975
+2024-06-09,Receipt INV-1079,Skyline Realty,Customer receipt,TXN5300140,,41680,342655
+2024-06-09,Receipt INV-1102,Harbor Logistics,Customer receipt,TXN5300141,,38410,381065
+2024-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300142,146952,,234113
+2024-06-11,Receipt INV-1103,Harbor Logistics,Customer receipt,TXN5300143,,39070,273183
+2024-06-11,Receipt INV-1113,Walk-in repairs,Customer receipt,TXN5300144,,29280,302463
+2024-06-12,Receipt INV-1101,Medicare Labs,Customer receipt,TXN5300145,,27670,330133
+2024-06-12,Receipt INV-1104,Greenfield Schools,Customer receipt,TXN5300146,,20920,351053
+2024-06-13,Receipt INV-1116,Walk-in repairs,Customer receipt,TXN5300147,,30380,381433
+2024-06-14,Receipt INV-1097,Greenfield Schools,Customer receipt,TXN5300148,,12430,393863
+2024-06-14,Receipt INV-1100,Greenfield Schools,Customer receipt,TXN5300149,,18190,412053
+2024-06-19,Receipt INV-1120,Walk-in repairs,Customer receipt,TXN5300150,,35290,447343
+2024-06-20,Receipt INV-1093,Skyline Realty,Customer receipt,TXN5300151,,132140,579483
+2024-06-21,Travel,Travel,Logistics,TXN5300152,14125,,565358
+2024-06-22,Receipt INV-1099,Medicare Labs,Customer receipt,TXN5300153,,38620,603978
+2024-06-24,Receipt INV-1109,Greenfield Schools,Customer receipt,TXN5300154,,25500,629478
+2024-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300155,120233,,509245
+2024-06-26,Receipt INV-1106,Greenfield Schools,Customer receipt,TXN5300156,,19940,529185
+2024-06-28,Owner drawings and tax,Proprietor,Drawings,TXN5300157,100900,,428285
+2024-06-28,Receipt INV-1098,Medicare Labs,Customer receipt,TXN5300158,,37330,465615
+2024-07-01,Engineer salaries,Engineer salaries,Salaries,TXN5300159,163685,,301930
+2024-07-03,Receipt INV-1112,Harbor Logistics,Customer receipt,TXN5300160,,12990,314920
+2024-07-04,Receipt INV-1105,Greenfield Schools,Customer receipt,TXN5300161,,23000,337920
+2024-07-05,Office rent,Office rent,Rent,TXN5300162,40862,,297058
+2024-07-06,Receipt INV-1115,Harbor Logistics,Customer receipt,TXN5300163,,19810,316868
+2024-07-07,Receipt INV-1107,Greenfield Schools,Customer receipt,TXN5300164,,16890,333758
+2024-07-07,Receipt INV-1131,Walk-in repairs,Customer receipt,TXN5300165,,26620,360378
+2024-07-09,Internet and software,Internet and software,Utilities,TXN5300166,18385,,341993
+2024-07-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300167,125515,,216478
+2024-07-11,Receipt INV-1119,Greenfield Schools,Customer receipt,TXN5300168,,24050,240528
+2024-07-12,Receipt INV-1110,Medicare Labs,Customer receipt,TXN5300169,,150690,391218
+2024-07-12,Receipt INV-1133,Walk-in repairs,Customer receipt,TXN5300170,,33590,424808
+2024-07-16,Receipt INV-1118,Greenfield Schools,Customer receipt,TXN5300171,,37960,462768
+2024-07-21,Receipt INV-1139,Walk-in repairs,Customer receipt,TXN5300172,,21320,484088
+2024-07-21,Travel,Travel,Logistics,TXN5300173,14372,,469716
+2024-07-23,Receipt INV-1122,Harbor Logistics,Customer receipt,TXN5300174,,20180,489896
+2024-07-25,Material purchase,Bharat Supplies,Materials,TXN5300175,102694,,387202
+2024-07-25,Receipt INV-1126,Greenfield Schools,Customer receipt,TXN5300176,,48810,436012
+2024-07-26,Receipt INV-1114,Skyline Realty,Customer receipt,TXN5300177,,19380,455392
+2024-07-27,Receipt INV-1117,Harbor Logistics,Customer receipt,TXN5300178,,23270,478662
+2024-07-28,Owner drawings and tax,Proprietor,Drawings,TXN5300179,101000,,377662
+2024-07-30,Receipt INV-1111,Skyline Realty,Customer receipt,TXN5300180,,15470,393132
+2024-07-31,Receipt INV-1127,Greenfield Schools,Customer receipt,TXN5300181,,21990,415122
+2024-08-01,Engineer salaries,Engineer salaries,Salaries,TXN5300182,165719,,249403
+2024-08-01,Receipt INV-1130,Harbor Logistics,Customer receipt,TXN5300183,,27690,277093
+2024-08-02,Receipt INV-1128,Medicare Labs,Customer receipt,TXN5300184,,65860,342953
+2024-08-02,Receipt INV-1132,Harbor Logistics,Customer receipt,TXN5300185,,17030,359983
+2024-08-05,Office rent,Office rent,Rent,TXN5300186,41921,,318062
+2024-08-05,Receipt INV-1121,Skyline Realty,Customer receipt,TXN5300187,,29410,347472
+2024-08-07,Receipt INV-1135,Harbor Logistics,Customer receipt,TXN5300188,,25930,373402
+2024-08-08,Receipt INV-1124,Harbor Logistics,Customer receipt,TXN5300189,,14540,387942
+2024-08-09,Internet and software,Internet and software,Utilities,TXN5300190,18627,,369315
+2024-08-09,Receipt INV-1149,Walk-in repairs,Customer receipt,TXN5300191,,21090,390405
+2024-08-10,Material purchase,Bharat Supplies,Materials,TXN5300192,137022,,253383
+2024-08-12,Receipt INV-1136,Skyline Realty,Customer receipt,TXN5300193,,44820,298203
+2024-08-12,Receipt INV-1138,Skyline Realty,Customer receipt,TXN5300194,,40600,338803
+2024-08-13,Receipt INV-1137,Medicare Labs,Customer receipt,TXN5300195,,61800,400603
+2024-08-15,Receipt INV-1125,Skyline Realty,Customer receipt,TXN5300196,,31400,432003
+2024-08-18,Receipt INV-1140,Greenfield Schools,Customer receipt,TXN5300197,,33250,465253
+2024-08-19,Receipt INV-1142,Greenfield Schools,Customer receipt,TXN5300198,,32290,497543
+2024-08-21,Receipt INV-1129,Skyline Realty,Customer receipt,TXN5300199,,42860,540403
+2024-08-21,Receipt INV-1157,Walk-in repairs,Customer receipt,TXN5300200,,26030,566433
+2024-08-21,Travel,Travel,Logistics,TXN5300201,14340,,552093
+2024-08-22,Receipt INV-1134,Greenfield Schools,Customer receipt,TXN5300202,,28390,580483
+2024-08-24,Receipt INV-1158,Walk-in repairs,Customer receipt,TXN5300203,,13840,594323
+2024-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300204,112108,,482215
+2024-08-25,Receipt INV-1123,Skyline Realty,Customer receipt,TXN5300205,,24990,507205
+2024-08-27,Receipt INV-1145,Greenfield Schools,Customer receipt,TXN5300206,,38000,545205
+2024-08-28,Owner drawings and tax,Proprietor,Drawings,TXN5300207,104400,,440805
+2024-08-28,Receipt INV-1161,Walk-in repairs,Customer receipt,TXN5300208,,18150,458955
+2024-08-29,Receipt INV-1143,Greenfield Schools,Customer receipt,TXN5300209,,21360,480315
+2024-09-01,Engineer salaries,Engineer salaries,Salaries,TXN5300210,167170,,313145
+2024-09-03,Receipt INV-1148,Harbor Logistics,Customer receipt,TXN5300211,,71920,385065
+2024-09-05,Office rent,Office rent,Rent,TXN5300212,42848,,342217
+2024-09-05,Receipt INV-1147,Skyline Realty,Customer receipt,TXN5300213,,21270,363487
+2024-09-05,Receipt INV-1151,Skyline Realty,Customer receipt,TXN5300214,,19790,383277
+2024-09-06,Receipt INV-1153,Medicare Labs,Customer receipt,TXN5300215,,44680,427957
+2024-09-08,Receipt INV-1144,Greenfield Schools,Customer receipt,TXN5300216,,32620,460577
+2024-09-09,Internet and software,Internet and software,Utilities,TXN5300217,18805,,441772
+2024-09-10,Material purchase,Bharat Supplies,Materials,TXN5300218,152527,,289245
+2024-09-11,Receipt INV-1154,Skyline Realty,Customer receipt,TXN5300219,,20640,309885
+2024-09-13,Receipt INV-1167,Walk-in repairs,Customer receipt,TXN5300220,,52030,361915
+2024-09-17,Receipt INV-1146,Medicare Labs,Customer receipt,TXN5300221,,29440,391355
+2024-09-18,Receipt INV-1156,Greenfield Schools,Customer receipt,TXN5300222,,39920,431275
+2024-09-19,Receipt INV-1141,Harbor Logistics,Customer receipt,TXN5300223,,16260,447535
+2024-09-20,Receipt INV-1152,Greenfield Schools,Customer receipt,TXN5300224,,53340,500875
+2024-09-21,Travel,Travel,Logistics,TXN5300225,14440,,486435
+2024-09-23,Receipt INV-1162,Medicare Labs,Customer receipt,TXN5300226,,43290,529725
+2024-09-23,Receipt INV-1163,Greenfield Schools,Customer receipt,TXN5300227,,39340,569065
+2024-09-23,Receipt INV-1164,Medicare Labs,Customer receipt,TXN5300228,,42230,611295
+2024-09-24,Receipt INV-1159,Harbor Logistics,Customer receipt,TXN5300229,,69930,681225
+2024-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300230,124794,,556431
+2024-09-25,Receipt INV-1176,Walk-in repairs,Customer receipt,TXN5300231,,29710,586141
+2024-09-28,Owner drawings and tax,Proprietor,Drawings,TXN5300232,110500,,475641
+2024-09-28,Receipt INV-1155,Greenfield Schools,Customer receipt,TXN5300233,,35950,511591
+2024-09-29,Receipt INV-1166,Harbor Logistics,Customer receipt,TXN5300234,,12640,524231
+2024-10-01,Engineer salaries,Engineer salaries,Salaries,TXN5300235,164727,,359504
+2024-10-02,Receipt INV-1150,Skyline Realty,Customer receipt,TXN5300236,,26680,386184
+2024-10-05,Office rent,Office rent,Rent,TXN5300237,42227,,343957
+2024-10-07,Receipt INV-1168,Medicare Labs,Customer receipt,TXN5300238,,30790,374747
+2024-10-09,Internet and software,Internet and software,Utilities,TXN5300239,19325,,355422
+2024-10-09,Receipt INV-1185,Walk-in repairs,Customer receipt,TXN5300240,,26250,381672
+2024-10-10,Material purchase,Bharat Supplies,Materials,TXN5300241,136582,,245090
+2024-10-13,Receipt INV-1160,Skyline Realty,Customer receipt,TXN5300242,,20180,265270
+2024-10-13,Receipt INV-1171,Harbor Logistics,Customer receipt,TXN5300243,,14410,279680
+2024-10-20,Receipt INV-1169,Harbor Logistics,Customer receipt,TXN5300244,,21720,301400
+2024-10-20,Receipt INV-1172,Medicare Labs,Customer receipt,TXN5300245,,47910,349310
+2024-10-21,Receipt INV-1173,Greenfield Schools,Customer receipt,TXN5300246,,62790,412100
+2024-10-21,Receipt INV-1178,Harbor Logistics,Customer receipt,TXN5300247,,21910,434010
+2024-10-21,Receipt INV-1192,Walk-in repairs,Customer receipt,TXN5300248,,30890,464900
+2024-10-21,Receipt INV-1193,Walk-in repairs,Customer receipt,TXN5300249,,31190,496090
+2024-10-21,Travel,Travel,Logistics,TXN5300250,14697,,481393
+2024-10-23,Receipt INV-1179,Greenfield Schools,Customer receipt,TXN5300251,,77460,558853
+2024-10-24,Receipt INV-1170,Medicare Labs,Customer receipt,TXN5300252,,23630,582483
+2024-10-25,Material purchase,Bharat Supplies,Materials,TXN5300253,111748,,470735
+2024-10-25,Receipt INV-1180,Harbor Logistics,Customer receipt,TXN5300254,,14850,485585
+2024-10-27,Receipt INV-1181,Greenfield Schools,Customer receipt,TXN5300255,,25600,511185
+2024-10-28,Owner drawings and tax,Proprietor,Drawings,TXN5300256,108700,,402485
+2024-10-28,Receipt INV-1165,Skyline Realty,Customer receipt,TXN5300257,,49100,451585
+2024-10-30,Receipt INV-1175,Harbor Logistics,Customer receipt,TXN5300258,,19000,470585
+2024-10-31,Receipt INV-1198,Walk-in repairs,Customer receipt,TXN5300259,,15200,485785
+2024-11-01,Engineer salaries,Engineer salaries,Salaries,TXN5300260,168747,,317038
+2024-11-01,Receipt INV-1186,Greenfield Schools,Customer receipt,TXN5300261,,23280,340318
+2024-11-04,Receipt INV-1182,Medicare Labs,Customer receipt,TXN5300262,,32700,373018
+2024-11-05,Office rent,Office rent,Rent,TXN5300263,43974,,329044
+2024-11-06,Receipt INV-1174,Skyline Realty,Customer receipt,TXN5300264,,51490,380534
+2024-11-08,Receipt INV-1188,Greenfield Schools,Customer receipt,TXN5300265,,36090,416624
+2024-11-09,Internet and software,Internet and software,Utilities,TXN5300266,19575,,397049
+2024-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300267,132022,,265027
+2024-11-10,Receipt INV-1177,Skyline Realty,Customer receipt,TXN5300268,,38780,303807
+2024-11-11,Receipt INV-1203,Walk-in repairs,Customer receipt,TXN5300269,,29610,333417
+2024-11-16,Receipt INV-1184,Harbor Logistics,Customer receipt,TXN5300270,,140580,473997
+2024-11-16,Receipt INV-1190,Greenfield Schools,Customer receipt,TXN5300271,,23140,497137
+2024-11-17,Receipt INV-1194,Greenfield Schools,Customer receipt,TXN5300272,,17710,514847
+2024-11-19,Receipt INV-1189,Greenfield Schools,Customer receipt,TXN5300273,,38880,553727
+2024-11-21,Receipt INV-1207,Walk-in repairs,Customer receipt,TXN5300274,,27580,581307
+2024-11-21,Travel,Travel,Logistics,TXN5300275,14744,,566563
+2024-11-23,Receipt INV-1183,Skyline Realty,Customer receipt,TXN5300276,,27440,594003
+2024-11-25,Material purchase,Bharat Supplies,Materials,TXN5300277,108018,,485985
+2024-11-27,Receipt INV-1195,Skyline Realty,Customer receipt,TXN5300278,,24750,510735
+2024-11-28,Owner drawings and tax,Proprietor,Drawings,TXN5300279,105300,,405435
+2024-11-28,Receipt INV-1200,Medicare Labs,Customer receipt,TXN5300280,,34550,439985
+2024-11-29,Receipt INV-1187,Skyline Realty,Customer receipt,TXN5300281,,44650,484635
+2024-11-29,Receipt INV-1196,Medicare Labs,Customer receipt,TXN5300282,,46920,531555
+2024-11-29,Receipt INV-1199,Greenfield Schools,Customer receipt,TXN5300283,,27070,558625
+2024-11-30,Receipt INV-1216,Walk-in repairs,Customer receipt,TXN5300284,,36270,594895
+2024-12-01,Engineer salaries,Engineer salaries,Salaries,TXN5300285,172153,,422742
+2024-12-03,Receipt INV-1202,Harbor Logistics,Customer receipt,TXN5300286,,19480,442222
+2024-12-05,Office rent,Office rent,Rent,TXN5300287,44174,,398048
+2024-12-06,Receipt INV-1191,Skyline Realty,Customer receipt,TXN5300288,,20770,418818
+2024-12-06,Receipt INV-1197,Medicare Labs,Customer receipt,TXN5300289,,33520,452338
+2024-12-09,Internet and software,Internet and software,Utilities,TXN5300290,19670,,432668
+2024-12-10,Material purchase,Bharat Supplies,Materials,TXN5300291,165686,,266982
+2024-12-13,Receipt INV-1204,Harbor Logistics,Customer receipt,TXN5300292,,22590,289572
+2024-12-14,Receipt INV-1221,Walk-in repairs,Customer receipt,TXN5300293,,19530,309102
+2024-12-18,Receipt INV-1206,Medicare Labs,Customer receipt,TXN5300294,,30970,340072
+2024-12-19,Receipt INV-1212,Medicare Labs,Customer receipt,TXN5300295,,42480,382552
+2024-12-19,Receipt INV-1227,Walk-in repairs,Customer receipt,TXN5300296,,31460,414012
+2024-12-20,Receipt INV-1211,Greenfield Schools,Customer receipt,TXN5300297,,27300,441312
+2024-12-20,Receipt INV-1214,Medicare Labs,Customer receipt,TXN5300298,,40820,482132
+2024-12-21,Receipt INV-1229,Walk-in repairs,Customer receipt,TXN5300299,,27690,509822
+2024-12-21,Travel,Travel,Logistics,TXN5300300,14939,,494883
+2024-12-22,Receipt INV-1210,Greenfield Schools,Customer receipt,TXN5300301,,30480,525363
+2024-12-22,Receipt INV-1230,Walk-in repairs,Customer receipt,TXN5300302,,24690,550053
+2024-12-23,Receipt INV-1213,Skyline Realty,Customer receipt,TXN5300303,,47960,598013
+2024-12-25,Material purchase,Bharat Supplies,Materials,TXN5300304,135562,,462451
+2024-12-25,Receipt INV-1201,Skyline Realty,Customer receipt,TXN5300305,,59400,521851
+2024-12-27,Receipt INV-1215,Greenfield Schools,Customer receipt,TXN5300306,,30020,551871
+2024-12-27,Receipt INV-1217,Greenfield Schools,Customer receipt,TXN5300307,,41140,593011
+2024-12-28,Owner drawings and tax,Proprietor,Drawings,TXN5300308,117700,,475311
+2024-12-30,Receipt INV-1205,Harbor Logistics,Customer receipt,TXN5300309,,37590,512901
+2025-01-01,Engineer salaries,Engineer salaries,Salaries,TXN5300310,175580,,337321
+2025-01-02,Receipt INV-1209,Harbor Logistics,Customer receipt,TXN5300311,,36200,373521
+2025-01-05,Office rent,Office rent,Rent,TXN5300312,45219,,328302
+2025-01-06,Receipt INV-1208,Greenfield Schools,Customer receipt,TXN5300313,,39230,367532
+2025-01-07,Receipt INV-1220,Harbor Logistics,Customer receipt,TXN5300314,,43920,411452
+2025-01-09,Internet and software,Internet and software,Utilities,TXN5300315,20205,,391247
+2025-01-09,Receipt INV-1223,Medicare Labs,Customer receipt,TXN5300316,,28920,420167
+2025-01-10,Material purchase,Bharat Supplies,Materials,TXN5300317,150844,,269323
+2025-01-10,Receipt INV-1239,Walk-in repairs,Customer receipt,TXN5300318,,22210,291533
+2025-01-11,Receipt INV-1228,Harbor Logistics,Customer receipt,TXN5300319,,70850,362383
+2025-01-12,Receipt INV-1225,Medicare Labs,Customer receipt,TXN5300320,,39540,401923
+2025-01-13,Receipt INV-1222,Medicare Labs,Customer receipt,TXN5300321,,33140,435063
+2025-01-13,Receipt INV-1241,Walk-in repairs,Customer receipt,TXN5300322,,28100,463163
+2025-01-15,Receipt INV-1231,Skyline Realty,Customer receipt,TXN5300323,,27070,490233
+2025-01-16,Receipt INV-1218,Medicare Labs,Customer receipt,TXN5300324,,36400,526633
+2025-01-16,Receipt INV-1245,Walk-in repairs,Customer receipt,TXN5300325,,17330,543963
+2025-01-18,Receipt INV-1226,Greenfield Schools,Customer receipt,TXN5300326,,50120,594083
+2025-01-21,Travel,Travel,Logistics,TXN5300327,15074,,579009
+2025-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300328,123417,,455592
+2025-01-25,Receipt INV-1250,Walk-in repairs,Customer receipt,TXN5300329,,23950,479542
+2025-01-26,Receipt INV-1233,Greenfield Schools,Customer receipt,TXN5300330,,52880,532422
+2025-01-27,Receipt INV-1219,Skyline Realty,Customer receipt,TXN5300331,,28290,560712
+2025-01-27,Receipt INV-1236,Medicare Labs,Customer receipt,TXN5300332,,52110,612822
+2025-01-28,Owner drawings and tax,Proprietor,Drawings,TXN5300333,112700,,500122
+2025-01-28,Receipt INV-1224,Skyline Realty,Customer receipt,TXN5300334,,52640,552762
+2025-02-01,Engineer salaries,Engineer salaries,Salaries,TXN5300335,172994,,379768
+2025-02-01,Receipt INV-1232,Greenfield Schools,Customer receipt,TXN5300336,,55300,435068
+2025-02-01,Receipt INV-1235,Greenfield Schools,Customer receipt,TXN5300337,,51430,486498
+2025-02-02,Receipt INV-1234,Medicare Labs,Customer receipt,TXN5300338,,28570,515068
+2025-02-05,Office rent,Office rent,Rent,TXN5300339,45780,,469288
+2025-02-05,Receipt INV-1240,Harbor Logistics,Customer receipt,TXN5300340,,53130,522418
+2025-02-06,Receipt INV-1238,Harbor Logistics,Customer receipt,TXN5300341,,36200,558618
+2025-02-09,Internet and software,Internet and software,Utilities,TXN5300342,20065,,538553
+2025-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300343,161509,,377044
+2025-02-10,Receipt INV-1243,Medicare Labs,Customer receipt,TXN5300344,,25610,402654
+2025-02-10,Receipt INV-1244,Medicare Labs,Customer receipt,TXN5300345,,37470,440124
+2025-02-13,Receipt INV-1257,Walk-in repairs,Customer receipt,TXN5300346,,41720,481844
+2025-02-15,Receipt INV-1247,Greenfield Schools,Customer receipt,TXN5300347,,30140,511984
+2025-02-16,Receipt INV-1260,Walk-in repairs,Customer receipt,TXN5300348,,35900,547884
+2025-02-17,Receipt INV-1249,Greenfield Schools,Customer receipt,TXN5300349,,28920,576804
+2025-02-19,Receipt INV-1263,Walk-in repairs,Customer receipt,TXN5300350,,24980,601784
+2025-02-21,Travel,Travel,Logistics,TXN5300351,15276,,586508
+2025-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300352,132144,,454364
+2025-02-25,Receipt INV-1251,Greenfield Schools,Customer receipt,TXN5300353,,34760,489124
+2025-02-27,Receipt INV-1237,Skyline Realty,Customer receipt,TXN5300354,,53090,542214
+2025-02-27,Receipt INV-1254,Medicare Labs,Customer receipt,TXN5300355,,60900,603114
+2025-02-28,Owner drawings and tax,Proprietor,Drawings,TXN5300356,114500,,488614
+2025-02-28,Receipt INV-1242,Harbor Logistics,Customer receipt,TXN5300357,,54530,543144
+2025-03-01,Engineer salaries,Engineer salaries,Salaries,TXN5300358,174138,,369006
+2025-03-01,Receipt INV-1252,Skyline Realty,Customer receipt,TXN5300359,,43990,412996
+2025-03-03,Receipt INV-1246,Skyline Realty,Customer receipt,TXN5300360,,40330,453326
+2025-03-03,Receipt INV-1253,Greenfield Schools,Customer receipt,TXN5300361,,64960,518286
+2025-03-03,Receipt INV-1255,Skyline Realty,Customer receipt,TXN5300362,,16720,535006
+2025-03-04,Receipt INV-1248,Medicare Labs,Customer receipt,TXN5300363,,29630,564636
+2025-03-05,Office rent,Office rent,Rent,TXN5300364,45122,,519514
+2025-03-08,Receipt INV-1275,Walk-in repairs,Customer receipt,TXN5300365,,52200,571714
+2025-03-09,Internet and software,Internet and software,Utilities,TXN5300366,20443,,551271
+2025-03-09,Receipt INV-1276,Walk-in repairs,Customer receipt,TXN5300367,,62470,613741
+2025-03-10,Material purchase,Bharat Supplies,Materials,TXN5300368,160080,,453661
+2025-03-12,Receipt INV-1256,Harbor Logistics,Customer receipt,TXN5300369,,18730,472391
+2025-03-12,Receipt INV-1261,Harbor Logistics,Customer receipt,TXN5300370,,28040,500431
+2025-03-18,Receipt INV-1266,Skyline Realty,Customer receipt,TXN5300371,,35300,535731
+2025-03-20,Receipt INV-1262,Medicare Labs,Customer receipt,TXN5300372,,51440,587171
+2025-03-20,Receipt INV-1264,Medicare Labs,Customer receipt,TXN5300373,,61810,648981
+2025-03-20,Receipt INV-1267,Skyline Realty,Customer receipt,TXN5300374,,18920,667901
+2025-03-21,Travel,Travel,Logistics,TXN5300375,15716,,652185
+2025-03-23,Receipt INV-1259,Skyline Realty,Customer receipt,TXN5300376,,16430,668615
+2025-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300377,130974,,537641
+2025-03-26,Receipt INV-1268,Harbor Logistics,Customer receipt,TXN5300378,,24830,562471
+2025-03-28,Owner drawings and tax,Proprietor,Drawings,TXN5300379,127000,,435471
+2025-04-01,Engineer salaries,Engineer salaries,Salaries,TXN5300380,181932,,253539
+2025-04-02,Receipt INV-1258,Skyline Realty,Customer receipt,TXN5300381,,28850,282389
+2025-04-03,Receipt INV-1265,Harbor Logistics,Customer receipt,TXN5300382,,31230,313619
+2025-04-03,Receipt INV-1272,Medicare Labs,Customer receipt,TXN5300383,,78840,392459
+2025-04-04,Receipt INV-1269,Greenfield Schools,Customer receipt,TXN5300384,,82650,475109
+2025-04-04,Receipt INV-1273,Skyline Realty,Customer receipt,TXN5300385,,53820,528929
+2025-04-04,Receipt INV-1274,Harbor Logistics,Customer receipt,TXN5300386,,26940,555869
+2025-04-05,Office rent,Office rent,Rent,TXN5300387,46037,,509832
+2025-04-06,Receipt INV-1280,Harbor Logistics,Customer receipt,TXN5300388,,27760,537592
+2025-04-07,Receipt INV-1277,Harbor Logistics,Customer receipt,TXN5300389,,30860,568452
+2025-04-07,Receipt INV-1281,Greenfield Schools,Customer receipt,TXN5300390,,24170,592622
+2025-04-08,Receipt INV-1293,Walk-in repairs,Customer receipt,TXN5300391,,39850,632472
+2025-04-09,Internet and software,Internet and software,Utilities,TXN5300392,20709,,611763
+2025-04-09,Receipt INV-1271,Greenfield Schools,Customer receipt,TXN5300393,,37960,649723
+2025-04-09,Receipt INV-1294,Walk-in repairs,Customer receipt,TXN5300394,,24570,674293
+2025-04-10,Material purchase,Bharat Supplies,Materials,TXN5300395,170374,,503919
+2025-04-11,Receipt INV-1278,Medicare Labs,Customer receipt,TXN5300396,,49200,553119
+2025-04-12,Receipt INV-1270,Harbor Logistics,Customer receipt,TXN5300397,,30140,583259
+2025-04-13,Receipt INV-1283,Greenfield Schools,Customer receipt,TXN5300398,,33930,617189
+2025-04-19,Receipt INV-1285,Harbor Logistics,Customer receipt,TXN5300399,,29000,646189
+2025-04-20,Receipt INV-1282,Skyline Realty,Customer receipt,TXN5300400,,36080,682269
+2025-04-20,Receipt INV-1286,Greenfield Schools,Customer receipt,TXN5300401,,41470,723739
+2025-04-21,Travel,Travel,Logistics,TXN5300402,15742,,707997
+2025-04-23,Receipt INV-1288,Greenfield Schools,Customer receipt,TXN5300403,,38380,746377
+2025-04-24,Receipt INV-1289,Greenfield Schools,Customer receipt,TXN5300404,,26970,773347
+2025-04-25,Material purchase,Bharat Supplies,Materials,TXN5300405,139397,,633950
+2025-04-26,Receipt INV-1301,Walk-in repairs,Customer receipt,TXN5300406,,36830,670780
+2025-04-27,Receipt INV-1279,Skyline Realty,Customer receipt,TXN5300407,,33020,703800
+2025-04-27,Receipt INV-1291,Skyline Realty,Customer receipt,TXN5300408,,54340,758140
+2025-04-28,Owner drawings and tax,Proprietor,Drawings,TXN5300409,122900,,635240
+2025-05-01,Engineer salaries,Engineer salaries,Salaries,TXN5300410,182009,,453231
+2025-05-04,Receipt INV-1284,Medicare Labs,Customer receipt,TXN5300411,,46180,499411
+2025-05-04,Receipt INV-1287,Greenfield Schools,Customer receipt,TXN5300412,,44870,544281
+2025-05-05,Office rent,Office rent,Rent,TXN5300413,46360,,497921
+2025-05-09,Internet and software,Internet and software,Utilities,TXN5300414,20717,,477204
+2025-05-09,Receipt INV-1297,Greenfield Schools,Customer receipt,TXN5300415,,20910,498114
+2025-05-10,Material purchase,Bharat Supplies,Materials,TXN5300416,160677,,337437
+2025-05-11,Receipt INV-1290,Medicare Labs,Customer receipt,TXN5300417,,25880,363317
+2025-05-11,Receipt INV-1296,Greenfield Schools,Customer receipt,TXN5300418,,38860,402177
+2025-05-13,Receipt INV-1311,Walk-in repairs,Customer receipt,TXN5300419,,38220,440397
+2025-05-15,Receipt INV-1298,Skyline Realty,Customer receipt,TXN5300420,,40590,480987
+2025-05-21,Travel,Travel,Logistics,TXN5300421,15786,,465201
+2025-05-22,Receipt INV-1300,Greenfield Schools,Customer receipt,TXN5300422,,46810,512011
+2025-05-23,Receipt INV-1295,Medicare Labs,Customer receipt,TXN5300423,,27520,539531
+2025-05-24,Receipt INV-1302,Greenfield Schools,Customer receipt,TXN5300424,,30500,570031
+2025-05-24,Receipt INV-1306,Medicare Labs,Customer receipt,TXN5300425,,35900,605931
+2025-05-25,Material purchase,Bharat Supplies,Materials,TXN5300426,131463,,474468
+2025-05-25,Receipt INV-1292,Harbor Logistics,Customer receipt,TXN5300427,,103530,577998
+2025-05-26,Receipt INV-1304,Greenfield Schools,Customer receipt,TXN5300428,,42470,620468
+2025-05-27,Receipt INV-1299,Medicare Labs,Customer receipt,TXN5300429,,45130,665598
+2025-05-27,Receipt INV-1319,Walk-in repairs,Customer receipt,TXN5300430,,35270,700868
+2025-05-28,Owner drawings and tax,Proprietor,Drawings,TXN5300431,120700,,580168
+2025-05-28,Receipt INV-1307,Greenfield Schools,Customer receipt,TXN5300432,,25260,605428
+2025-05-29,Receipt INV-1305,Medicare Labs,Customer receipt,TXN5300433,,48160,653588
+2025-05-29,Receipt INV-1308,Medicare Labs,Customer receipt,TXN5300434,,48520,702108
+2025-06-01,Engineer salaries,Engineer salaries,Salaries,TXN5300435,180249,,521859
+2025-06-05,Office rent,Office rent,Rent,TXN5300436,47529,,474330
+2025-06-05,Receipt INV-1309,Skyline Realty,Customer receipt,TXN5300437,,27970,502300
+2025-06-07,Receipt INV-1329,Walk-in repairs,Customer receipt,TXN5300438,,41040,543340
+2025-06-09,Internet and software,Internet and software,Utilities,TXN5300439,21050,,522290
+2025-06-10,Material purchase,Bharat Supplies,Materials,TXN5300440,161627,,360663
+2025-06-10,Receipt INV-1303,Skyline Realty,Customer receipt,TXN5300441,,34430,395093
+2025-06-10,Receipt INV-1331,Walk-in repairs,Customer receipt,TXN5300442,,35690,430783
+2025-06-11,Receipt INV-1310,Harbor Logistics,Customer receipt,TXN5300443,,54940,485723
+2025-06-15,Receipt INV-1313,Medicare Labs,Customer receipt,TXN5300444,,51120,536843
+2025-06-15,Receipt INV-1314,Greenfield Schools,Customer receipt,TXN5300445,,35000,571843
+2025-06-16,Receipt INV-1316,Greenfield Schools,Customer receipt,TXN5300446,,30200,602043
+2025-06-18,Receipt INV-1317,Skyline Realty,Customer receipt,TXN5300447,,44190,646233
+2025-06-21,Receipt INV-1312,Greenfield Schools,Customer receipt,TXN5300448,,31500,677733
+2025-06-21,Travel,Travel,Logistics,TXN5300449,16274,,661459
+2025-06-22,Receipt INV-1321,Greenfield Schools,Customer receipt,TXN5300450,,40060,701519
+2025-06-22,Receipt INV-1323,Greenfield Schools,Customer receipt,TXN5300451,,28880,730399
+2025-06-22,Receipt INV-1324,Medicare Labs,Customer receipt,TXN5300452,,36770,767169
+2025-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300453,132240,,634929
+2025-06-26,Receipt INV-1320,Skyline Realty,Customer receipt,TXN5300454,,30630,665559
+2025-06-26,Receipt INV-1325,Greenfield Schools,Customer receipt,TXN5300455,,104790,770349
+2025-06-28,Owner drawings and tax,Proprietor,Drawings,TXN5300456,125200,,645149
+2025-06-29,Receipt INV-1326,Medicare Labs,Customer receipt,TXN5300457,,26290,671439
+2025-06-30,Receipt INV-1328,Harbor Logistics,Customer receipt,TXN5300458,,26680,698119
+2025-06-30,Receipt INV-1341,Walk-in repairs,Customer receipt,TXN5300459,,24680,722799
+2025-07-01,Engineer salaries,Engineer salaries,Salaries,TXN5300460,187666,,535133
+2025-07-04,Receipt INV-1318,Harbor Logistics,Customer receipt,TXN5300461,,68840,603973
+2025-07-04,Receipt INV-1327,Skyline Realty,Customer receipt,TXN5300462,,63440,667413
+2025-07-05,Office rent,Office rent,Rent,TXN5300463,47339,,620074
+2025-07-08,Receipt INV-1322,Medicare Labs,Customer receipt,TXN5300464,,45320,665394
+2025-07-09,Internet and software,Internet and software,Utilities,TXN5300465,21724,,643670
+2025-07-10,Material purchase,Bharat Supplies,Materials,TXN5300466,165074,,478596
+2025-07-11,Receipt INV-1333,Skyline Realty,Customer receipt,TXN5300467,,46000,524596
+2025-07-12,Receipt INV-1315,Skyline Realty,Customer receipt,TXN5300468,,37440,562036
+2025-07-12,Receipt INV-1347,Walk-in repairs,Customer receipt,TXN5300469,,133530,695566
+2025-07-14,Receipt INV-1335,Harbor Logistics,Customer receipt,TXN5300470,,37830,733396
+2025-07-14,Receipt INV-1336,Greenfield Schools,Customer receipt,TXN5300471,,84860,818256
+2025-07-15,Receipt INV-1334,Medicare Labs,Customer receipt,TXN5300472,,22860,841116
+2025-07-17,Receipt INV-1339,Medicare Labs,Customer receipt,TXN5300473,,20260,861376
+2025-07-18,Receipt INV-1337,Medicare Labs,Customer receipt,TXN5300474,,14010,875386
+2025-07-20,Receipt INV-1330,Harbor Logistics,Customer receipt,TXN5300475,,59220,934606
+2025-07-21,Travel,Travel,Logistics,TXN5300476,16416,,918190
+2025-07-22,Receipt INV-1332,Medicare Labs,Customer receipt,TXN5300477,,26460,944650
+2025-07-23,Receipt INV-1338,Medicare Labs,Customer receipt,TXN5300478,,27070,971720
+2025-07-25,Material purchase,Bharat Supplies,Materials,TXN5300479,135061,,836659
+2025-07-27,Receipt INV-1340,Medicare Labs,Customer receipt,TXN5300480,,22790,859449
+2025-07-27,Receipt INV-1343,Greenfield Schools,Customer receipt,TXN5300481,,18960,878409
+2025-07-28,Owner drawings and tax,Proprietor,Drawings,TXN5300482,132400,,746009
+2025-07-31,Receipt INV-1346,Harbor Logistics,Customer receipt,TXN5300483,,35530,781539
+2025-08-01,Engineer salaries,Engineer salaries,Salaries,TXN5300484,189947,,591592
+2025-08-04,Receipt INV-1348,Medicare Labs,Customer receipt,TXN5300485,,45850,637442
+2025-08-05,Office rent,Office rent,Rent,TXN5300486,48605,,588837
+2025-08-05,Receipt INV-1350,Greenfield Schools,Customer receipt,TXN5300487,,22680,611517
+2025-08-07,Receipt INV-1365,Walk-in repairs,Customer receipt,TXN5300488,,110740,722257
+2025-08-08,Receipt INV-1349,Harbor Logistics,Customer receipt,TXN5300489,,29130,751387
+2025-08-09,Internet and software,Internet and software,Utilities,TXN5300490,21826,,729561
+2025-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300491,162117,,567444
+2025-08-11,Receipt INV-1344,Medicare Labs,Customer receipt,TXN5300492,,53540,620984
+2025-08-11,Receipt INV-1353,Greenfield Schools,Customer receipt,TXN5300493,,40730,661714
+2025-08-12,Receipt INV-1355,Greenfield Schools,Customer receipt,TXN5300494,,30720,692434
+2025-08-13,Receipt INV-1354,Greenfield Schools,Customer receipt,TXN5300495,,27690,720124
+2025-08-15,Receipt INV-1342,Skyline Realty,Customer receipt,TXN5300496,,52520,772644
+2025-08-15,Receipt INV-1358,Skyline Realty,Customer receipt,TXN5300497,,53650,826294
+2025-08-18,Receipt INV-1356,Medicare Labs,Customer receipt,TXN5300498,,55610,881904
+2025-08-20,Receipt INV-1345,Skyline Realty,Customer receipt,TXN5300499,,76170,958074
+2025-08-20,Receipt INV-1359,Harbor Logistics,Customer receipt,TXN5300500,,31950,990024
+2025-08-21,Travel,Travel,Logistics,TXN5300501,16620,,973404
+2025-08-23,Receipt INV-1351,Medicare Labs,Customer receipt,TXN5300502,,54440,1027844
+2025-08-25,Material purchase,Bharat Supplies,Materials,TXN5300503,132641,,895203
+2025-08-25,Receipt INV-1361,Greenfield Schools,Customer receipt,TXN5300504,,54930,950133
+2025-08-26,Receipt INV-1360,Greenfield Schools,Customer receipt,TXN5300505,,20470,970603
+2025-08-28,Owner drawings and tax,Proprietor,Drawings,TXN5300506,130400,,840203
+2025-08-28,Receipt INV-1363,Skyline Realty,Customer receipt,TXN5300507,,24640,864843
+2025-08-30,Receipt INV-1362,Medicare Labs,Customer receipt,TXN5300508,,57680,922523
+2025-09-01,Engineer salaries,Engineer salaries,Salaries,TXN5300509,193619,,728904
+2025-09-02,Receipt INV-1352,Harbor Logistics,Customer receipt,TXN5300510,,26480,755384
+2025-09-02,Receipt INV-1357,Harbor Logistics,Customer receipt,TXN5300511,,21630,777014
+2025-09-04,Receipt INV-1366,Medicare Labs,Customer receipt,TXN5300512,,67590,844604
+2025-09-05,Office rent,Office rent,Rent,TXN5300513,49153,,795451
+2025-09-08,Receipt INV-1368,Greenfield Schools,Customer receipt,TXN5300514,,32560,828011
+2025-09-09,Internet and software,Internet and software,Utilities,TXN5300515,21495,,806516
+2025-09-10,Material purchase,Bharat Supplies,Materials,TXN5300516,186145,,620371
+2025-09-12,Receipt INV-1383,Walk-in repairs,Customer receipt,TXN5300517,,54750,675121
+2025-09-14,Receipt INV-1369,Medicare Labs,Customer receipt,TXN5300518,,60100,735221
+2025-09-15,Receipt INV-1371,Skyline Realty,Customer receipt,TXN5300519,,23520,758741
+2025-09-15,Receipt INV-1374,Greenfield Schools,Customer receipt,TXN5300520,,37010,795751
+2025-09-18,Receipt INV-1364,Harbor Logistics,Customer receipt,TXN5300521,,35290,831041
+2025-09-21,Receipt INV-1377,Skyline Realty,Customer receipt,TXN5300522,,25790,856831
+2025-09-21,Travel,Travel,Logistics,TXN5300523,16999,,839832
+2025-09-23,Receipt INV-1376,Greenfield Schools,Customer receipt,TXN5300524,,50660,890492
+2025-09-23,Receipt INV-1392,Walk-in repairs,Customer receipt,TXN5300525,,42030,932522
+2025-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300526,152301,,780221
+2025-09-25,Receipt INV-1378,Skyline Realty,Customer receipt,TXN5300527,,18220,798441
+2025-09-27,Receipt INV-1379,Greenfield Schools,Customer receipt,TXN5300528,,118150,916591
+2025-09-28,Owner drawings and tax,Proprietor,Drawings,TXN5300529,142600,,773991
+2025-09-28,Receipt INV-1367,Harbor Logistics,Customer receipt,TXN5300530,,38870,812861
+2025-09-29,Receipt INV-1373,Harbor Logistics,Customer receipt,TXN5300531,,46110,858971
+2025-09-30,Receipt INV-1380,Medicare Labs,Customer receipt,TXN5300532,,38940,897911
+2025-10-01,Engineer salaries,Engineer salaries,Salaries,TXN5300533,191163,,706748
+2025-10-03,Receipt INV-1370,Skyline Realty,Customer receipt,TXN5300534,,32240,738988
+2025-10-05,Office rent,Office rent,Rent,TXN5300535,48564,,690424
+2025-10-06,Receipt INV-1401,Walk-in repairs,Customer receipt,TXN5300536,,44060,734484
+2025-10-09,Internet and software,Internet and software,Utilities,TXN5300537,22515,,711969
+2025-10-09,Receipt INV-1375,Harbor Logistics,Customer receipt,TXN5300538,,24010,735979
+2025-10-10,Material purchase,Bharat Supplies,Materials,TXN5300539,177170,,558809
+2025-10-11,Receipt INV-1384,Medicare Labs,Customer receipt,TXN5300540,,51580,610389
+2025-10-12,Receipt INV-1385,Medicare Labs,Customer receipt,TXN5300541,,34130,644519
+2025-10-12,Receipt INV-1386,Medicare Labs,Customer receipt,TXN5300542,,32570,677089
+2025-10-13,Receipt INV-1387,Skyline Realty,Customer receipt,TXN5300543,,31900,708989
+2025-10-14,Receipt INV-1372,Skyline Realty,Customer receipt,TXN5300544,,27130,736119
+2025-10-17,Receipt INV-1382,Harbor Logistics,Customer receipt,TXN5300545,,22410,758529
+2025-10-17,Receipt INV-1391,Harbor Logistics,Customer receipt,TXN5300546,,24530,783059
+2025-10-18,Receipt INV-1389,Skyline Realty,Customer receipt,TXN5300547,,43320,826379
+2025-10-21,Receipt INV-1395,Harbor Logistics,Customer receipt,TXN5300548,,21940,848319
+2025-10-21,Travel,Travel,Logistics,TXN5300549,16978,,831341
+2025-10-23,Receipt INV-1393,Harbor Logistics,Customer receipt,TXN5300550,,18960,850301
+2025-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300551,144958,,705343
+2025-10-26,Receipt INV-1394,Harbor Logistics,Customer receipt,TXN5300552,,32250,737593
+2025-10-26,Receipt INV-1398,Medicare Labs,Customer receipt,TXN5300553,,41850,779443
+2025-10-27,Receipt INV-1388,Harbor Logistics,Customer receipt,TXN5300554,,31970,811413
+2025-10-27,Receipt INV-1397,Greenfield Schools,Customer receipt,TXN5300555,,26380,837793
+2025-10-28,Owner drawings and tax,Proprietor,Drawings,TXN5300556,138900,,698893
+2025-10-30,Receipt INV-1396,Greenfield Schools,Customer receipt,TXN5300557,,137170,836063
+2025-10-31,Receipt INV-1399,Skyline Realty,Customer receipt,TXN5300558,,90970,927033
+2025-10-31,Receipt INV-1402,Greenfield Schools,Customer receipt,TXN5300559,,28660,955693
+2025-10-31,Receipt INV-1414,Walk-in repairs,Customer receipt,TXN5300560,,50660,1006353
+2025-11-01,Engineer salaries,Engineer salaries,Salaries,TXN5300561,195798,,810555
+2025-11-02,Receipt INV-1400,Harbor Logistics,Customer receipt,TXN5300562,,188170,998725
+2025-11-03,Receipt INV-1404,Skyline Realty,Customer receipt,TXN5300563,,65980,1064705
+2025-11-05,Office rent,Office rent,Rent,TXN5300564,49587,,1015118
+2025-11-05,Receipt INV-1406,Medicare Labs,Customer receipt,TXN5300565,,23620,1038738
+2025-11-08,Receipt INV-1407,Greenfield Schools,Customer receipt,TXN5300566,,17150,1055888
+2025-11-09,Internet and software,Internet and software,Utilities,TXN5300567,22676,,1033212
+2025-11-09,Receipt INV-1405,Greenfield Schools,Customer receipt,TXN5300568,,22680,1055892
+2025-11-09,Receipt INV-1410,Medicare Labs,Customer receipt,TXN5300569,,42310,1098202
+2025-11-09,Receipt INV-1419,Walk-in repairs,Customer receipt,TXN5300570,,30830,1129032
+2025-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300571,189689,,939343
+2025-11-10,Receipt INV-1408,Greenfield Schools,Customer receipt,TXN5300572,,29970,969313
+2025-11-11,Receipt INV-1381,Skyline Realty,Customer receipt,TXN5300573,,56300,1025613
+2025-11-12,Receipt INV-1409,Greenfield Schools,Customer receipt,TXN5300574,,32650,1058263
+2025-11-13,Receipt INV-1390,Skyline Realty,Customer receipt,TXN5300575,,46120,1104383
+2025-11-13,Receipt INV-1403,Medicare Labs,Customer receipt,TXN5300576,,32680,1137063
+2025-11-17,Receipt INV-1411,Medicare Labs,Customer receipt,TXN5300577,,36300,1173363
+2025-11-17,Receipt INV-1423,Walk-in repairs,Customer receipt,TXN5300578,,21100,1194463
+2025-11-21,Travel,Travel,Logistics,TXN5300579,16932,,1177531
+2025-11-23,Receipt INV-1412,Greenfield Schools,Customer receipt,TXN5300580,,19820,1197351
+2025-11-23,Receipt INV-1426,Walk-in repairs,Customer receipt,TXN5300581,,31300,1228651
+2025-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300582,155200,,1073451
+2025-11-28,Owner drawings and tax,Proprietor,Drawings,TXN5300583,142200,,931251
+2025-11-29,Receipt INV-1416,Medicare Labs,Customer receipt,TXN5300584,,44180,975431
+2025-11-29,Receipt INV-1431,Walk-in repairs,Customer receipt,TXN5300585,,24280,999711
+2025-11-30,Receipt INV-1415,Greenfield Schools,Customer receipt,TXN5300586,,63810,1063521
+2025-12-01,Engineer salaries,Engineer salaries,Salaries,TXN5300587,197394,,866127
+2025-12-05,Office rent,Office rent,Rent,TXN5300588,50428,,815699
+2025-12-05,Receipt INV-1437,Walk-in repairs,Customer receipt,TXN5300589,,76810,892509
+2025-12-06,Receipt INV-1413,Greenfield Schools,Customer receipt,TXN5300590,,23000,915509
+2025-12-06,Receipt INV-1418,Harbor Logistics,Customer receipt,TXN5300591,,187970,1103479
+2025-12-07,Receipt INV-1421,Medicare Labs,Customer receipt,TXN5300592,,35980,1139459
+2025-12-09,Internet and software,Internet and software,Utilities,TXN5300593,22610,,1116849
+2025-12-10,Material purchase,Bharat Supplies,Materials,TXN5300594,184971,,931878
+2025-12-12,Receipt INV-1424,Medicare Labs,Customer receipt,TXN5300595,,35210,967088
+2025-12-14,Receipt INV-1445,Walk-in repairs,Customer receipt,TXN5300596,,61120,1028208
+2025-12-17,Receipt INV-1425,Greenfield Schools,Customer receipt,TXN5300597,,44040,1072248
+2025-12-20,Receipt INV-1417,Skyline Realty,Customer receipt,TXN5300598,,34320,1106568
+2025-12-20,Receipt INV-1420,Medicare Labs,Customer receipt,TXN5300599,,36530,1143098
+2025-12-20,Receipt INV-1427,Greenfield Schools,Customer receipt,TXN5300600,,78870,1221968
+2025-12-21,Travel,Travel,Logistics,TXN5300601,17422,,1204546
+2025-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300602,151340,,1053206
+2025-12-28,Owner drawings and tax,Proprietor,Drawings,TXN5300603,149400,,903806
+2025-12-28,Receipt INV-1433,Greenfield Schools,Customer receipt,TXN5300604,,40220,944026
+2025-12-29,Receipt INV-1434,Medicare Labs,Customer receipt,TXN5300605,,28310,972336
+2026-01-01,Engineer salaries,Engineer salaries,Salaries,TXN5300606,200541,,771795
+2026-01-02,Receipt INV-1435,Skyline Realty,Customer receipt,TXN5300607,,51440,823235
+2026-01-03,Receipt INV-1428,Medicare Labs,Customer receipt,TXN5300608,,43140,866375
+2026-01-04,Receipt INV-1440,Greenfield Schools,Customer receipt,TXN5300609,,39590,905965
+2026-01-04,Receipt INV-1455,Walk-in repairs,Customer receipt,TXN5300610,,15430,921395
+2026-01-05,Office rent,Office rent,Rent,TXN5300611,50957,,870438
+2026-01-06,Receipt INV-1439,Greenfield Schools,Customer receipt,TXN5300612,,47390,917828
+2026-01-07,Receipt INV-1458,Walk-in repairs,Customer receipt,TXN5300613,,19250,937078
+2026-01-08,Receipt INV-1422,Skyline Realty,Customer receipt,TXN5300614,,36150,973228
+2026-01-09,Internet and software,Internet and software,Utilities,TXN5300615,22580,,950648
+2026-01-09,Receipt INV-1446,Greenfield Schools,Customer receipt,TXN5300616,,31580,982228
+2026-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300617,184395,,797833
+2026-01-10,Receipt INV-1442,Medicare Labs,Customer receipt,TXN5300618,,44720,842553
+2026-01-13,Receipt INV-1429,Skyline Realty,Customer receipt,TXN5300619,,26970,869523
+2026-01-13,Receipt INV-1436,Harbor Logistics,Customer receipt,TXN5300620,,70200,939723
+2026-01-14,Receipt INV-1448,Harbor Logistics,Customer receipt,TXN5300621,,97140,1036863
+2026-01-15,Receipt INV-1432,Skyline Realty,Customer receipt,TXN5300622,,28870,1065733
+2026-01-17,Receipt INV-1438,Medicare Labs,Customer receipt,TXN5300623,,40400,1106133
+2026-01-19,Receipt INV-1444,Greenfield Schools,Customer receipt,TXN5300624,,24520,1130653
+2026-01-19,Receipt INV-1462,Walk-in repairs,Customer receipt,TXN5300625,,19950,1150603
+2026-01-21,Receipt INV-1441,Skyline Realty,Customer receipt,TXN5300626,,40390,1190993
+2026-01-21,Travel,Travel,Logistics,TXN5300627,17320,,1173673
+2026-01-22,Receipt INV-1430,Skyline Realty,Customer receipt,TXN5300628,,32990,1206663
+2026-01-22,Receipt INV-1447,Greenfield Schools,Customer receipt,TXN5300629,,38830,1245493
+2026-01-22,Receipt INV-1463,Walk-in repairs,Customer receipt,TXN5300630,,19890,1265383
+2026-01-25,Material purchase,Bharat Supplies,Materials,TXN5300631,150869,,1114514
+2026-01-25,Receipt INV-1467,Walk-in repairs,Customer receipt,TXN5300632,,23990,1138504
+2026-01-28,Owner drawings and tax,Proprietor,Drawings,TXN5300633,149000,,989504
+2026-01-29,Receipt INV-1457,Harbor Logistics,Customer receipt,TXN5300634,,49720,1039224
+2026-01-31,Receipt INV-1451,Greenfield Schools,Customer receipt,TXN5300635,,54940,1094164
+2026-01-31,Receipt INV-1452,Medicare Labs,Customer receipt,TXN5300636,,53310,1147474
+2026-02-01,Engineer salaries,Engineer salaries,Salaries,TXN5300637,198594,,948880
+2026-02-01,Receipt INV-1443,Skyline Realty,Customer receipt,TXN5300638,,40730,989610
+2026-02-02,Receipt INV-1449,Medicare Labs,Customer receipt,TXN5300639,,59920,1049530
+2026-02-05,Office rent,Office rent,Rent,TXN5300640,51011,,998519
+2026-02-09,Internet and software,Internet and software,Utilities,TXN5300641,23365,,975154
+2026-02-09,Receipt INV-1460,Greenfield Schools,Customer receipt,TXN5300642,,94690,1069844
+2026-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN5300643,215531,,854313
+2026-02-12,Receipt INV-1450,Skyline Realty,Customer receipt,TXN5300644,,45530,899843
+2026-02-12,Receipt INV-1459,Medicare Labs,Customer receipt,TXN5300645,,88260,988103
+2026-02-13,Receipt INV-1456,Medicare Labs,Customer receipt,TXN5300646,,59580,1047683
+2026-02-13,Receipt INV-1473,Walk-in repairs,Customer receipt,TXN5300647,,43260,1090943
+2026-02-14,Receipt INV-1461,Skyline Realty,Customer receipt,TXN5300648,,43900,1134843
+2026-02-17,Receipt INV-1476,Walk-in repairs,Customer receipt,TXN5300649,,79430,1214273
+2026-02-18,Receipt INV-1453,Skyline Realty,Customer receipt,TXN5300650,,77750,1292023
+2026-02-18,Receipt INV-1454,Harbor Logistics,Customer receipt,TXN5300651,,41790,1333813
+2026-02-20,Receipt INV-1465,Greenfield Schools,Customer receipt,TXN5300652,,83550,1417363
+2026-02-21,Travel,Travel,Logistics,TXN5300653,17880,,1399483
+2026-02-25,Material purchase,Bharat Supplies,Materials,TXN5300654,176343,,1223140
+2026-02-26,Receipt INV-1469,Greenfield Schools,Customer receipt,TXN5300655,,36180,1259320
+2026-02-28,Owner drawings and tax,Proprietor,Drawings,TXN5300656,152700,,1106620
+2026-03-01,Engineer salaries,Engineer salaries,Salaries,TXN5300657,206824,,899796
+2026-03-03,Receipt INV-1491,Walk-in repairs,Customer receipt,TXN5300658,,86390,986186
+2026-03-05,Office rent,Office rent,Rent,TXN5300659,53148,,933038
+2026-03-05,Receipt INV-1470,Medicare Labs,Customer receipt,TXN5300660,,59770,992808
+2026-03-07,Receipt INV-1466,Harbor Logistics,Customer receipt,TXN5300661,,43370,1036178
+2026-03-07,Receipt INV-1474,Greenfield Schools,Customer receipt,TXN5300662,,54530,1090708
+2026-03-08,Receipt INV-1464,Harbor Logistics,Customer receipt,TXN5300663,,26040,1116748
+2026-03-09,Internet and software,Internet and software,Utilities,TXN5300664,23383,,1093365
+2026-03-10,Material purchase,Bharat Supplies,Materials,TXN5300665,251907,,841458
+2026-03-10,Receipt INV-1468,Skyline Realty,Customer receipt,TXN5300666,,61110,902568
+2026-03-12,Receipt INV-1471,Skyline Realty,Customer receipt,TXN5300667,,36750,939318
+2026-03-13,Receipt INV-1477,Greenfield Schools,Customer receipt,TXN5300668,,77920,1017238
+2026-03-19,Receipt INV-1478,Medicare Labs,Customer receipt,TXN5300669,,54370,1071608
+2026-03-19,Receipt INV-1479,Skyline Realty,Customer receipt,TXN5300670,,30830,1102438
+2026-03-19,Receipt INV-1480,Harbor Logistics,Customer receipt,TXN5300671,,38190,1140628
+2026-03-20,Receipt INV-1484,Greenfield Schools,Customer receipt,TXN5300672,,72150,1212778
+2026-03-21,Receipt INV-1481,Harbor Logistics,Customer receipt,TXN5300673,,33480,1246258
+2026-03-21,Travel,Travel,Logistics,TXN5300674,18071,,1228187
+2026-03-24,Receipt INV-1487,Greenfield Schools,Customer receipt,TXN5300675,,38090,1266277
+2026-03-24,Receipt INV-1488,Medicare Labs,Customer receipt,TXN5300676,,55470,1321747
+2026-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300677,206105,,1115642
+2026-03-25,Receipt INV-1490,Harbor Logistics,Customer receipt,TXN5300678,,38730,1154372
+2026-03-26,Cash withdrawal,Self,Miscellaneous,TXN5300679,46800,,1107572
+2026-03-26,Receipt INV-1472,Harbor Logistics,Customer receipt,TXN5300680,,42840,1150412
+2026-03-28,Owner drawings and tax,Proprietor,Drawings,TXN5300681,169900,,980512
+2026-03-28,Receipt INV-1492,Harbor Logistics,Customer receipt,TXN5300682,,38270,1018782
+2026-03-29,Receipt INV-1494,Harbor Logistics,Customer receipt,TXN5300683,,26490,1045272
+2026-03-31,Receipt INV-1503,Walk-in repairs,Customer receipt,TXN5300684,,55480,1100752
+2026-04-01,Engineer salaries,Engineer salaries,Salaries,TXN5300685,206021,,894731
+2026-04-01,Receipt INV-1475,Skyline Realty,Customer receipt,TXN5300686,,59010,953741
+2026-04-02,Receipt INV-1483,Harbor Logistics,Customer receipt,TXN5300687,,44920,998661
+2026-04-04,Receipt INV-1495,Greenfield Schools,Customer receipt,TXN5300688,,50240,1048901
+2026-04-05,Office rent,Office rent,Rent,TXN5300689,52497,,996404
+2026-04-07,Receipt INV-1486,Medicare Labs,Customer receipt,TXN5300690,,38940,1035344
+2026-04-08,Receipt INV-1482,Medicare Labs,Customer receipt,TXN5300691,,63040,1098384
+2026-04-08,Receipt INV-1498,Greenfield Schools,Customer receipt,TXN5300692,,33550,1131934
+2026-04-08,Receipt INV-1509,Walk-in repairs,Customer receipt,TXN5300693,,50150,1182084
+2026-04-09,Internet and software,Internet and software,Utilities,TXN5300694,23963,,1158121
+2026-04-10,Material purchase,Bharat Supplies,Materials,TXN5300695,210986,,947135
+2026-04-11,Receipt INV-1485,Skyline Realty,Customer receipt,TXN5300696,,32860,979995
+2026-04-13,Receipt INV-1500,Greenfield Schools,Customer receipt,TXN5300697,,49140,1029135
+2026-04-15,Receipt INV-1493,Medicare Labs,Customer receipt,TXN5300698,,60770,1089905
+2026-04-16,Receipt INV-1502,Greenfield Schools,Customer receipt,TXN5300699,,30370,1120275
+2026-04-18,Receipt INV-1513,Walk-in repairs,Customer receipt,TXN5300700,,45930,1166205
+2026-04-19,Receipt INV-1496,Greenfield Schools,Customer receipt,TXN5300701,,53670,1219875
+2026-04-19,Receipt INV-1501,Medicare Labs,Customer receipt,TXN5300702,,47740,1267615
+2026-04-21,Travel,Travel,Logistics,TXN5300703,18346,,1249269
+2026-04-23,Receipt INV-1505,Greenfield Schools,Customer receipt,TXN5300704,,39710,1288979
+2026-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300705,172624,,1116355
+2026-04-26,Receipt INV-1499,Harbor Logistics,Customer receipt,TXN5300706,,39370,1155725
+2026-04-28,Owner drawings and tax,Proprietor,Drawings,TXN5300707,153500,,1002225
+2026-04-28,Receipt INV-1489,Skyline Realty,Customer receipt,TXN5300708,,201580,1203805
+2026-04-28,Receipt INV-1506,Medicare Labs,Customer receipt,TXN5300709,,46360,1250165
+2026-05-01,Engineer salaries,Engineer salaries,Salaries,TXN5300710,212560,,1037605
+2026-05-03,Receipt INV-1497,Harbor Logistics,Customer receipt,TXN5300711,,34760,1072365
+2026-05-04,Receipt INV-1510,Medicare Labs,Customer receipt,TXN5300712,,41690,1114055
+2026-05-05,Office rent,Office rent,Rent,TXN5300713,52641,,1061414
+2026-05-06,Receipt INV-1511,Medicare Labs,Customer receipt,TXN5300714,,21280,1082694
+2026-05-07,Receipt INV-1508,Harbor Logistics,Customer receipt,TXN5300715,,70270,1152964
+2026-05-09,Internet and software,Internet and software,Utilities,TXN5300716,23806,,1129158
+2026-05-09,Receipt INV-1527,Walk-in repairs,Customer receipt,TXN5300717,,54080,1183238
+2026-05-10,Material purchase,Bharat Supplies,Materials,TXN5300718,228171,,955067
+2026-05-12,Receipt INV-1504,Medicare Labs,Customer receipt,TXN5300719,,59500,1014567
+2026-05-12,Receipt INV-1512,Greenfield Schools,Customer receipt,TXN5300720,,46440,1061007
+2026-05-13,Receipt INV-1515,Harbor Logistics,Customer receipt,TXN5300721,,88320,1149327
+2026-05-16,Receipt INV-1514,Greenfield Schools,Customer receipt,TXN5300722,,67430,1216757
+2026-05-17,Receipt INV-1531,Walk-in repairs,Customer receipt,TXN5300723,,42290,1259047
+2026-05-18,Receipt INV-1516,Medicare Labs,Customer receipt,TXN5300724,,36690,1295737
+2026-05-19,Receipt INV-1519,Medicare Labs,Customer receipt,TXN5300725,,27770,1323507
+2026-05-21,Receipt INV-1521,Medicare Labs,Customer receipt,TXN5300726,,28970,1352477
+2026-05-21,Travel,Travel,Logistics,TXN5300727,18391,,1334086
+2026-05-23,Receipt INV-1534,Walk-in repairs,Customer receipt,TXN5300728,,59120,1393206
+2026-05-25,Material purchase,Bharat Supplies,Materials,TXN5300729,186686,,1206520
+2026-05-26,Receipt INV-1523,Greenfield Schools,Customer receipt,TXN5300730,,60270,1266790
+2026-05-28,Owner drawings and tax,Proprietor,Drawings,TXN5300731,156100,,1110690
+2026-05-28,Receipt INV-1507,Skyline Realty,Customer receipt,TXN5300732,,55230,1165920
+2026-05-31,Receipt INV-1526,Harbor Logistics,Customer receipt,TXN5300733,,47340,1213260
+2026-06-01,Engineer salaries,Engineer salaries,Salaries,TXN5300734,207579,,1005681
+2026-06-01,Receipt INV-1525,Skyline Realty,Customer receipt,TXN5300735,,36450,1042131
+2026-06-02,Receipt INV-1524,Medicare Labs,Customer receipt,TXN5300736,,69140,1111271
+2026-06-03,Receipt INV-1518,Greenfield Schools,Customer receipt,TXN5300737,,38430,1149701
+2026-06-05,Office rent,Office rent,Rent,TXN5300738,54543,,1095158
+2026-06-05,Receipt INV-1522,Greenfield Schools,Customer receipt,TXN5300739,,69840,1164998
+2026-06-05,Receipt INV-1545,Walk-in repairs,Customer receipt,TXN5300740,,24200,1189198
+2026-06-08,Receipt INV-1546,Walk-in repairs,Customer receipt,TXN5300741,,28650,1217848
+2026-06-09,Internet and software,Internet and software,Utilities,TXN5300742,24610,,1193238
+2026-06-09,Receipt INV-1530,Greenfield Schools,Customer receipt,TXN5300743,,60310,1253548
+2026-06-10,Material purchase,Bharat Supplies,Materials,TXN5300744,201449,,1052099
+2026-06-11,Receipt INV-1528,Medicare Labs,Customer receipt,TXN5300745,,53930,1106029
+2026-06-12,Receipt INV-1520,Skyline Realty,Customer receipt,TXN5300746,,75920,1181949
+2026-06-15,Receipt INV-1535,Skyline Realty,Customer receipt,TXN5300747,,22750,1204699
+2026-06-16,Receipt INV-1533,Harbor Logistics,Customer receipt,TXN5300748,,50300,1254999
+2026-06-16,Receipt INV-1550,Walk-in repairs,Customer receipt,TXN5300749,,24700,1279699
+2026-06-17,Receipt INV-1517,Skyline Realty,Customer receipt,TXN5300750,,52590,1332289
+2026-06-18,Receipt INV-1537,Harbor Logistics,Customer receipt,TXN5300751,,58270,1390559
+2026-06-21,Travel,Travel,Logistics,TXN5300752,18483,,1372076
+2026-06-22,Receipt INV-1529,Greenfield Schools,Customer receipt,TXN5300753,,95480,1467556
+2026-06-23,Receipt INV-1540,Skyline Realty,Customer receipt,TXN5300754,,32930,1500486
+2026-06-23,Receipt INV-1554,Walk-in repairs,Customer receipt,TXN5300755,,19510,1519996
+2026-06-24,Receipt INV-1532,Medicare Labs,Customer receipt,TXN5300756,,58000,1577996
+2026-06-25,Material purchase,Bharat Supplies,Materials,TXN5300757,164822,,1413174
+2026-06-25,Receipt INV-1556,Walk-in repairs,Customer receipt,TXN5300758,,18490,1431664
+2026-06-27,Receipt INV-1541,Greenfield Schools,Customer receipt,TXN5300759,,55570,1487234
+2026-06-28,Owner drawings and tax,Proprietor,Drawings,TXN5300760,163800,,1323434
+2026-07-01,Engineer salaries,Engineer salaries,Salaries,TXN5300761,214057,,1109377
+2026-07-01,Receipt INV-1544,Harbor Logistics,Customer receipt,TXN5300762,,94080,1203457
+2026-07-02,Receipt INV-1543,Skyline Realty,Customer receipt,TXN5300763,,43570,1247027
+2026-07-05,Office rent,Office rent,Rent,TXN5300764,55525,,1191502
+2026-07-05,Receipt INV-1547,Harbor Logistics,Customer receipt,TXN5300765,,84320,1275822
+2026-07-09,Internet and software,Internet and software,Utilities,TXN5300766,24903,,1250919
+2026-07-09,Receipt INV-1536,Skyline Realty,Customer receipt,TXN5300767,,37140,1288059
+2026-07-09,Receipt INV-1539,Medicare Labs,Customer receipt,TXN5300768,,37230,1325289
+2026-07-09,Receipt INV-1549,Medicare Labs,Customer receipt,TXN5300769,,27320,1352609
+2026-07-10,Material purchase,Bharat Supplies,Materials,TXN5300770,231546,,1121063
+2026-07-10,Receipt INV-1542,Medicare Labs,Customer receipt,TXN5300771,,56530,1177593
+2026-07-10,Receipt INV-1551,Skyline Realty,Customer receipt,TXN5300772,,81490,1259083
+2026-07-13,Receipt INV-1553,Medicare Labs,Customer receipt,TXN5300773,,45480,1304563
+2026-07-15,Receipt INV-1563,Walk-in repairs,Customer receipt,TXN5300774,,65080,1369643
+2026-07-16,Receipt INV-1552,Greenfield Schools,Customer receipt,TXN5300775,,91850,1461493
+2026-07-17,Receipt INV-1564,Walk-in repairs,Customer receipt,TXN5300776,,40800,1502293
+2026-07-19,Receipt INV-1548,Medicare Labs,Customer receipt,TXN5300777,,42980,1545273
+2026-07-20,Receipt INV-1557,Medicare Labs,Customer receipt,TXN5300778,,55950,1601223
+2026-07-20,Receipt INV-1558,Greenfield Schools,Customer receipt,TXN5300779,,105650,1706873
+2026-07-21,Travel,Travel,Logistics,TXN5300780,18579,,1688294
+2026-07-22,Receipt INV-1538,Skyline Realty,Customer receipt,TXN5300781,,43100,1731394
+2026-07-22,Receipt INV-1568,Walk-in repairs,Customer receipt,TXN5300782,,60750,1792144
+2026-07-25,Material purchase,Bharat Supplies,Materials,TXN5300783,189446,,1602698
+2026-07-25,Receipt INV-1555,Skyline Realty,Customer receipt,TXN5300784,,63400,1666098
+2026-07-27,Urgent advance,Quick Deal Agency,Miscellaneous,TXN5300785,114400,,1551698
+2026-07-28,Owner drawings and tax,Proprietor,Drawings,TXN5300786,172300,,1379398
+2026-07-31,Receipt INV-1560,Medicare Labs,Customer receipt,TXN5300787,,71840,1451238
+2026-08-01,Engineer salaries,Engineer salaries,Salaries,TXN5300788,219580,,1231658
+2026-08-02,Receipt INV-1559,Greenfield Schools,Customer receipt,TXN5300789,,28630,1260288
+2026-08-05,Office rent,Office rent,Rent,TXN5300790,56439,,1203849
+2026-08-07,Receipt INV-1581,Walk-in repairs,Customer receipt,TXN5300791,,87840,1291689
+2026-08-09,Internet and software,Internet and software,Utilities,TXN5300792,24911,,1266778
+2026-08-09,Receipt INV-1584,Walk-in repairs,Customer receipt,TXN5300793,,78720,1345498
+2026-08-10,Material purchase,Bharat Supplies,Materials,TXN5300794,204795,,1140703
+2026-08-13,Receipt INV-1562,Harbor Logistics,Customer receipt,TXN5300795,,42110,1182813
+2026-08-13,Receipt INV-1567,Greenfield Schools,Customer receipt,TXN5300796,,33920,1216733
+2026-08-15,Receipt INV-1570,Medicare Labs,Customer receipt,TXN5300797,,91880,1308613
+2026-08-16,Receipt INV-1565,Harbor Logistics,Customer receipt,TXN5300798,,38670,1347283
+2026-08-18,Receipt INV-1571,Medicare Labs,Customer receipt,TXN5300799,,91610,1438893
+2026-08-20,Receipt INV-1569,Harbor Logistics,Customer receipt,TXN5300800,,58700,1497593
+2026-08-21,Receipt INV-1573,Greenfield Schools,Customer receipt,TXN5300801,,26360,1523953
+2026-08-21,Receipt INV-1575,Greenfield Schools,Customer receipt,TXN5300802,,53790,1577743
+2026-08-21,Travel,Travel,Logistics,TXN5300803,18962,,1558781
+2026-08-23,Receipt INV-1578,Medicare Labs,Customer receipt,TXN5300804,,27710,1586491
+2026-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300805,167560,,1418931
+2026-08-25,Receipt INV-1576,Greenfield Schools,Customer receipt,TXN5300806,,43310,1462241
+2026-08-27,Receipt INV-1566,Harbor Logistics,Customer receipt,TXN5300807,,36940,1499181
+2026-08-28,Owner drawings and tax,Proprietor,Drawings,TXN5300808,173100,,1326081
+2026-08-29,Receipt INV-1577,Greenfield Schools,Customer receipt,TXN5300809,,49180,1375261
+2026-08-31,Receipt INV-1561,Skyline Realty,Customer receipt,TXN5300810,,141430,1516691
+2026-08-31,Receipt INV-1572,Greenfield Schools,Customer receipt,TXN5300811,,44190,1560881
+2026-09-01,Engineer salaries,Engineer salaries,Salaries,TXN5300812,216097,,1344784
+2026-09-03,Receipt INV-1580,Harbor Logistics,Customer receipt,TXN5300813,,69970,1414754
+2026-09-04,Receipt INV-1585,Greenfield Schools,Customer receipt,TXN5300814,,61600,1476354
+2026-09-04,Receipt INV-1599,Walk-in repairs,Customer receipt,TXN5300815,,53010,1529364
+2026-09-05,Office rent,Office rent,Rent,TXN5300816,56587,,1472777
+2026-09-07,Receipt INV-1587,Medicare Labs,Customer receipt,TXN5300817,,45660,1518437
+2026-09-09,Internet and software,Internet and software,Utilities,TXN5300818,24967,,1493470
+2026-09-09,Receipt INV-1574,Greenfield Schools,Customer receipt,TXN5300819,,43370,1536840
+2026-09-09,Receipt INV-1586,Greenfield Schools,Customer receipt,TXN5300820,,42980,1579820
+2026-09-10,Material purchase,Bharat Supplies,Materials,TXN5300821,225903,,1353917
+2026-09-10,Receipt INV-1589,Medicare Labs,Customer receipt,TXN5300822,,53520,1407437
+2026-09-17,Receipt INV-1582,Skyline Realty,Customer receipt,TXN5300823,,55570,1463007
+2026-09-17,Receipt INV-1588,Medicare Labs,Customer receipt,TXN5300824,,47380,1510387
+2026-09-18,Receipt INV-1583,Medicare Labs,Customer receipt,TXN5300825,,44390,1554777
+2026-09-19,Receipt INV-1593,Greenfield Schools,Customer receipt,TXN5300826,,57350,1612127
+2026-09-20,Receipt INV-1592,Harbor Logistics,Customer receipt,TXN5300827,,57990,1670117
+2026-09-20,Receipt INV-1607,Walk-in repairs,Customer receipt,TXN5300828,,50430,1720547
+2026-09-21,Travel,Travel,Logistics,TXN5300829,19180,,1701367
+2026-09-22,Receipt INV-1591,Greenfield Schools,Customer receipt,TXN5300830,,41110,1742477
+2026-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300831,184829,,1557648
+2026-09-27,Receipt INV-1579,Skyline Realty,Customer receipt,TXN5300832,,89470,1647118
+2026-09-27,Receipt INV-1590,Medicare Labs,Customer receipt,TXN5300833,,52030,1699148
+2026-09-28,Owner drawings and tax,Proprietor,Drawings,TXN5300834,179900,,1519248
+2026-09-29,Receipt INV-1612,Walk-in repairs,Customer receipt,TXN5300835,,56080,1575328
+2026-09-30,Receipt INV-1595,Greenfield Schools,Customer receipt,TXN5300836,,44480,1619808
+2026-09-30,Receipt INV-1596,Medicare Labs,Customer receipt,TXN5300837,,109150,1728958
+2026-10-01,Engineer salaries,Engineer salaries,Salaries,TXN5300838,225097,,1503861
+2026-10-02,Receipt INV-1598,Harbor Logistics,Customer receipt,TXN5300839,,49060,1552921
+2026-10-05,Office rent,Office rent,Rent,TXN5300840,57951,,1494970
+2026-10-05,Receipt INV-1600,Greenfield Schools,Customer receipt,TXN5300841,,64580,1559550
+2026-10-05,Receipt INV-1601,Medicare Labs,Customer receipt,TXN5300842,,84270,1643820
+2026-10-06,Receipt INV-1617,Walk-in repairs,Customer receipt,TXN5300843,,109580,1753400
+2026-10-09,Internet and software,Internet and software,Utilities,TXN5300844,25564,,1727836
+2026-10-09,Receipt INV-1602,Greenfield Schools,Customer receipt,TXN5300845,,74310,1802146
+2026-10-10,Material purchase,Bharat Supplies,Materials,TXN5300846,235264,,1566882
+2026-10-11,Receipt INV-1604,Greenfield Schools,Customer receipt,TXN5300847,,49820,1616702
+2026-10-11,Receipt INV-1605,Greenfield Schools,Customer receipt,TXN5300848,,35340,1652042
+2026-10-11,Receipt INV-1606,Skyline Realty,Customer receipt,TXN5300849,,71180,1723222
+2026-10-14,Receipt INV-1603,Harbor Logistics,Customer receipt,TXN5300850,,40090,1763312
+2026-10-15,Receipt INV-1608,Harbor Logistics,Customer receipt,TXN5300851,,65500,1828812
+2026-10-21,Travel,Travel,Logistics,TXN5300852,19616,,1809196
+2026-10-22,Receipt INV-1597,Skyline Realty,Customer receipt,TXN5300853,,74960,1884156
+2026-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN5300854,192489,,1691667
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN5300855,31200,,1660467
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN5300856,31200,,1629267
+2026-10-26,Receipt INV-1594,Skyline Realty,Customer receipt,TXN5300857,,55540,1684807
+2026-10-27,Receipt INV-1611,Harbor Logistics,Customer receipt,TXN5300858,,36810,1721617
+2026-10-28,Owner drawings and tax,Proprietor,Drawings,TXN5300859,178700,,1542917
+2026-10-29,Receipt INV-1614,Medicare Labs,Customer receipt,TXN5300860,,27700,1570617
+2026-10-30,Receipt INV-1613,Greenfield Schools,Customer receipt,TXN5300861,,275840,1846457
+2026-10-31,Receipt INV-1615,Skyline Realty,Customer receipt,TXN5300862,,49440,1895897
+2026-11-01,Engineer salaries,Engineer salaries,Salaries,TXN5300863,221262,,1674635
+2026-11-01,Receipt INV-1619,Medicare Labs,Customer receipt,TXN5300864,,54670,1729305
+2026-11-05,Office rent,Office rent,Rent,TXN5300865,58319,,1670986
+2026-11-05,Receipt INV-1616,Harbor Logistics,Customer receipt,TXN5300866,,33850,1704836
+2026-11-06,Receipt INV-1635,Walk-in repairs,Customer receipt,TXN5300867,,47130,1751966
+2026-11-08,Receipt INV-1609,Skyline Realty,Customer receipt,TXN5300868,,41410,1793376
+2026-11-09,Internet and software,Internet and software,Utilities,TXN5300869,25350,,1768026
+2026-11-10,Material purchase,Bharat Supplies,Materials,TXN5300870,272463,,1495563
+2026-11-11,Receipt INV-1610,Skyline Realty,Customer receipt,TXN5300871,,57760,1553323
+2026-11-16,Receipt INV-1625,Harbor Logistics,Customer receipt,TXN5300872,,26500,1579823
+2026-11-16,Receipt INV-1627,Harbor Logistics,Customer receipt,TXN5300873,,27020,1606843
+2026-11-16,Receipt INV-1642,Walk-in repairs,Customer receipt,TXN5300874,,63800,1670643
+2026-11-17,Receipt INV-1621,Medicare Labs,Customer receipt,TXN5300875,,28000,1698643
+2026-11-18,Receipt INV-1618,Medicare Labs,Customer receipt,TXN5300876,,58810,1757453
+2026-11-18,Receipt INV-1620,Skyline Realty,Customer receipt,TXN5300877,,60330,1817783
+2026-11-20,Receipt INV-1624,Medicare Labs,Customer receipt,TXN5300878,,55240,1873023
+2026-11-21,Travel,Travel,Logistics,TXN5300879,19516,,1853507
+2026-11-25,Material purchase,Bharat Supplies,Materials,TXN5300880,222925,,1630582
+2026-11-25,Receipt INV-1630,Harbor Logistics,Customer receipt,TXN5300881,,29430,1660012
+2026-11-26,Receipt INV-1631,Greenfield Schools,Customer receipt,TXN5300882,,101840,1761852
+2026-11-28,Owner drawings and tax,Proprietor,Drawings,TXN5300883,180600,,1581252
+2026-11-29,Receipt INV-1623,Medicare Labs,Customer receipt,TXN5300884,,42870,1624122

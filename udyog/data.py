@@ -91,7 +91,9 @@ def validate_financials(raw, mapping, *, duplicate_policy="Reject", missing_poli
         result.errors.append("Each field must use a different source column.")
         return result
     has_cash = bool(mapping.get("cash_received")) and bool(mapping.get("cash_paid"))
-    if bool(mapping.get("cash_received")) != bool(mapping.get("cash_paid")):
+    has_cash_received = bool(mapping.get("cash_received"))
+    has_cash_paid = bool(mapping.get("cash_paid"))
+    if has_cash_received != has_cash_paid and not cash_basis:
         result.errors.append("Map both cash received and cash paid, or leave both unmapped.")
         return result
     out = pd.DataFrame({"date": parse_dates(raw[mapping["date"]], dayfirst)})
@@ -135,7 +137,7 @@ def validate_financials(raw, mapping, *, duplicate_policy="Reject", missing_poli
     if cash_basis and not has_cash:
         out["cash_received"] = out["revenue"]
         out["cash_paid"] = out["expenses"]
-        result.warnings.append("Cash-basis declaration: revenue and expenses are treated as actual cash receipts and payments.")
+        result.warnings.append("Cash-basis declaration: revenue and expenses are used for both cash receipts and payments; any partial cash-column mapping was ignored.")
     if len(out) < 2:
         result.errors.append("At least two distinct months are required.")
         return result

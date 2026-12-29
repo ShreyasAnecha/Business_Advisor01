@@ -1,0 +1,649 @@
+invoice_no,invoice_date,customer,product,amount,cost,due_date,paid_date
+INV-1001,2023-12-05,Greenfield Schools,Cloud backup,58940,20605,2024-01-04,2024-01-03
+INV-1002,2023-12-06,Medicare Labs,Network installation,29570,17480,2024-01-05,2023-12-30
+INV-1003,2023-12-06,Skyline Realty,Laptop repair,35550,14785,2024-01-05,2024-01-30
+INV-1004,2023-12-07,Harbor Logistics,Cloud backup,25250,9061,2024-01-06,2024-01-02
+INV-1005,2023-12-07,Walk-in repairs,Network installation,30590,17366,2023-12-07,2023-12-07
+INV-1006,2023-12-08,Harbor Logistics,Laptop repair,17540,7525,2024-01-07,2023-12-31
+INV-1007,2023-12-11,Harbor Logistics,Annual support contracts,27380,8205,2024-01-10,2024-01-20
+INV-1008,2023-12-12,Greenfield Schools,Cloud backup,37750,13568,2024-01-11,2024-01-09
+INV-1009,2023-12-12,Harbor Logistics,Annual support contracts,14330,4389,2024-01-11,2024-01-04
+INV-1010,2023-12-16,Harbor Logistics,Annual support contracts,12540,3708,2024-01-15,2024-01-14
+INV-1011,2023-12-16,Medicare Labs,Network installation,27870,16746,2024-01-15,2024-01-25
+INV-1012,2023-12-17,Greenfield Schools,Annual support contracts,60620,18377,2024-01-16,2024-01-11
+INV-1013,2023-12-18,Skyline Realty,Network installation,23800,13539,2024-01-17,2024-01-13
+INV-1014,2023-12-21,Medicare Labs,Network installation,24070,14039,2024-01-20,2024-01-15
+INV-1015,2023-12-22,Walk-in repairs,Annual support contracts,35740,10804,2023-12-22,2023-12-22
+INV-1016,2023-12-27,Medicare Labs,Annual support contracts,21120,6163,2024-01-26,2024-01-21
+INV-1017,2023-12-30,Skyline Realty,Network installation,29240,16402,2024-01-29,2024-01-23
+INV-1018,2023-12-30,Medicare Labs,Annual support contracts,22230,6633,2024-01-29,2024-01-23
+INV-1019,2024-01-04,Greenfield Schools,Annual support contracts,38640,11979,2024-02-03,2024-02-10
+INV-1020,2024-01-05,Medicare Labs,Annual support contracts,20460,5978,2024-02-04,2024-02-03
+INV-1021,2024-01-06,Skyline Realty,Network installation,30780,17622,2024-02-05,2024-02-01
+INV-1022,2024-01-08,Harbor Logistics,Laptop repair,19560,8151,2024-02-07,2024-02-06
+INV-1023,2024-01-08,Walk-in repairs,Network installation,32320,19271,2024-01-08,2024-01-08
+INV-1024,2024-01-12,Walk-in repairs,Annual support contracts,24290,7462,2024-01-12,2024-01-12
+INV-1025,2024-01-14,Medicare Labs,Cloud backup,24260,8823,2024-02-13,2024-02-19
+INV-1026,2024-01-15,Harbor Logistics,Network installation,18020,10339,2024-02-14,2024-02-12
+INV-1027,2024-01-16,Skyline Realty,Annual support contracts,37750,11559,2024-02-15,2024-02-14
+INV-1028,2024-01-17,Greenfield Schools,Network installation,43300,25439,2024-02-16,2024-02-10
+INV-1029,2024-01-18,Harbor Logistics,Laptop repair,32310,13703,2024-02-17,2024-02-28
+INV-1030,2024-01-19,Greenfield Schools,Cloud backup,37560,13464,2024-02-18,2024-02-16
+INV-1031,2024-01-20,Harbor Logistics,Annual support contracts,33990,10543,2024-02-19,2024-02-18
+INV-1032,2024-01-21,Skyline Realty,Network installation,34510,19322,2024-02-20,2024-03-08
+INV-1033,2024-01-23,Medicare Labs,Laptop repair,22150,9548,2024-02-22,2024-03-07
+INV-1034,2024-01-23,Walk-in repairs,Network installation,24790,13962,2024-01-23,2024-01-23
+INV-1035,2024-01-24,Greenfield Schools,Network installation,31490,17905,2024-02-23,2024-02-16
+INV-1036,2024-01-31,Medicare Labs,Network installation,28060,16201,2024-03-01,2024-02-22
+INV-1037,2024-02-01,Greenfield Schools,Cloud backup,32630,11750,2024-03-02,2024-02-29
+INV-1038,2024-02-04,Medicare Labs,Annual support contracts,27450,8472,2024-03-05,2024-03-05
+INV-1039,2024-02-05,Skyline Realty,Cloud backup,30790,10927,2024-03-06,2024-03-15
+INV-1040,2024-02-05,Harbor Logistics,Laptop repair,83130,33687,2024-03-06,2024-03-05
+INV-1041,2024-02-06,Walk-in repairs,Laptop repair,15810,6893,2024-02-06,2024-02-06
+INV-1042,2024-02-06,Walk-in repairs,Annual support contracts,7580,2207,2024-02-06,2024-02-06
+INV-1043,2024-02-09,Medicare Labs,Laptop repair,52330,21304,2024-03-10,2024-03-03
+INV-1044,2024-02-11,Walk-in repairs,Annual support contracts,7520,2245,2024-02-11,2024-02-11
+INV-1045,2024-02-15,Walk-in repairs,Network installation,11240,6543,2024-02-15,2024-02-15
+INV-1046,2024-02-17,Walk-in repairs,Annual support contracts,13660,4133,2024-02-17,2024-02-17
+INV-1047,2024-02-18,Skyline Realty,Annual support contracts,34440,10112,2024-03-19,2024-04-14
+INV-1048,2024-02-19,Greenfield Schools,Annual support contracts,24950,7487,2024-03-20,2024-03-27
+INV-1049,2024-02-20,Greenfield Schools,Laptop repair,29500,12500,2024-03-21,2024-03-19
+INV-1050,2024-02-22,Greenfield Schools,Annual support contracts,34350,10371,2024-03-23,2024-03-31
+INV-1051,2024-02-23,Greenfield Schools,Annual support contracts,24920,7388,2024-03-24,2024-03-17
+INV-1052,2024-02-24,Skyline Realty,Laptop repair,49290,20964,2024-03-25,2024-04-07
+INV-1053,2024-02-26,Walk-in repairs,Annual support contracts,10240,2970,2024-02-26,2024-02-26
+INV-1054,2024-02-26,Medicare Labs,Annual support contracts,33530,9918,2024-03-27,2024-03-22
+INV-1055,2024-03-04,Greenfield Schools,Network installation,69250,39784,2024-04-03,2024-03-27
+INV-1056,2024-03-06,Medicare Labs,Annual support contracts,55770,16281,2024-04-05,2024-04-15
+INV-1057,2024-03-07,Skyline Realty,Annual support contracts,33990,10557,2024-04-06,2024-04-01
+INV-1058,2024-03-09,Harbor Logistics,Annual support contracts,31070,9372,2024-04-08,2024-04-03
+INV-1059,2024-03-11,Walk-in repairs,Cloud backup,16320,5800,2024-03-11,2024-03-11
+INV-1060,2024-03-11,Medicare Labs,Network installation,59760,34823,2024-04-10,2024-04-05
+INV-1061,2024-03-12,Skyline Realty,Annual support contracts,54400,16843,2024-04-11,2024-04-17
+INV-1062,2024-03-13,Greenfield Schools,Annual support contracts,45680,13774,2024-04-12,2024-04-11
+INV-1063,2024-03-15,Harbor Logistics,Cloud backup,27310,9552,2024-04-14,2024-05-07
+INV-1064,2024-03-16,Walk-in repairs,Network installation,15900,9323,2024-03-16,2024-03-16
+INV-1065,2024-03-17,Harbor Logistics,Laptop repair,31580,13249,2024-04-16,2024-04-27
+INV-1066,2024-03-18,Walk-in repairs,Laptop repair,16230,7038,2024-03-18,2024-03-18
+INV-1067,2024-03-20,Harbor Logistics,Cloud backup,19490,6882,2024-04-19,2024-05-02
+INV-1068,2024-03-21,Harbor Logistics,Cloud backup,19690,7073,2024-04-20,2024-04-13
+INV-1069,2024-03-25,Walk-in repairs,Annual support contracts,15860,4598,2024-03-25,2024-03-25
+INV-1070,2024-03-27,Greenfield Schools,Annual support contracts,40260,12192,2024-04-26,2024-04-23
+INV-1071,2024-03-29,Walk-in repairs,Network installation,24250,13606,2024-03-29,2024-03-29
+INV-1072,2024-03-30,Skyline Realty,Network installation,29350,17433,2024-04-29,2024-06-06
+INV-1073,2024-04-01,Greenfield Schools,Annual support contracts,23700,7262,2024-05-01,2024-05-10
+INV-1074,2024-04-02,Medicare Labs,Annual support contracts,31070,9008,2024-05-02,2024-05-09
+INV-1075,2024-04-04,Skyline Realty,Annual support contracts,36050,11212,2024-05-04,2024-04-30
+INV-1076,2024-04-06,Harbor Logistics,Annual support contracts,92220,27010,2024-05-06,2024-05-05
+INV-1077,2024-04-07,Walk-in repairs,Laptop repair,33350,14126,2024-04-07,2024-04-07
+INV-1078,2024-04-07,Medicare Labs,Laptop repair,25500,11115,2024-05-07,2024-05-06
+INV-1079,2024-04-08,Skyline Realty,Annual support contracts,41680,12281,2024-05-08,2024-06-09
+INV-1080,2024-04-13,Skyline Realty,Cloud backup,36650,12468,2024-05-13,2024-05-11
+INV-1081,2024-04-13,Greenfield Schools,Annual support contracts,23880,7276,2024-05-13,2024-05-06
+INV-1082,2024-04-13,Walk-in repairs,Laptop repair,24480,10341,2024-04-13,2024-04-13
+INV-1083,2024-04-15,Greenfield Schools,Cloud backup,16230,5506,2024-05-15,2024-05-26
+INV-1084,2024-04-19,Medicare Labs,Cloud backup,16120,5788,2024-05-19,2024-05-11
+INV-1085,2024-04-21,Greenfield Schools,Network installation,24160,13518,2024-05-21,2024-05-17
+INV-1086,2024-04-22,Greenfield Schools,Laptop repair,15290,6291,2024-05-22,2024-05-28
+INV-1087,2024-04-24,Medicare Labs,Annual support contracts,20400,5972,2024-05-24,2024-05-16
+INV-1088,2024-04-24,Medicare Labs,Network installation,27110,16134,2024-05-24,2024-06-05
+INV-1089,2024-04-26,Greenfield Schools,Annual support contracts,23230,7010,2024-05-26,2024-05-25
+INV-1090,2024-04-27,Greenfield Schools,Network installation,26760,15959,2024-05-27,2024-06-06
+INV-1091,2024-05-01,Greenfield Schools,Laptop repair,16800,7071,2024-05-31,2024-05-25
+INV-1092,2024-05-01,Medicare Labs,Network installation,32870,19463,2024-05-31,2024-05-27
+INV-1093,2024-05-02,Skyline Realty,Annual support contracts,132140,38310,2024-06-01,2024-06-20
+INV-1094,2024-05-03,Harbor Logistics,Annual support contracts,20580,6125,2024-06-02,2024-05-29
+INV-1095,2024-05-04,Walk-in repairs,Annual support contracts,26120,8053,2024-05-04,2024-05-04
+INV-1096,2024-05-06,Greenfield Schools,Laptop repair,13960,5796,2024-06-05,2024-06-03
+INV-1097,2024-05-06,Greenfield Schools,Network installation,12430,7164,2024-06-05,2024-06-14
+INV-1098,2024-05-13,Medicare Labs,Cloud backup,37330,13554,2024-06-12,2024-06-28
+INV-1099,2024-05-15,Medicare Labs,Network installation,38620,23153,2024-06-14,2024-06-22
+INV-1100,2024-05-15,Greenfield Schools,Annual support contracts,18190,5289,2024-06-14,2024-06-14
+INV-1101,2024-05-16,Medicare Labs,Laptop repair,27670,11173,2024-06-15,2024-06-12
+INV-1102,2024-05-17,Harbor Logistics,Network installation,38410,22461,2024-06-16,2024-06-09
+INV-1103,2024-05-19,Harbor Logistics,Laptop repair,39070,16433,2024-06-18,2024-06-11
+INV-1104,2024-05-19,Greenfield Schools,Annual support contracts,20920,6149,2024-06-18,2024-06-12
+INV-1105,2024-05-26,Greenfield Schools,Annual support contracts,23000,7039,2024-06-25,2024-07-04
+INV-1106,2024-05-28,Greenfield Schools,Annual support contracts,19940,6037,2024-06-27,2024-06-26
+INV-1107,2024-05-30,Greenfield Schools,Annual support contracts,16890,4986,2024-06-29,2024-07-07
+INV-1108,2024-05-31,Walk-in repairs,Annual support contracts,37040,11421,2024-05-31,2024-05-31
+INV-1109,2024-06-02,Greenfield Schools,Annual support contracts,25500,7386,2024-07-02,2024-06-24
+INV-1110,2024-06-02,Medicare Labs,Network installation,150690,85195,2024-07-02,2024-07-12
+INV-1111,2024-06-04,Skyline Realty,Network installation,15470,9025,2024-07-04,2024-07-30
+INV-1112,2024-06-06,Harbor Logistics,Annual support contracts,12990,4014,2024-07-06,2024-07-03
+INV-1113,2024-06-11,Walk-in repairs,Annual support contracts,29280,8751,2024-06-11,2024-06-11
+INV-1114,2024-06-12,Skyline Realty,Cloud backup,19380,7005,2024-07-12,2024-07-26
+INV-1115,2024-06-13,Harbor Logistics,Annual support contracts,19810,6124,2024-07-13,2024-07-06
+INV-1116,2024-06-13,Walk-in repairs,Annual support contracts,30380,9348,2024-06-13,2024-06-13
+INV-1117,2024-06-15,Harbor Logistics,Annual support contracts,23270,6856,2024-07-15,2024-07-27
+INV-1118,2024-06-18,Greenfield Schools,Laptop repair,37960,15426,2024-07-18,2024-07-16
+INV-1119,2024-06-19,Greenfield Schools,Annual support contracts,24050,7434,2024-07-19,2024-07-11
+INV-1120,2024-06-19,Walk-in repairs,Annual support contracts,35290,10807,2024-06-19,2024-06-19
+INV-1121,2024-06-23,Skyline Realty,Cloud backup,29410,10640,2024-07-23,2024-08-05
+INV-1122,2024-06-24,Harbor Logistics,Network installation,20180,12071,2024-07-24,2024-07-23
+INV-1123,2024-06-25,Skyline Realty,Network installation,24990,15015,2024-07-25,2024-08-25
+INV-1124,2024-06-25,Harbor Logistics,Annual support contracts,14540,4491,2024-07-25,2024-08-08
+INV-1125,2024-06-28,Skyline Realty,Network installation,31400,18841,2024-07-28,2024-08-15
+INV-1126,2024-06-29,Greenfield Schools,Network installation,48810,28756,2024-07-29,2024-07-25
+INV-1127,2024-07-01,Greenfield Schools,Annual support contracts,21990,6810,2024-07-31,2024-07-31
+INV-1128,2024-07-04,Medicare Labs,Annual support contracts,65860,19062,2024-08-03,2024-08-02
+INV-1129,2024-07-04,Skyline Realty,Cloud backup,42860,15524,2024-08-03,2024-08-21
+INV-1130,2024-07-04,Harbor Logistics,Annual support contracts,27690,8427,2024-08-03,2024-08-01
+INV-1131,2024-07-07,Walk-in repairs,Laptop repair,26620,11203,2024-07-07,2024-07-07
+INV-1132,2024-07-08,Harbor Logistics,Laptop repair,17030,6997,2024-08-07,2024-08-02
+INV-1133,2024-07-12,Walk-in repairs,Cloud backup,33590,11701,2024-07-12,2024-07-12
+INV-1134,2024-07-12,Greenfield Schools,Annual support contracts,28390,8442,2024-08-11,2024-08-22
+INV-1135,2024-07-14,Harbor Logistics,Network installation,25930,15589,2024-08-13,2024-08-07
+INV-1136,2024-07-16,Skyline Realty,Cloud backup,44820,15188,2024-08-15,2024-08-12
+INV-1137,2024-07-17,Medicare Labs,Laptop repair,61800,25225,2024-08-16,2024-08-13
+INV-1138,2024-07-19,Skyline Realty,Network installation,40600,23654,2024-08-18,2024-08-12
+INV-1139,2024-07-21,Walk-in repairs,Cloud backup,21320,7574,2024-07-21,2024-07-21
+INV-1140,2024-07-21,Greenfield Schools,Annual support contracts,33250,10183,2024-08-20,2024-08-18
+INV-1141,2024-07-27,Harbor Logistics,Laptop repair,16260,6841,2024-08-26,2024-09-19
+INV-1142,2024-07-28,Greenfield Schools,Cloud backup,32290,11103,2024-08-27,2024-08-19
+INV-1143,2024-07-30,Greenfield Schools,Annual support contracts,21360,6415,2024-08-29,2024-08-29
+INV-1144,2024-07-31,Greenfield Schools,Network installation,32620,18271,2024-08-30,2024-09-08
+INV-1145,2024-08-02,Greenfield Schools,Network installation,38000,22220,2024-09-01,2024-08-27
+INV-1146,2024-08-04,Medicare Labs,Annual support contracts,29440,9055,2024-09-03,2024-09-17
+INV-1147,2024-08-08,Skyline Realty,Laptop repair,21270,9037,2024-09-07,2024-09-05
+INV-1148,2024-08-08,Harbor Logistics,Annual support contracts,71920,20807,2024-09-07,2024-09-03
+INV-1149,2024-08-09,Walk-in repairs,Annual support contracts,21090,6350,2024-08-09,2024-08-09
+INV-1150,2024-08-10,Skyline Realty,Laptop repair,26680,10908,2024-09-09,2024-10-02
+INV-1151,2024-08-13,Skyline Realty,Network installation,19790,11633,2024-09-12,2024-09-05
+INV-1152,2024-08-13,Greenfield Schools,Network installation,53340,31230,2024-09-12,2024-09-20
+INV-1153,2024-08-14,Medicare Labs,Laptop repair,44680,18098,2024-09-13,2024-09-06
+INV-1154,2024-08-18,Skyline Realty,Network installation,20640,12320,2024-09-17,2024-09-11
+INV-1155,2024-08-20,Greenfield Schools,Annual support contracts,35950,11090,2024-09-19,2024-09-28
+INV-1156,2024-08-20,Greenfield Schools,Network installation,39920,22878,2024-09-19,2024-09-18
+INV-1157,2024-08-21,Walk-in repairs,Annual support contracts,26030,7984,2024-08-21,2024-08-21
+INV-1158,2024-08-24,Walk-in repairs,Network installation,13840,7894,2024-08-24,2024-08-24
+INV-1159,2024-08-27,Harbor Logistics,Annual support contracts,69930,20363,2024-09-26,2024-09-24
+INV-1160,2024-08-27,Skyline Realty,Laptop repair,20180,8419,2024-09-26,2024-10-13
+INV-1161,2024-08-28,Walk-in repairs,Cloud backup,18150,6310,2024-08-28,2024-08-28
+INV-1162,2024-08-30,Medicare Labs,Annual support contracts,43290,12534,2024-09-29,2024-09-23
+INV-1163,2024-09-01,Greenfield Schools,Cloud backup,39340,13878,2024-10-01,2024-09-23
+INV-1164,2024-09-01,Medicare Labs,Network installation,42230,24280,2024-10-01,2024-09-23
+INV-1165,2024-09-05,Skyline Realty,Annual support contracts,49100,14692,2024-10-05,2024-10-28
+INV-1166,2024-09-06,Harbor Logistics,Annual support contracts,12640,3833,2024-10-06,2024-09-29
+INV-1167,2024-09-13,Walk-in repairs,Annual support contracts,52030,15016,2024-09-13,2024-09-13
+INV-1168,2024-09-14,Medicare Labs,Annual support contracts,30790,9107,2024-10-14,2024-10-07
+INV-1169,2024-09-15,Harbor Logistics,Network installation,21720,12966,2024-10-15,2024-10-20
+INV-1170,2024-09-18,Medicare Labs,Cloud backup,23630,7970,2024-10-18,2024-10-24
+INV-1171,2024-09-19,Harbor Logistics,Annual support contracts,14410,4360,2024-10-19,2024-10-13
+INV-1172,2024-09-22,Medicare Labs,Network installation,47910,27048,2024-10-22,2024-10-20
+INV-1173,2024-09-22,Greenfield Schools,Annual support contracts,62790,19183,2024-10-22,2024-10-21
+INV-1174,2024-09-22,Skyline Realty,Network installation,51490,29163,2024-10-22,2024-11-06
+INV-1175,2024-09-23,Harbor Logistics,Network installation,19000,10940,2024-10-23,2024-10-30
+INV-1176,2024-09-25,Walk-in repairs,Annual support contracts,29710,9057,2024-09-25,2024-09-25
+INV-1177,2024-09-26,Skyline Realty,Annual support contracts,38780,12026,2024-10-26,2024-11-10
+INV-1178,2024-09-27,Harbor Logistics,Network installation,21910,12926,2024-10-27,2024-10-21
+INV-1179,2024-09-29,Greenfield Schools,Network installation,77460,46370,2024-10-29,2024-10-23
+INV-1180,2024-09-30,Harbor Logistics,Annual support contracts,14850,4506,2024-10-30,2024-10-25
+INV-1181,2024-10-04,Greenfield Schools,Annual support contracts,25600,7464,2024-11-03,2024-10-27
+INV-1182,2024-10-06,Medicare Labs,Laptop repair,32700,13446,2024-11-05,2024-11-04
+INV-1183,2024-10-07,Skyline Realty,Network installation,27440,16500,2024-11-06,2024-11-23
+INV-1184,2024-10-08,Harbor Logistics,Cloud backup,140580,47480,2024-11-07,2024-11-16
+INV-1185,2024-10-09,Walk-in repairs,Network installation,26250,15062,2024-10-09,2024-10-09
+INV-1186,2024-10-09,Greenfield Schools,Laptop repair,23280,10134,2024-11-08,2024-11-01
+INV-1187,2024-10-09,Skyline Realty,Network installation,44650,25151,2024-11-08,2024-11-29
+INV-1188,2024-10-09,Greenfield Schools,Laptop repair,36090,15085,2024-11-08,2024-11-08
+INV-1189,2024-10-11,Greenfield Schools,Annual support contracts,38880,11910,2024-11-10,2024-11-19
+INV-1190,2024-10-13,Greenfield Schools,Annual support contracts,23140,6814,2024-11-12,2024-11-16
+INV-1191,2024-10-14,Skyline Realty,Annual support contracts,20770,6303,2024-11-13,2024-12-06
+INV-1192,2024-10-21,Walk-in repairs,Annual support contracts,30890,9625,2024-10-21,2024-10-21
+INV-1193,2024-10-21,Walk-in repairs,Annual support contracts,31190,9079,2024-10-21,2024-10-21
+INV-1194,2024-10-26,Greenfield Schools,Cloud backup,17710,6084,2024-11-25,2024-11-17
+INV-1195,2024-10-28,Skyline Realty,Annual support contracts,24750,7382,2024-11-27,2024-11-27
+INV-1196,2024-10-30,Medicare Labs,Network installation,46920,26132,2024-11-29,2024-11-29
+INV-1197,2024-10-31,Medicare Labs,Annual support contracts,33520,10035,2024-11-30,2024-12-06
+INV-1198,2024-10-31,Walk-in repairs,Annual support contracts,15200,4644,2024-10-31,2024-10-31
+INV-1199,2024-11-01,Greenfield Schools,Laptop repair,27070,10947,2024-12-01,2024-11-29
+INV-1200,2024-11-04,Medicare Labs,Annual support contracts,34550,10215,2024-12-04,2024-11-28
+INV-1201,2024-11-08,Skyline Realty,Cloud backup,59400,20728,2024-12-08,2024-12-25
+INV-1202,2024-11-11,Harbor Logistics,Cloud backup,19480,6703,2024-12-11,2024-12-03
+INV-1203,2024-11-11,Walk-in repairs,Network installation,29610,17091,2024-11-11,2024-11-11
+INV-1204,2024-11-15,Harbor Logistics,Cloud backup,22590,7611,2024-12-15,2024-12-13
+INV-1205,2024-11-17,Harbor Logistics,Cloud backup,37590,13667,2024-12-17,2024-12-30
+INV-1206,2024-11-18,Medicare Labs,Network installation,30970,17828,2024-12-18,2024-12-18
+INV-1207,2024-11-21,Walk-in repairs,Annual support contracts,27580,8345,2024-11-21,2024-11-21
+INV-1208,2024-11-23,Greenfield Schools,Network installation,39230,22616,2024-12-23,2025-01-06
+INV-1209,2024-11-23,Harbor Logistics,Network installation,36200,20642,2024-12-23,2025-01-02
+INV-1210,2024-11-23,Greenfield Schools,Cloud backup,30480,11048,2024-12-23,2024-12-22
+INV-1211,2024-11-24,Greenfield Schools,Laptop repair,27300,11642,2024-12-24,2024-12-20
+INV-1212,2024-11-24,Medicare Labs,Annual support contracts,42480,12320,2024-12-24,2024-12-19
+INV-1213,2024-11-26,Skyline Realty,Annual support contracts,47960,14401,2024-12-26,2024-12-23
+INV-1214,2024-11-27,Medicare Labs,Annual support contracts,40820,12300,2024-12-27,2024-12-20
+INV-1215,2024-11-29,Greenfield Schools,Cloud backup,30020,10873,2024-12-29,2024-12-27
+INV-1216,2024-11-30,Walk-in repairs,Annual support contracts,36270,11063,2024-11-30,2024-11-30
+INV-1217,2024-12-02,Greenfield Schools,Cloud backup,41140,14664,2025-01-01,2024-12-27
+INV-1218,2024-12-06,Medicare Labs,Network installation,36400,21790,2025-01-05,2025-01-16
+INV-1219,2024-12-10,Skyline Realty,Cloud backup,28290,10119,2025-01-09,2025-01-27
+INV-1220,2024-12-13,Harbor Logistics,Annual support contracts,43920,13572,2025-01-12,2025-01-07
+INV-1221,2024-12-14,Walk-in repairs,Cloud backup,19530,7093,2024-12-14,2024-12-14
+INV-1222,2024-12-15,Medicare Labs,Annual support contracts,33140,10218,2025-01-14,2025-01-13
+INV-1223,2024-12-15,Medicare Labs,Annual support contracts,28920,8644,2025-01-14,2025-01-09
+INV-1224,2024-12-18,Skyline Realty,Annual support contracts,52640,15741,2025-01-17,2025-01-28
+INV-1225,2024-12-18,Medicare Labs,Annual support contracts,39540,11882,2025-01-17,2025-01-12
+INV-1226,2024-12-19,Greenfield Schools,Annual support contracts,50120,14548,2025-01-18,2025-01-18
+INV-1227,2024-12-19,Walk-in repairs,Annual support contracts,31460,9118,2024-12-19,2024-12-19
+INV-1228,2024-12-19,Harbor Logistics,Network installation,70850,40381,2025-01-18,2025-01-11
+INV-1229,2024-12-21,Walk-in repairs,Network installation,27690,16048,2024-12-21,2024-12-21
+INV-1230,2024-12-22,Walk-in repairs,Network installation,24690,14793,2024-12-22,2024-12-22
+INV-1231,2024-12-22,Skyline Realty,Network installation,27070,16130,2025-01-21,2025-01-15
+INV-1232,2024-12-25,Greenfield Schools,Network installation,55300,30836,2025-01-24,2025-02-01
+INV-1233,2024-12-29,Greenfield Schools,Network installation,52880,29504,2025-01-28,2025-01-26
+INV-1234,2024-12-29,Medicare Labs,Network installation,28570,16167,2025-01-28,2025-02-02
+INV-1235,2025-01-02,Greenfield Schools,Network installation,51430,28763,2025-02-01,2025-02-01
+INV-1236,2025-01-03,Medicare Labs,Laptop repair,52110,21781,2025-02-02,2025-01-27
+INV-1237,2025-01-08,Skyline Realty,Laptop repair,53090,21917,2025-02-07,2025-02-27
+INV-1238,2025-01-10,Harbor Logistics,Annual support contracts,36200,10625,2025-02-09,2025-02-06
+INV-1239,2025-01-10,Walk-in repairs,Network installation,22210,12900,2025-01-10,2025-01-10
+INV-1240,2025-01-12,Harbor Logistics,Network installation,53130,30994,2025-02-11,2025-02-05
+INV-1241,2025-01-13,Walk-in repairs,Network installation,28100,16140,2025-01-13,2025-01-13
+INV-1242,2025-01-13,Harbor Logistics,Annual support contracts,54530,15846,2025-02-12,2025-02-28
+INV-1243,2025-01-13,Medicare Labs,Cloud backup,25610,8982,2025-02-12,2025-02-10
+INV-1244,2025-01-15,Medicare Labs,Laptop repair,37470,15710,2025-02-14,2025-02-10
+INV-1245,2025-01-16,Walk-in repairs,Cloud backup,17330,6279,2025-01-16,2025-01-16
+INV-1246,2025-01-17,Skyline Realty,Laptop repair,40330,16578,2025-02-16,2025-03-03
+INV-1247,2025-01-18,Greenfield Schools,Annual support contracts,30140,8895,2025-02-17,2025-02-15
+INV-1248,2025-01-23,Medicare Labs,Cloud backup,29630,10350,2025-02-22,2025-03-04
+INV-1249,2025-01-24,Greenfield Schools,Network installation,28920,16958,2025-02-23,2025-02-17
+INV-1250,2025-01-25,Walk-in repairs,Cloud backup,23950,8177,2025-01-25,2025-01-25
+INV-1251,2025-01-26,Greenfield Schools,Annual support contracts,34760,10343,2025-02-25,2025-02-25
+INV-1252,2025-01-29,Skyline Realty,Annual support contracts,43990,13023,2025-02-28,2025-03-01
+INV-1253,2025-02-01,Greenfield Schools,Network installation,64960,38521,2025-03-03,2025-03-03
+INV-1254,2025-02-02,Medicare Labs,Network installation,60900,35805,2025-03-04,2025-02-27
+INV-1255,2025-02-08,Skyline Realty,Laptop repair,16720,6986,2025-03-10,2025-03-03
+INV-1256,2025-02-10,Harbor Logistics,Cloud backup,18730,6799,2025-03-12,2025-03-12
+INV-1257,2025-02-13,Walk-in repairs,Laptop repair,41720,17448,2025-02-13,2025-02-13
+INV-1258,2025-02-14,Skyline Realty,Network installation,28850,16230,2025-03-16,2025-04-02
+INV-1259,2025-02-15,Skyline Realty,Annual support contracts,16430,4996,2025-03-17,2025-03-23
+INV-1260,2025-02-16,Walk-in repairs,Network installation,35900,20378,2025-02-16,2025-02-16
+INV-1261,2025-02-16,Harbor Logistics,Network installation,28040,15821,2025-03-18,2025-03-12
+INV-1262,2025-02-18,Medicare Labs,Network installation,51440,29524,2025-03-20,2025-03-20
+INV-1263,2025-02-19,Walk-in repairs,Annual support contracts,24980,7678,2025-02-19,2025-02-19
+INV-1264,2025-02-20,Medicare Labs,Annual support contracts,61810,18617,2025-03-22,2025-03-20
+INV-1265,2025-02-21,Harbor Logistics,Laptop repair,31230,12810,2025-03-23,2025-04-03
+INV-1266,2025-02-22,Skyline Realty,Cloud backup,35300,11887,2025-03-24,2025-03-18
+INV-1267,2025-02-23,Skyline Realty,Cloud backup,18920,6726,2025-03-25,2025-03-20
+INV-1268,2025-02-24,Harbor Logistics,Annual support contracts,24830,7703,2025-03-26,2025-03-26
+INV-1269,2025-02-27,Greenfield Schools,Annual support contracts,82650,25257,2025-03-29,2025-04-04
+INV-1270,2025-02-28,Harbor Logistics,Cloud backup,30140,10467,2025-03-30,2025-04-12
+INV-1271,2025-03-01,Greenfield Schools,Network installation,37960,22131,2025-03-31,2025-04-09
+INV-1272,2025-03-04,Medicare Labs,Annual support contracts,78840,23094,2025-04-03,2025-04-03
+INV-1273,2025-03-06,Skyline Realty,Network installation,53820,31934,2025-04-05,2025-04-04
+INV-1274,2025-03-07,Harbor Logistics,Annual support contracts,26940,8368,2025-04-06,2025-04-04
+INV-1275,2025-03-08,Walk-in repairs,Annual support contracts,52200,16113,2025-03-08,2025-03-08
+INV-1276,2025-03-09,Walk-in repairs,Cloud backup,62470,22431,2025-03-09,2025-03-09
+INV-1277,2025-03-10,Harbor Logistics,Annual support contracts,30860,9445,2025-04-09,2025-04-07
+INV-1278,2025-03-12,Medicare Labs,Cloud backup,49200,16690,2025-04-11,2025-04-11
+INV-1279,2025-03-12,Skyline Realty,Network installation,33020,19406,2025-04-11,2025-04-27
+INV-1280,2025-03-13,Harbor Logistics,Laptop repair,27760,11428,2025-04-12,2025-04-06
+INV-1281,2025-03-15,Greenfield Schools,Annual support contracts,24170,7184,2025-04-14,2025-04-07
+INV-1282,2025-03-15,Skyline Realty,Cloud backup,36080,12924,2025-04-14,2025-04-20
+INV-1283,2025-03-22,Greenfield Schools,Annual support contracts,33930,10548,2025-04-21,2025-04-13
+INV-1284,2025-03-26,Medicare Labs,Annual support contracts,46180,14063,2025-04-25,2025-05-04
+INV-1285,2025-03-26,Harbor Logistics,Laptop repair,29000,12405,2025-04-25,2025-04-19
+INV-1286,2025-03-29,Greenfield Schools,Cloud backup,41470,14127,2025-04-28,2025-04-20
+INV-1287,2025-03-30,Greenfield Schools,Network installation,44870,25155,2025-04-29,2025-05-04
+INV-1288,2025-03-31,Greenfield Schools,Cloud backup,38380,13608,2025-04-30,2025-04-23
+INV-1289,2025-04-01,Greenfield Schools,Annual support contracts,26970,8020,2025-05-01,2025-04-24
+INV-1290,2025-04-02,Medicare Labs,Annual support contracts,25880,7523,2025-05-02,2025-05-11
+INV-1291,2025-04-05,Skyline Realty,Network installation,54340,31748,2025-05-05,2025-04-27
+INV-1292,2025-04-06,Harbor Logistics,Network installation,103530,59318,2025-05-06,2025-05-25
+INV-1293,2025-04-08,Walk-in repairs,Laptop repair,39850,16862,2025-04-08,2025-04-08
+INV-1294,2025-04-09,Walk-in repairs,Annual support contracts,24570,7245,2025-04-09,2025-04-09
+INV-1295,2025-04-12,Medicare Labs,Network installation,27520,15410,2025-05-12,2025-05-23
+INV-1296,2025-04-12,Greenfield Schools,Annual support contracts,38860,11564,2025-05-12,2025-05-11
+INV-1297,2025-04-13,Greenfield Schools,Network installation,20910,11660,2025-05-13,2025-05-09
+INV-1298,2025-04-15,Skyline Realty,Laptop repair,40590,17276,2025-05-15,2025-05-15
+INV-1299,2025-04-15,Medicare Labs,Annual support contracts,45130,13353,2025-05-15,2025-05-27
+INV-1300,2025-04-22,Greenfield Schools,Cloud backup,46810,16267,2025-05-22,2025-05-22
+INV-1301,2025-04-26,Walk-in repairs,Cloud backup,36830,12484,2025-04-26,2025-04-26
+INV-1302,2025-04-26,Greenfield Schools,Network installation,30500,18027,2025-05-26,2025-05-24
+INV-1303,2025-04-27,Skyline Realty,Laptop repair,34430,14413,2025-05-27,2025-06-10
+INV-1304,2025-04-29,Greenfield Schools,Annual support contracts,42470,12808,2025-05-29,2025-05-26
+INV-1305,2025-04-29,Medicare Labs,Annual support contracts,48160,14732,2025-05-29,2025-05-29
+INV-1306,2025-04-30,Medicare Labs,Network installation,35900,21061,2025-05-30,2025-05-24
+INV-1307,2025-05-01,Greenfield Schools,Network installation,25260,14139,2025-05-31,2025-05-28
+INV-1308,2025-05-03,Medicare Labs,Annual support contracts,48520,14955,2025-06-02,2025-05-29
+INV-1309,2025-05-10,Skyline Realty,Annual support contracts,27970,8596,2025-06-09,2025-06-05
+INV-1310,2025-05-12,Harbor Logistics,Network installation,54940,32294,2025-06-11,2025-06-11
+INV-1311,2025-05-13,Walk-in repairs,Network installation,38220,21625,2025-05-13,2025-05-13
+INV-1312,2025-05-15,Greenfield Schools,Network installation,31500,17731,2025-06-14,2025-06-21
+INV-1313,2025-05-18,Medicare Labs,Annual support contracts,51120,15101,2025-06-17,2025-06-15
+INV-1314,2025-05-22,Greenfield Schools,Annual support contracts,35000,10558,2025-06-21,2025-06-15
+INV-1315,2025-05-22,Skyline Realty,Annual support contracts,37440,11511,2025-06-21,2025-07-12
+INV-1316,2025-05-23,Greenfield Schools,Annual support contracts,30200,9255,2025-06-22,2025-06-16
+INV-1317,2025-05-24,Skyline Realty,Annual support contracts,44190,12913,2025-06-23,2025-06-18
+INV-1318,2025-05-25,Harbor Logistics,Annual support contracts,68840,21282,2025-06-24,2025-07-04
+INV-1319,2025-05-27,Walk-in repairs,Network installation,35270,20556,2025-05-27,2025-05-27
+INV-1320,2025-05-27,Skyline Realty,Cloud backup,30630,10336,2025-06-26,2025-06-26
+INV-1321,2025-05-28,Greenfield Schools,Cloud backup,40060,14205,2025-06-27,2025-06-22
+INV-1322,2025-05-29,Medicare Labs,Network installation,45320,26153,2025-06-28,2025-07-08
+INV-1323,2025-05-29,Greenfield Schools,Annual support contracts,28880,8962,2025-06-28,2025-06-22
+INV-1324,2025-05-31,Medicare Labs,Network installation,36770,21968,2025-06-30,2025-06-22
+INV-1325,2025-06-01,Greenfield Schools,Annual support contracts,104790,32116,2025-07-01,2025-06-26
+INV-1326,2025-06-01,Medicare Labs,Network installation,26290,15725,2025-07-01,2025-06-29
+INV-1327,2025-06-04,Skyline Realty,Cloud backup,63440,22906,2025-07-04,2025-07-04
+INV-1328,2025-06-04,Harbor Logistics,Annual support contracts,26680,8084,2025-07-04,2025-06-30
+INV-1329,2025-06-07,Walk-in repairs,Network installation,41040,24292,2025-06-07,2025-06-07
+INV-1330,2025-06-07,Harbor Logistics,Annual support contracts,59220,18082,2025-07-07,2025-07-20
+INV-1331,2025-06-10,Walk-in repairs,Cloud backup,35690,12807,2025-06-10,2025-06-10
+INV-1332,2025-06-10,Medicare Labs,Network installation,26460,15400,2025-07-10,2025-07-22
+INV-1333,2025-06-13,Skyline Realty,Network installation,46000,26582,2025-07-13,2025-07-11
+INV-1334,2025-06-18,Medicare Labs,Cloud backup,22860,8317,2025-07-18,2025-07-15
+INV-1335,2025-06-22,Harbor Logistics,Annual support contracts,37830,11343,2025-07-22,2025-07-14
+INV-1336,2025-06-22,Greenfield Schools,Laptop repair,84860,36349,2025-07-22,2025-07-14
+INV-1337,2025-06-23,Medicare Labs,Annual support contracts,14010,4320,2025-07-23,2025-07-18
+INV-1338,2025-06-24,Medicare Labs,Annual support contracts,27070,8105,2025-07-24,2025-07-23
+INV-1339,2025-06-24,Medicare Labs,Cloud backup,20260,7290,2025-07-24,2025-07-17
+INV-1340,2025-06-25,Medicare Labs,Network installation,22790,13571,2025-07-25,2025-07-27
+INV-1341,2025-06-30,Walk-in repairs,Laptop repair,24680,10152,2025-06-30,2025-06-30
+INV-1342,2025-06-30,Skyline Realty,Cloud backup,52520,18426,2025-07-30,2025-08-15
+INV-1343,2025-07-03,Greenfield Schools,Annual support contracts,18960,5757,2025-08-02,2025-07-27
+INV-1344,2025-07-03,Medicare Labs,Network installation,53540,30875,2025-08-02,2025-08-11
+INV-1345,2025-07-03,Skyline Realty,Annual support contracts,76170,23597,2025-08-02,2025-08-20
+INV-1346,2025-07-07,Harbor Logistics,Laptop repair,35530,15321,2025-08-06,2025-07-31
+INV-1347,2025-07-12,Walk-in repairs,Annual support contracts,133530,41089,2025-07-12,2025-07-12
+INV-1348,2025-07-13,Medicare Labs,Laptop repair,45850,18884,2025-08-12,2025-08-04
+INV-1349,2025-07-13,Harbor Logistics,Cloud backup,29130,9804,2025-08-12,2025-08-08
+INV-1350,2025-07-13,Greenfield Schools,Laptop repair,22680,9627,2025-08-12,2025-08-05
+INV-1351,2025-07-14,Medicare Labs,Cloud backup,54440,18695,2025-08-13,2025-08-23
+INV-1352,2025-07-14,Harbor Logistics,Cloud backup,26480,9005,2025-08-13,2025-09-02
+INV-1353,2025-07-16,Greenfield Schools,Annual support contracts,40730,12671,2025-08-15,2025-08-11
+INV-1354,2025-07-19,Greenfield Schools,Network installation,27690,15972,2025-08-18,2025-08-13
+INV-1355,2025-07-19,Greenfield Schools,Annual support contracts,30720,9198,2025-08-18,2025-08-12
+INV-1356,2025-07-20,Medicare Labs,Network installation,55610,33267,2025-08-19,2025-08-18
+INV-1357,2025-07-22,Harbor Logistics,Laptop repair,21630,9048,2025-08-21,2025-09-02
+INV-1358,2025-07-22,Skyline Realty,Annual support contracts,53650,15920,2025-08-21,2025-08-15
+INV-1359,2025-07-29,Harbor Logistics,Annual support contracts,31950,9943,2025-08-28,2025-08-20
+INV-1360,2025-07-29,Greenfield Schools,Network installation,20470,11462,2025-08-28,2025-08-26
+INV-1361,2025-08-01,Greenfield Schools,Annual support contracts,54930,16201,2025-08-31,2025-08-25
+INV-1362,2025-08-03,Medicare Labs,Cloud backup,57680,19867,2025-09-02,2025-08-30
+INV-1363,2025-08-04,Skyline Realty,Network installation,24640,13934,2025-09-03,2025-08-28
+INV-1364,2025-08-07,Harbor Logistics,Cloud backup,35290,12619,2025-09-06,2025-09-18
+INV-1365,2025-08-07,Walk-in repairs,Laptop repair,110740,48037,2025-08-07,2025-08-07
+INV-1366,2025-08-10,Medicare Labs,Annual support contracts,67590,21046,2025-09-09,2025-09-04
+INV-1367,2025-08-13,Harbor Logistics,Annual support contracts,38870,11974,2025-09-12,2025-09-28
+INV-1368,2025-08-14,Greenfield Schools,Annual support contracts,32560,9383,2025-09-13,2025-09-08
+INV-1369,2025-08-15,Medicare Labs,Cloud backup,60100,20695,2025-09-14,2025-09-14
+INV-1370,2025-08-15,Skyline Realty,Cloud backup,32240,11227,2025-09-14,2025-10-03
+INV-1371,2025-08-16,Skyline Realty,Network installation,23520,13864,2025-09-15,2025-09-15
+INV-1372,2025-08-19,Skyline Realty,Annual support contracts,27130,8192,2025-09-18,2025-10-14
+INV-1373,2025-08-19,Harbor Logistics,Annual support contracts,46110,13587,2025-09-18,2025-09-29
+INV-1374,2025-08-24,Greenfield Schools,Cloud backup,37010,13304,2025-09-23,2025-09-15
+INV-1375,2025-08-24,Harbor Logistics,Annual support contracts,24010,6953,2025-09-23,2025-10-09
+INV-1376,2025-08-26,Greenfield Schools,Network installation,50660,28314,2025-09-25,2025-09-23
+INV-1377,2025-08-29,Skyline Realty,Network installation,25790,14592,2025-09-28,2025-09-21
+INV-1378,2025-08-30,Skyline Realty,Network installation,18220,10969,2025-09-29,2025-09-25
+INV-1379,2025-09-02,Greenfield Schools,Cloud backup,118150,41741,2025-10-02,2025-09-27
+INV-1380,2025-09-05,Medicare Labs,Annual support contracts,38940,11852,2025-10-05,2025-09-30
+INV-1381,2025-09-10,Skyline Realty,Annual support contracts,56300,16356,2025-10-10,2025-11-11
+INV-1382,2025-09-10,Harbor Logistics,Network installation,22410,13242,2025-10-10,2025-10-17
+INV-1383,2025-09-12,Walk-in repairs,Annual support contracts,54750,16578,2025-09-12,2025-09-12
+INV-1384,2025-09-13,Medicare Labs,Network installation,51580,30306,2025-10-13,2025-10-11
+INV-1385,2025-09-13,Medicare Labs,Cloud backup,34130,12063,2025-10-13,2025-10-12
+INV-1386,2025-09-14,Medicare Labs,Network installation,32570,19475,2025-10-14,2025-10-12
+INV-1387,2025-09-16,Skyline Realty,Cloud backup,31900,10744,2025-10-16,2025-10-13
+INV-1388,2025-09-18,Harbor Logistics,Annual support contracts,31970,9501,2025-10-18,2025-10-27
+INV-1389,2025-09-19,Skyline Realty,Cloud backup,43320,14572,2025-10-19,2025-10-18
+INV-1390,2025-09-20,Skyline Realty,Annual support contracts,46120,13776,2025-10-20,2025-11-13
+INV-1391,2025-09-22,Harbor Logistics,Cloud backup,24530,8556,2025-10-22,2025-10-17
+INV-1392,2025-09-23,Walk-in repairs,Cloud backup,42030,14299,2025-09-23,2025-09-23
+INV-1393,2025-09-26,Harbor Logistics,Network installation,18960,11029,2025-10-26,2025-10-23
+INV-1394,2025-09-28,Harbor Logistics,Annual support contracts,32250,9803,2025-10-28,2025-10-26
+INV-1395,2025-09-29,Harbor Logistics,Annual support contracts,21940,6819,2025-10-29,2025-10-21
+INV-1396,2025-09-30,Greenfield Schools,Network installation,137170,77734,2025-10-30,2025-10-30
+INV-1397,2025-10-02,Greenfield Schools,Network installation,26380,15440,2025-11-01,2025-10-27
+INV-1398,2025-10-04,Medicare Labs,Network installation,41850,24942,2025-11-03,2025-10-26
+INV-1399,2025-10-04,Skyline Realty,Network installation,90970,51819,2025-11-03,2025-10-31
+INV-1400,2025-10-06,Harbor Logistics,Annual support contracts,188170,58207,2025-11-05,2025-11-02
+INV-1401,2025-10-06,Walk-in repairs,Annual support contracts,44060,13042,2025-10-06,2025-10-06
+INV-1402,2025-10-08,Greenfield Schools,Cloud backup,28660,10061,2025-11-07,2025-10-31
+INV-1403,2025-10-10,Medicare Labs,Annual support contracts,32680,9526,2025-11-09,2025-11-13
+INV-1404,2025-10-10,Skyline Realty,Annual support contracts,65980,19634,2025-11-09,2025-11-03
+INV-1405,2025-10-11,Greenfield Schools,Laptop repair,22680,9845,2025-11-10,2025-11-09
+INV-1406,2025-10-11,Medicare Labs,Annual support contracts,23620,6812,2025-11-10,2025-11-05
+INV-1407,2025-10-14,Greenfield Schools,Laptop repair,17150,7060,2025-11-13,2025-11-08
+INV-1408,2025-10-16,Greenfield Schools,Network installation,29970,18035,2025-11-15,2025-11-10
+INV-1409,2025-10-16,Greenfield Schools,Laptop repair,32650,13811,2025-11-15,2025-11-12
+INV-1410,2025-10-18,Medicare Labs,Network installation,42310,24614,2025-11-17,2025-11-09
+INV-1411,2025-10-20,Medicare Labs,Annual support contracts,36300,10732,2025-11-19,2025-11-17
+INV-1412,2025-10-24,Greenfield Schools,Annual support contracts,19820,5872,2025-11-23,2025-11-23
+INV-1413,2025-10-29,Greenfield Schools,Annual support contracts,23000,7108,2025-11-28,2025-12-06
+INV-1414,2025-10-31,Walk-in repairs,Annual support contracts,50660,15568,2025-10-31,2025-10-31
+INV-1415,2025-11-05,Greenfield Schools,Annual support contracts,63810,19433,2025-12-05,2025-11-30
+INV-1416,2025-11-05,Medicare Labs,Annual support contracts,44180,13602,2025-12-05,2025-11-29
+INV-1417,2025-11-07,Skyline Realty,Annual support contracts,34320,9961,2025-12-07,2025-12-20
+INV-1418,2025-11-08,Harbor Logistics,Cloud backup,187970,63874,2025-12-08,2025-12-06
+INV-1419,2025-11-09,Walk-in repairs,Cloud backup,30830,10771,2025-11-09,2025-11-09
+INV-1420,2025-11-11,Medicare Labs,Cloud backup,36530,12574,2025-12-11,2025-12-20
+INV-1421,2025-11-14,Medicare Labs,Network installation,35980,21635,2025-12-14,2025-12-07
+INV-1422,2025-11-15,Skyline Realty,Network installation,36150,20179,2025-12-15,2026-01-08
+INV-1423,2025-11-17,Walk-in repairs,Annual support contracts,21100,6402,2025-11-17,2025-11-17
+INV-1424,2025-11-19,Medicare Labs,Annual support contracts,35210,10864,2025-12-19,2025-12-12
+INV-1425,2025-11-21,Greenfield Schools,Network installation,44040,26260,2025-12-21,2025-12-17
+INV-1426,2025-11-23,Walk-in repairs,Laptop repair,31300,12652,2025-11-23,2025-11-23
+INV-1427,2025-11-25,Greenfield Schools,Network installation,78870,46137,2025-12-25,2025-12-20
+INV-1428,2025-11-25,Medicare Labs,Network installation,43140,24457,2025-12-25,2026-01-03
+INV-1429,2025-11-27,Skyline Realty,Network installation,26970,16218,2025-12-27,2026-01-13
+INV-1430,2025-11-28,Skyline Realty,Laptop repair,32990,13926,2025-12-28,2026-01-22
+INV-1431,2025-11-29,Walk-in repairs,Annual support contracts,24280,7209,2025-11-29,2025-11-29
+INV-1432,2025-11-30,Skyline Realty,Annual support contracts,28870,8735,2025-12-30,2026-01-15
+INV-1433,2025-12-01,Greenfield Schools,Cloud backup,40220,14108,2025-12-31,2025-12-28
+INV-1434,2025-12-01,Medicare Labs,Network installation,28310,16377,2025-12-31,2025-12-29
+INV-1435,2025-12-03,Skyline Realty,Annual support contracts,51440,15308,2026-01-02,2026-01-02
+INV-1436,2025-12-04,Harbor Logistics,Annual support contracts,70200,20948,2026-01-03,2026-01-13
+INV-1437,2025-12-05,Walk-in repairs,Annual support contracts,76810,23643,2025-12-05,2025-12-05
+INV-1438,2025-12-08,Medicare Labs,Cloud backup,40400,14407,2026-01-07,2026-01-17
+INV-1439,2025-12-08,Greenfield Schools,Cloud backup,47390,16013,2026-01-07,2026-01-06
+INV-1440,2025-12-08,Greenfield Schools,Network installation,39590,22904,2026-01-07,2026-01-04
+INV-1441,2025-12-10,Skyline Realty,Cloud backup,40390,13699,2026-01-09,2026-01-21
+INV-1442,2025-12-12,Medicare Labs,Laptop repair,44720,18334,2026-01-11,2026-01-10
+INV-1443,2025-12-13,Skyline Realty,Laptop repair,40730,17448,2026-01-12,2026-02-01
+INV-1444,2025-12-14,Greenfield Schools,Network installation,24520,14203,2026-01-13,2026-01-19
+INV-1445,2025-12-14,Walk-in repairs,Network installation,61120,36095,2025-12-14,2025-12-14
+INV-1446,2025-12-15,Greenfield Schools,Laptop repair,31580,13366,2026-01-14,2026-01-09
+INV-1447,2025-12-18,Greenfield Schools,Annual support contracts,38830,11494,2026-01-17,2026-01-22
+INV-1448,2025-12-22,Harbor Logistics,Annual support contracts,97140,30077,2026-01-21,2026-01-14
+INV-1449,2025-12-25,Medicare Labs,Annual support contracts,59920,18020,2026-01-24,2026-02-02
+INV-1450,2025-12-27,Skyline Realty,Laptop repair,45530,19867,2026-01-26,2026-02-12
+INV-1451,2026-01-01,Greenfield Schools,Annual support contracts,54940,16434,2026-01-31,2026-01-31
+INV-1452,2026-01-01,Medicare Labs,Network installation,53310,30285,2026-01-31,2026-01-31
+INV-1453,2026-01-02,Skyline Realty,Annual support contracts,77750,22904,2026-02-01,2026-02-18
+INV-1454,2026-01-03,Harbor Logistics,Network installation,41790,23662,2026-02-02,2026-02-18
+INV-1455,2026-01-04,Walk-in repairs,Annual support contracts,15430,4511,2026-01-04,2026-01-04
+INV-1456,2026-01-05,Medicare Labs,Network installation,59580,34988,2026-02-04,2026-02-13
+INV-1457,2026-01-07,Harbor Logistics,Cloud backup,49720,17943,2026-02-06,2026-01-29
+INV-1458,2026-01-07,Walk-in repairs,Annual support contracts,19250,5949,2026-01-07,2026-01-07
+INV-1459,2026-01-14,Medicare Labs,Annual support contracts,88260,26108,2026-02-13,2026-02-12
+INV-1460,2026-01-15,Greenfield Schools,Annual support contracts,94690,29056,2026-02-14,2026-02-09
+INV-1461,2026-01-15,Skyline Realty,Annual support contracts,43900,12690,2026-02-14,2026-02-14
+INV-1462,2026-01-19,Walk-in repairs,Network installation,19950,11130,2026-01-19,2026-01-19
+INV-1463,2026-01-22,Walk-in repairs,Network installation,19890,11339,2026-01-22,2026-01-22
+INV-1464,2026-01-23,Harbor Logistics,Annual support contracts,26040,7794,2026-02-22,2026-03-08
+INV-1465,2026-01-23,Greenfield Schools,Annual support contracts,83550,24776,2026-02-22,2026-02-20
+INV-1466,2026-01-23,Harbor Logistics,Cloud backup,43370,15744,2026-02-22,2026-03-07
+INV-1467,2026-01-25,Walk-in repairs,Network installation,23990,14058,2026-01-25,2026-01-25
+INV-1468,2026-01-30,Skyline Realty,Laptop repair,61110,25893,2026-03-01,2026-03-10
+INV-1469,2026-02-02,Greenfield Schools,Laptop repair,36180,14845,2026-03-04,2026-02-26
+INV-1470,2026-02-09,Medicare Labs,Annual support contracts,59770,17626,2026-03-11,2026-03-05
+INV-1471,2026-02-10,Skyline Realty,Network installation,36750,21180,2026-03-12,2026-03-12
+INV-1472,2026-02-11,Harbor Logistics,Laptop repair,42840,18384,2026-03-13,2026-03-26
+INV-1473,2026-02-13,Walk-in repairs,Network installation,43260,24377,2026-02-13,2026-02-13
+INV-1474,2026-02-13,Greenfield Schools,Annual support contracts,54530,16047,2026-03-15,2026-03-07
+INV-1475,2026-02-14,Skyline Realty,Annual support contracts,59010,17973,2026-03-16,2026-04-01
+INV-1476,2026-02-17,Walk-in repairs,Network installation,79430,47431,2026-02-17,2026-02-17
+INV-1477,2026-02-18,Greenfield Schools,Cloud backup,77920,27059,2026-03-20,2026-03-13
+INV-1478,2026-02-19,Medicare Labs,Annual support contracts,54370,16607,2026-03-21,2026-03-19
+INV-1479,2026-02-20,Skyline Realty,Network installation,30830,17226,2026-03-22,2026-03-19
+INV-1480,2026-02-21,Harbor Logistics,Network installation,38190,22870,2026-03-23,2026-03-19
+INV-1481,2026-02-21,Harbor Logistics,Annual support contracts,33480,10220,2026-03-23,2026-03-21
+INV-1482,2026-02-22,Medicare Labs,Network installation,63040,37582,2026-03-24,2026-04-08
+INV-1483,2026-02-23,Harbor Logistics,Annual support contracts,44920,13295,2026-03-25,2026-04-02
+INV-1484,2026-02-23,Greenfield Schools,Network installation,72150,41396,2026-03-25,2026-03-20
+INV-1485,2026-02-26,Skyline Realty,Cloud backup,32860,11041,2026-03-28,2026-04-11
+INV-1486,2026-02-27,Medicare Labs,Laptop repair,38940,16715,2026-03-29,2026-04-07
+INV-1487,2026-03-01,Greenfield Schools,Annual support contracts,38090,11602,2026-03-31,2026-03-24
+INV-1488,2026-03-01,Medicare Labs,Network installation,55470,33435,2026-03-31,2026-03-24
+INV-1489,2026-03-02,Skyline Realty,Annual support contracts,201580,60820,2026-04-01,2026-04-28
+INV-1490,2026-03-03,Harbor Logistics,Laptop repair,38730,16083,2026-04-02,2026-03-25
+INV-1491,2026-03-03,Walk-in repairs,Cloud backup,86390,30643,2026-03-03,2026-03-03
+INV-1492,2026-03-05,Harbor Logistics,Network installation,38270,21363,2026-04-04,2026-03-28
+INV-1493,2026-03-06,Medicare Labs,Network installation,60770,34054,2026-04-05,2026-04-15
+INV-1494,2026-03-07,Harbor Logistics,Network installation,26490,15831,2026-04-06,2026-03-29
+INV-1495,2026-03-09,Greenfield Schools,Network installation,50240,30000,2026-04-08,2026-04-04
+INV-1496,2026-03-14,Greenfield Schools,Network installation,53670,31873,2026-04-13,2026-04-19
+INV-1497,2026-03-15,Harbor Logistics,Network installation,34760,20454,2026-04-14,2026-05-03
+INV-1498,2026-03-15,Greenfield Schools,Annual support contracts,33550,10334,2026-04-14,2026-04-08
+INV-1499,2026-03-18,Harbor Logistics,Network installation,39370,22227,2026-04-17,2026-04-26
+INV-1500,2026-03-20,Greenfield Schools,Annual support contracts,49140,15184,2026-04-19,2026-04-13
+INV-1501,2026-03-23,Medicare Labs,Network installation,47740,27430,2026-04-22,2026-04-19
+INV-1502,2026-03-23,Greenfield Schools,Annual support contracts,30370,8982,2026-04-22,2026-04-16
+INV-1503,2026-03-31,Walk-in repairs,Network installation,55480,33257,2026-03-31,2026-03-31
+INV-1504,2026-03-31,Medicare Labs,Network installation,59500,34440,2026-04-30,2026-05-12
+INV-1505,2026-04-01,Greenfield Schools,Cloud backup,39710,13995,2026-05-01,2026-04-23
+INV-1506,2026-04-03,Medicare Labs,Network installation,46360,27436,2026-05-03,2026-04-28
+INV-1507,2026-04-04,Skyline Realty,Annual support contracts,55230,16918,2026-05-04,2026-05-28
+INV-1508,2026-04-08,Harbor Logistics,Network installation,70270,40877,2026-05-08,2026-05-07
+INV-1509,2026-04-08,Walk-in repairs,Laptop repair,50150,20837,2026-04-08,2026-04-08
+INV-1510,2026-04-08,Medicare Labs,Annual support contracts,41690,12817,2026-05-08,2026-05-04
+INV-1511,2026-04-12,Medicare Labs,Laptop repair,21280,9163,2026-05-12,2026-05-06
+INV-1512,2026-04-14,Greenfield Schools,Network installation,46440,27611,2026-05-14,2026-05-12
+INV-1513,2026-04-18,Walk-in repairs,Annual support contracts,45930,13335,2026-04-18,2026-04-18
+INV-1514,2026-04-19,Greenfield Schools,Annual support contracts,67430,20613,2026-05-19,2026-05-16
+INV-1515,2026-04-19,Harbor Logistics,Cloud backup,88320,31342,2026-05-19,2026-05-13
+INV-1516,2026-04-20,Medicare Labs,Network installation,36690,20630,2026-05-20,2026-05-18
+INV-1517,2026-04-21,Skyline Realty,Annual support contracts,52590,15958,2026-05-21,2026-06-17
+INV-1518,2026-04-24,Greenfield Schools,Network installation,38430,23043,2026-05-24,2026-06-03
+INV-1519,2026-04-24,Medicare Labs,Laptop repair,27770,11332,2026-05-24,2026-05-19
+INV-1520,2026-04-27,Skyline Realty,Network installation,75920,44440,2026-05-27,2026-06-12
+INV-1521,2026-04-27,Medicare Labs,Annual support contracts,28970,8902,2026-05-27,2026-05-21
+INV-1522,2026-04-27,Greenfield Schools,Cloud backup,69840,24361,2026-05-27,2026-06-05
+INV-1523,2026-05-03,Greenfield Schools,Network installation,60270,35072,2026-06-02,2026-05-26
+INV-1524,2026-05-03,Medicare Labs,Laptop repair,69140,29816,2026-06-02,2026-06-02
+INV-1525,2026-05-04,Skyline Realty,Laptop repair,36450,15646,2026-06-03,2026-06-01
+INV-1526,2026-05-07,Harbor Logistics,Cloud backup,47340,16130,2026-06-06,2026-05-31
+INV-1527,2026-05-09,Walk-in repairs,Laptop repair,54080,23275,2026-05-09,2026-05-09
+INV-1528,2026-05-14,Medicare Labs,Cloud backup,53930,18947,2026-06-13,2026-06-11
+INV-1529,2026-05-15,Greenfield Schools,Network installation,95480,56415,2026-06-14,2026-06-22
+INV-1530,2026-05-17,Greenfield Schools,Annual support contracts,60310,17790,2026-06-16,2026-06-09
+INV-1531,2026-05-17,Walk-in repairs,Annual support contracts,42290,13146,2026-05-17,2026-05-17
+INV-1532,2026-05-18,Medicare Labs,Network installation,58000,34691,2026-06-17,2026-06-24
+INV-1533,2026-05-20,Harbor Logistics,Network installation,50300,28254,2026-06-19,2026-06-16
+INV-1534,2026-05-23,Walk-in repairs,Network installation,59120,33126,2026-05-23,2026-05-23
+INV-1535,2026-05-24,Skyline Realty,Cloud backup,22750,7918,2026-06-23,2026-06-15
+INV-1536,2026-05-25,Skyline Realty,Network installation,37140,22322,2026-06-24,2026-07-09
+INV-1537,2026-05-26,Harbor Logistics,Annual support contracts,58270,18019,2026-06-25,2026-06-18
+INV-1538,2026-05-26,Skyline Realty,Annual support contracts,43100,13092,2026-06-25,2026-07-22
+INV-1539,2026-05-29,Medicare Labs,Network installation,37230,21654,2026-06-28,2026-07-09
+INV-1540,2026-05-31,Skyline Realty,Annual support contracts,32930,9544,2026-06-30,2026-06-23
+INV-1541,2026-06-01,Greenfield Schools,Annual support contracts,55570,16468,2026-07-01,2026-06-27
+INV-1542,2026-06-02,Medicare Labs,Network installation,56530,33221,2026-07-02,2026-07-10
+INV-1543,2026-06-02,Skyline Realty,Cloud backup,43570,14842,2026-07-02,2026-07-02
+INV-1544,2026-06-04,Harbor Logistics,Annual support contracts,94080,27874,2026-07-04,2026-07-01
+INV-1545,2026-06-05,Walk-in repairs,Cloud backup,24200,8749,2026-06-05,2026-06-05
+INV-1546,2026-06-08,Walk-in repairs,Network installation,28650,17135,2026-06-08,2026-06-08
+INV-1547,2026-06-09,Harbor Logistics,Laptop repair,84320,35831,2026-07-09,2026-07-05
+INV-1548,2026-06-09,Medicare Labs,Annual support contracts,42980,12835,2026-07-09,2026-07-19
+INV-1549,2026-06-15,Medicare Labs,Laptop repair,27320,11102,2026-07-15,2026-07-09
+INV-1550,2026-06-16,Walk-in repairs,Laptop repair,24700,10471,2026-06-16,2026-06-16
+INV-1551,2026-06-18,Skyline Realty,Annual support contracts,81490,23965,2026-07-18,2026-07-10
+INV-1552,2026-06-18,Greenfield Schools,Network installation,91850,52780,2026-07-18,2026-07-16
+INV-1553,2026-06-19,Medicare Labs,Cloud backup,45480,15586,2026-07-19,2026-07-13
+INV-1554,2026-06-23,Walk-in repairs,Annual support contracts,19510,5810,2026-06-23,2026-06-23
+INV-1555,2026-06-25,Skyline Realty,Cloud backup,63400,22089,2026-07-25,2026-07-25
+INV-1556,2026-06-25,Walk-in repairs,Annual support contracts,18490,5341,2026-06-25,2026-06-25
+INV-1557,2026-06-25,Medicare Labs,Cloud backup,55950,19894,2026-07-25,2026-07-20
+INV-1558,2026-06-27,Greenfield Schools,Annual support contracts,105650,32277,2026-07-27,2026-07-20
+INV-1559,2026-07-06,Greenfield Schools,Network installation,28630,17264,2026-08-05,2026-08-02
+INV-1560,2026-07-07,Medicare Labs,Network installation,71840,40124,2026-08-06,2026-07-31
+INV-1561,2026-07-13,Skyline Realty,Laptop repair,141430,58573,2026-08-12,2026-08-31
+INV-1562,2026-07-15,Harbor Logistics,Annual support contracts,42110,12606,2026-08-14,2026-08-13
+INV-1563,2026-07-15,Walk-in repairs,Network installation,65080,37428,2026-07-15,2026-07-15
+INV-1564,2026-07-17,Walk-in repairs,Laptop repair,40800,17197,2026-07-17,2026-07-17
+INV-1565,2026-07-18,Harbor Logistics,Annual support contracts,38670,11201,2026-08-17,2026-08-16
+INV-1566,2026-07-19,Harbor Logistics,Network installation,36940,21081,2026-08-18,2026-08-27
+INV-1567,2026-07-22,Greenfield Schools,Cloud backup,33920,12001,2026-08-21,2026-08-13
+INV-1568,2026-07-22,Walk-in repairs,Network installation,60750,34368,2026-07-22,2026-07-22
+INV-1569,2026-07-23,Harbor Logistics,Annual support contracts,58700,17314,2026-08-22,2026-08-20
+INV-1570,2026-07-23,Medicare Labs,Annual support contracts,91880,26749,2026-08-22,2026-08-15
+INV-1571,2026-07-25,Medicare Labs,Annual support contracts,91610,26521,2026-08-24,2026-08-18
+INV-1572,2026-07-25,Greenfield Schools,Annual support contracts,44190,13634,2026-08-24,2026-08-31
+INV-1573,2026-07-27,Greenfield Schools,Network installation,26360,15489,2026-08-26,2026-08-21
+INV-1574,2026-07-27,Greenfield Schools,Network installation,43370,25432,2026-08-26,2026-09-09
+INV-1575,2026-07-30,Greenfield Schools,Annual support contracts,53790,16426,2026-08-29,2026-08-21
+INV-1576,2026-07-30,Greenfield Schools,Laptop repair,43310,17584,2026-08-29,2026-08-25
+INV-1577,2026-08-01,Greenfield Schools,Annual support contracts,49180,15242,2026-08-31,2026-08-29
+INV-1578,2026-08-01,Medicare Labs,Laptop repair,27710,11744,2026-08-31,2026-08-23
+INV-1579,2026-08-03,Skyline Realty,Annual support contracts,89470,26215,2026-09-02,2026-09-27
+INV-1580,2026-08-04,Harbor Logistics,Network installation,69970,41679,2026-09-03,2026-09-03
+INV-1581,2026-08-07,Walk-in repairs,Annual support contracts,87840,26186,2026-08-07,2026-08-07
+INV-1582,2026-08-07,Skyline Realty,Annual support contracts,55570,16551,2026-09-06,2026-09-17
+INV-1583,2026-08-08,Medicare Labs,Annual support contracts,44390,13653,2026-09-07,2026-09-18
+INV-1584,2026-08-09,Walk-in repairs,Laptop repair,78720,31889,2026-08-09,2026-08-09
+INV-1585,2026-08-12,Greenfield Schools,Annual support contracts,61600,18101,2026-09-11,2026-09-04
+INV-1586,2026-08-12,Greenfield Schools,Annual support contracts,42980,12950,2026-09-11,2026-09-09
+INV-1587,2026-08-13,Medicare Labs,Annual support contracts,45660,14121,2026-09-12,2026-09-07
+INV-1588,2026-08-19,Medicare Labs,Cloud backup,47380,16651,2026-09-18,2026-09-17
+INV-1589,2026-08-19,Medicare Labs,Annual support contracts,53520,16143,2026-09-18,2026-09-10
+INV-1590,2026-08-22,Medicare Labs,Annual support contracts,52030,16189,2026-09-21,2026-09-27
+INV-1591,2026-08-24,Greenfield Schools,Network installation,41110,22966,2026-09-23,2026-09-22
+INV-1592,2026-08-24,Harbor Logistics,Laptop repair,57990,24443,2026-09-23,2026-09-20
+INV-1593,2026-08-25,Greenfield Schools,Laptop repair,57350,23569,2026-09-24,2026-09-19
+INV-1594,2026-08-28,Skyline Realty,Laptop repair,55540,24063,2026-09-27,2026-10-26
+INV-1595,2026-09-01,Greenfield Schools,Annual support contracts,44480,13609,2026-10-01,2026-09-30
+INV-1596,2026-09-02,Medicare Labs,Cloud backup,109150,39342,2026-10-02,2026-09-30
+INV-1597,2026-09-02,Skyline Realty,Annual support contracts,74960,22703,2026-10-02,2026-10-22
+INV-1598,2026-09-03,Harbor Logistics,Annual support contracts,49060,15288,2026-10-03,2026-10-02
+INV-1599,2026-09-04,Walk-in repairs,Cloud backup,53010,17883,2026-09-04,2026-09-04
+INV-1600,2026-09-05,Greenfield Schools,Network installation,64580,37867,2026-10-05,2026-10-05
+INV-1601,2026-09-08,Medicare Labs,Cloud backup,84270,29333,2026-10-08,2026-10-05
+INV-1602,2026-09-13,Greenfield Schools,Cloud backup,74310,25278,2026-10-13,2026-10-09
+INV-1603,2026-09-17,Harbor Logistics,Annual support contracts,40090,11763,2026-10-17,2026-10-14
+INV-1604,2026-09-18,Greenfield Schools,Network installation,49820,28134,2026-10-18,2026-10-11
+INV-1605,2026-09-19,Greenfield Schools,Network installation,35340,21296,2026-10-19,2026-10-11
+INV-1606,2026-09-19,Skyline Realty,Laptop repair,71180,30927,2026-10-19,2026-10-11
+INV-1607,2026-09-20,Walk-in repairs,Cloud backup,50430,18254,2026-09-20,2026-09-20
+INV-1608,2026-09-20,Harbor Logistics,Annual support contracts,65500,19034,2026-10-20,2026-10-15
+INV-1609,2026-09-22,Skyline Realty,Network installation,41410,24326,2026-10-22,2026-11-08
+INV-1610,2026-09-27,Skyline Realty,Annual support contracts,57760,17751,2026-10-27,2026-11-11
+INV-1611,2026-09-29,Harbor Logistics,Network installation,36810,21315,2026-10-29,2026-10-27
+INV-1612,2026-09-29,Walk-in repairs,Annual support contracts,56080,16629,2026-09-29,2026-09-29
+INV-1613,2026-10-02,Greenfield Schools,Annual support contracts,275840,85420,2026-11-01,2026-10-30
+INV-1614,2026-10-02,Medicare Labs,Network installation,27700,16387,2026-11-01,2026-10-29
+INV-1615,2026-10-06,Skyline Realty,Laptop repair,49440,20316,2026-11-05,2026-10-31
+INV-1616,2026-10-06,Harbor Logistics,Network installation,33850,18851,2026-11-05,2026-11-05
+INV-1617,2026-10-06,Walk-in repairs,Laptop repair,109580,44404,2026-10-06,2026-10-06
+INV-1618,2026-10-08,Medicare Labs,Network installation,58810,34535,2026-11-07,2026-11-18
+INV-1619,2026-10-10,Medicare Labs,Cloud backup,54670,18962,2026-11-09,2026-11-01
+INV-1620,2026-10-14,Skyline Realty,Network installation,60330,34637,2026-11-13,2026-11-18
+INV-1621,2026-10-19,Medicare Labs,Annual support contracts,28000,8521,2026-11-18,2026-11-17
+INV-1622,2026-10-20,Harbor Logistics,Annual support contracts,35980,10443,2026-11-19,
+INV-1623,2026-10-21,Medicare Labs,Network installation,42870,24171,2026-11-20,2026-11-29
+INV-1624,2026-10-21,Medicare Labs,Network installation,55240,32635,2026-11-20,2026-11-20
+INV-1625,2026-10-24,Harbor Logistics,Annual support contracts,26500,7633,2026-11-23,2026-11-16
+INV-1626,2026-10-24,Skyline Realty,Annual support contracts,72920,22033,2026-11-23,
+INV-1627,2026-10-25,Harbor Logistics,Laptop repair,27020,11579,2026-11-24,2026-11-16
+INV-1628,2026-10-27,Skyline Realty,Annual support contracts,39370,11676,2026-11-26,
+INV-1629,2026-10-28,Harbor Logistics,Network installation,23380,13473,2026-11-27,
+INV-1630,2026-10-30,Harbor Logistics,Laptop repair,29430,12077,2026-11-29,2026-11-25
+INV-1631,2026-11-02,Greenfield Schools,Annual support contracts,101840,31657,2026-12-02,2026-11-26
+INV-1632,2026-11-03,Medicare Labs,Network installation,61640,35701,2026-12-03,
+INV-1633,2026-11-03,Skyline Realty,Annual support contracts,124750,37767,2026-12-03,
+INV-1634,2026-11-05,Harbor Logistics,Annual support contracts,24460,7077,2026-12-05,
+INV-1635,2026-11-06,Walk-in repairs,Network installation,47130,26252,2026-11-06,2026-11-06
+INV-1636,2026-11-08,Harbor Logistics,Cloud backup,32200,10966,2026-12-08,
+INV-1637,2026-11-12,Harbor Logistics,Network installation,20680,12104,2026-12-12,
+INV-1638,2026-11-12,Greenfield Schools,Network installation,124070,70582,2026-12-12,
+INV-1639,2026-11-12,Skyline Realty,Network installation,64190,36714,2026-12-12,
+INV-1640,2026-11-13,Harbor Logistics,Network installation,24860,14965,2026-12-13,
+INV-1641,2026-11-13,Harbor Logistics,Network installation,34470,19344,2026-12-13,
+INV-1642,2026-11-16,Walk-in repairs,Network installation,63800,36075,2026-11-16,2026-11-16
+INV-1643,2026-11-20,Harbor Logistics,Laptop repair,19870,8500,2026-12-20,
+INV-1644,2026-11-20,Medicare Labs,Network installation,51790,29754,2026-12-20,
+INV-1645,2026-11-23,Medicare Labs,Cloud backup,72790,26139,2026-12-23,
+INV-1646,2026-11-24,Greenfield Schools,Laptop repair,118600,48783,2026-12-24,
+INV-1647,2026-11-25,Harbor Logistics,Network installation,32230,18785,2026-12-25,
+INV-1648,2026-11-26,Medicare Labs,Network installation,42930,24223,2026-12-26,

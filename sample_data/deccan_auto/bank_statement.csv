@@ -1,0 +1,968 @@
+date,description,vendor,category,transaction_id,withdrawal,deposit,balance
+2023-12-01,Wages,Wages,Salaries,TXN2300000,253747,,7046253
+2023-12-05,Factory rent,Factory rent,Rent,TXN2300001,83313,,6962940
+2023-12-10,Material purchase,Bharat Supplies,Materials,TXN2300002,718749,,6244191
+2023-12-14,Power bill,Power bill,Utilities,TXN2300003,68777,,6175414
+2023-12-20,Transport,Transport,Logistics,TXN2300004,35484,,6139930
+2023-12-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300005,24353,,6115577
+2023-12-25,Material purchase,Bharat Supplies,Materials,TXN2300006,588067,,5527510
+2023-12-28,Owner drawings and tax,Proprietor,Drawings,TXN2300007,205100,,5322410
+2024-01-01,Wages,Wages,Salaries,TXN2300008,257412,,5064998
+2024-01-05,Factory rent,Factory rent,Rent,TXN2300009,86896,,4978102
+2024-01-07,Receipt INV-1010,Kaveri Pumps,Customer receipt,TXN2300010,,71110,5049212
+2024-01-08,Receipt INV-1004,Prime Forge,Customer receipt,TXN2300011,,130250,5179462
+2024-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300012,709271,,4470191
+2024-01-13,Receipt INV-1006,Orbit Tractors,Customer receipt,TXN2300013,,60100,4530291
+2024-01-14,Power bill,Power bill,Utilities,TXN2300014,68014,,4462277
+2024-01-15,Receipt INV-1013,Prime Forge,Customer receipt,TXN2300015,,131150,4593427
+2024-01-15,Receipt INV-1015,Nova Gearworks,Customer receipt,TXN2300016,,90010,4683437
+2024-01-16,Receipt INV-1003,Kaveri Pumps,Customer receipt,TXN2300017,,64380,4747817
+2024-01-18,Receipt INV-1014,Kaveri Pumps,Customer receipt,TXN2300018,,77640,4825457
+2024-01-20,Transport,Transport,Logistics,TXN2300019,35476,,4789981
+2024-01-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300020,24400,,4765581
+2024-01-24,Receipt INV-1005,Nova Gearworks,Customer receipt,TXN2300021,,135720,4901301
+2024-01-25,Material purchase,Bharat Supplies,Materials,TXN2300022,580313,,4320988
+2024-01-25,Receipt INV-1016,Kaveri Pumps,Customer receipt,TXN2300023,,73140,4394128
+2024-01-28,Owner drawings and tax,Proprietor,Drawings,TXN2300024,198800,,4195328
+2024-02-01,Wages,Wages,Salaries,TXN2300025,257134,,3938194
+2024-02-02,Receipt INV-1023,Kaveri Pumps,Customer receipt,TXN2300026,,76480,4014674
+2024-02-02,Receipt INV-1024,Prime Forge,Customer receipt,TXN2300027,,61290,4075964
+2024-02-02,Receipt INV-1026,Kaveri Pumps,Customer receipt,TXN2300028,,53180,4129144
+2024-02-05,Factory rent,Factory rent,Rent,TXN2300029,84543,,4044601
+2024-02-06,Receipt INV-1027,Kaveri Pumps,Customer receipt,TXN2300030,,80360,4124961
+2024-02-07,Receipt INV-1020,Orbit Tractors,Customer receipt,TXN2300031,,54480,4179441
+2024-02-09,Receipt INV-1018,Vertex Motors,Customer receipt,TXN2300032,,142610,4322051
+2024-02-10,Material purchase,Bharat Supplies,Materials,TXN2300033,702186,,3619865
+2024-02-12,Receipt INV-1019,Orbit Tractors,Customer receipt,TXN2300034,,64100,3683965
+2024-02-14,Power bill,Power bill,Utilities,TXN2300035,69211,,3614754
+2024-02-14,Receipt INV-1002,Orbit Tractors,Customer receipt,TXN2300036,,59240,3673994
+2024-02-15,Receipt INV-1025,Nova Gearworks,Customer receipt,TXN2300037,,185130,3859124
+2024-02-15,Receipt INV-1032,Prime Forge,Customer receipt,TXN2300038,,71070,3930194
+2024-02-17,Receipt INV-1031,Prime Forge,Customer receipt,TXN2300039,,114040,4044234
+2024-02-19,Receipt INV-1011,Orbit Tractors,Customer receipt,TXN2300040,,84080,4128314
+2024-02-19,Receipt INV-1017,Orbit Tractors,Customer receipt,TXN2300041,,97100,4225414
+2024-02-20,Receipt INV-1028,Orbit Tractors,Customer receipt,TXN2300042,,100090,4325504
+2024-02-20,Transport,Transport,Logistics,TXN2300043,35978,,4289526
+2024-02-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300044,24206,,4265320
+2024-02-23,Receipt INV-1001,Vertex Motors,Customer receipt,TXN2300045,,152870,4418190
+2024-02-25,Material purchase,Bharat Supplies,Materials,TXN2300046,574516,,3843674
+2024-02-25,Receipt INV-1033,Kaveri Pumps,Customer receipt,TXN2300047,,105800,3949474
+2024-02-27,Receipt INV-1007,Vertex Motors,Customer receipt,TXN2300048,,94890,4044364
+2024-02-28,Owner drawings and tax,Proprietor,Drawings,TXN2300049,199500,,3844864
+2024-02-29,Receipt INV-1043,Kaveri Pumps,Customer receipt,TXN2300050,,48740,3893604
+2024-02-29,Receipt INV-1046,Kaveri Pumps,Customer receipt,TXN2300051,,53160,3946764
+2024-03-01,Wages,Wages,Salaries,TXN2300052,257746,,3689018
+2024-03-03,Receipt INV-1047,Kaveri Pumps,Customer receipt,TXN2300053,,62690,3751708
+2024-03-05,Factory rent,Factory rent,Rent,TXN2300054,86725,,3664983
+2024-03-05,Receipt INV-1044,Prime Forge,Customer receipt,TXN2300055,,320170,3985153
+2024-03-06,Receipt INV-1008,Vertex Motors,Customer receipt,TXN2300056,,93170,4078323
+2024-03-08,Receipt INV-1039,Vertex Motors,Customer receipt,TXN2300057,,65010,4143333
+2024-03-09,Receipt INV-1012,Vertex Motors,Customer receipt,TXN2300058,,172440,4315773
+2024-03-10,Material purchase,Bharat Supplies,Materials,TXN2300059,806804,,3508969
+2024-03-11,Receipt INV-1022,Orbit Tractors,Customer receipt,TXN2300060,,134530,3643499
+2024-03-13,Receipt INV-1009,Vertex Motors,Customer receipt,TXN2300061,,86620,3730119
+2024-03-13,Receipt INV-1021,Vertex Motors,Customer receipt,TXN2300062,,73520,3803639
+2024-03-13,Receipt INV-1042,Orbit Tractors,Customer receipt,TXN2300063,,117340,3920979
+2024-03-14,Power bill,Power bill,Utilities,TXN2300064,67628,,3853351
+2024-03-15,Receipt INV-1041,Vertex Motors,Customer receipt,TXN2300065,,58060,3911411
+2024-03-15,Receipt INV-1053,Kaveri Pumps,Customer receipt,TXN2300066,,58260,3969671
+2024-03-20,Receipt INV-1045,Nova Gearworks,Customer receipt,TXN2300067,,62540,4032211
+2024-03-20,Receipt INV-1054,Kaveri Pumps,Customer receipt,TXN2300068,,30630,4062841
+2024-03-20,Transport,Transport,Logistics,TXN2300069,36637,,4026204
+2024-03-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300070,24414,,4001790
+2024-03-22,Receipt INV-1055,Kaveri Pumps,Customer receipt,TXN2300071,,30700,4032490
+2024-03-23,Receipt INV-1057,Nova Gearworks,Customer receipt,TXN2300072,,101800,4134290
+2024-03-25,Material purchase,Bharat Supplies,Materials,TXN2300073,660112,,3474178
+2024-03-25,Receipt INV-1063,Kaveri Pumps,Customer receipt,TXN2300074,,94160,3568338
+2024-03-26,Receipt INV-1065,Nova Gearworks,Customer receipt,TXN2300075,,71260,3639598
+2024-03-28,Owner drawings and tax,Proprietor,Drawings,TXN2300076,229900,,3409698
+2024-03-30,Receipt INV-1064,Prime Forge,Customer receipt,TXN2300077,,43930,3453628
+2024-04-01,Wages,Wages,Salaries,TXN2300078,260423,,3193205
+2024-04-02,Receipt INV-1037,Orbit Tractors,Customer receipt,TXN2300079,,86110,3279315
+2024-04-02,Receipt INV-1050,Orbit Tractors,Customer receipt,TXN2300080,,127290,3406605
+2024-04-02,Receipt INV-1067,Prime Forge,Customer receipt,TXN2300081,,49000,3455605
+2024-04-03,Receipt INV-1052,Orbit Tractors,Customer receipt,TXN2300082,,65570,3521175
+2024-04-04,Receipt INV-1029,Vertex Motors,Customer receipt,TXN2300083,,116620,3637795
+2024-04-05,Factory rent,Factory rent,Rent,TXN2300084,84849,,3552946
+2024-04-05,Receipt INV-1068,Prime Forge,Customer receipt,TXN2300085,,51050,3603996
+2024-04-09,Receipt INV-1038,Orbit Tractors,Customer receipt,TXN2300086,,93390,3697386
+2024-04-09,Receipt INV-1040,Vertex Motors,Customer receipt,TXN2300087,,115110,3812496
+2024-04-10,Material purchase,Bharat Supplies,Materials,TXN2300088,695311,,3117185
+2024-04-10,Receipt INV-1061,Vertex Motors,Customer receipt,TXN2300089,,140900,3258085
+2024-04-13,Receipt INV-1062,Orbit Tractors,Customer receipt,TXN2300090,,202240,3460325
+2024-04-14,Power bill,Power bill,Utilities,TXN2300091,67511,,3392814
+2024-04-14,Receipt INV-1074,Kaveri Pumps,Customer receipt,TXN2300092,,60270,3453084
+2024-04-15,Receipt INV-1036,Vertex Motors,Customer receipt,TXN2300093,,112910,3565994
+2024-04-16,Receipt INV-1072,Prime Forge,Customer receipt,TXN2300094,,47810,3613804
+2024-04-19,Receipt INV-1030,Vertex Motors,Customer receipt,TXN2300095,,73180,3686984
+2024-04-19,Receipt INV-1035,Vertex Motors,Customer receipt,TXN2300096,,57480,3744464
+2024-04-20,Receipt INV-1034,Vertex Motors,Customer receipt,TXN2300097,,100370,3844834
+2024-04-20,Transport,Transport,Logistics,TXN2300098,35985,,3808849
+2024-04-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300099,24325,,3784524
+2024-04-23,Receipt INV-1049,Vertex Motors,Customer receipt,TXN2300100,,64840,3849364
+2024-04-23,Receipt INV-1071,Prime Forge,Customer receipt,TXN2300101,,52370,3901734
+2024-04-24,Receipt INV-1083,Kaveri Pumps,Customer receipt,TXN2300102,,152610,4054344
+2024-04-25,Material purchase,Bharat Supplies,Materials,TXN2300103,568891,,3485453
+2024-04-26,Receipt INV-1048,Vertex Motors,Customer receipt,TXN2300104,,106550,3592003
+2024-04-27,Receipt INV-1070,Kaveri Pumps,Customer receipt,TXN2300105,,85710,3677713
+2024-04-28,Owner drawings and tax,Proprietor,Drawings,TXN2300106,192800,,3484913
+2024-04-28,Receipt INV-1079,Kaveri Pumps,Customer receipt,TXN2300107,,106630,3591543
+2024-04-29,Receipt INV-1084,Prime Forge,Customer receipt,TXN2300108,,63820,3655363
+2024-05-01,Receipt INV-1080,Prime Forge,Customer receipt,TXN2300109,,58230,3713593
+2024-05-01,Wages,Wages,Salaries,TXN2300110,254132,,3459461
+2024-05-04,Receipt INV-1075,Orbit Tractors,Customer receipt,TXN2300111,,121320,3580781
+2024-05-05,Factory rent,Factory rent,Rent,TXN2300112,86456,,3494325
+2024-05-05,Receipt INV-1077,Nova Gearworks,Customer receipt,TXN2300113,,119920,3614245
+2024-05-07,Receipt INV-1051,Vertex Motors,Customer receipt,TXN2300114,,129300,3743545
+2024-05-08,Receipt INV-1056,Vertex Motors,Customer receipt,TXN2300115,,116190,3859735
+2024-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300116,671769,,3187966
+2024-05-11,Receipt INV-1059,Orbit Tractors,Customer receipt,TXN2300117,,105270,3293236
+2024-05-11,Receipt INV-1090,Kaveri Pumps,Customer receipt,TXN2300118,,112300,3405536
+2024-05-14,Power bill,Power bill,Utilities,TXN2300119,69614,,3335922
+2024-05-16,Receipt INV-1088,Prime Forge,Customer receipt,TXN2300120,,76450,3412372
+2024-05-20,Transport,Transport,Logistics,TXN2300121,35979,,3376393
+2024-05-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300122,24801,,3351592
+2024-05-22,Receipt INV-1085,Nova Gearworks,Customer receipt,TXN2300123,,69630,3421222
+2024-05-25,Material purchase,Bharat Supplies,Materials,TXN2300124,549630,,2871592
+2024-05-25,Receipt INV-1069,Vertex Motors,Customer receipt,TXN2300125,,192720,3064312
+2024-05-25,Receipt INV-1089,Orbit Tractors,Customer receipt,TXN2300126,,129710,3194022
+2024-05-28,Owner drawings and tax,Proprietor,Drawings,TXN2300127,196600,,2997422
+2024-05-28,Receipt INV-1060,Vertex Motors,Customer receipt,TXN2300128,,94860,3092282
+2024-05-28,Receipt INV-1094,Prime Forge,Customer receipt,TXN2300129,,40870,3133152
+2024-06-01,Receipt INV-1058,Vertex Motors,Customer receipt,TXN2300130,,128360,3261512
+2024-06-01,Receipt INV-1099,Prime Forge,Customer receipt,TXN2300131,,72860,3334372
+2024-06-01,Wages,Wages,Salaries,TXN2300132,257969,,3076403
+2024-06-02,Receipt INV-1104,Prime Forge,Customer receipt,TXN2300133,,71040,3147443
+2024-06-03,Receipt INV-1073,Orbit Tractors,Customer receipt,TXN2300134,,169710,3317153
+2024-06-03,Receipt INV-1098,Vertex Motors,Customer receipt,TXN2300135,,125130,3442283
+2024-06-04,Receipt INV-1095,Vertex Motors,Customer receipt,TXN2300136,,67150,3509433
+2024-06-05,Factory rent,Factory rent,Rent,TXN2300137,86649,,3422784
+2024-06-06,Receipt INV-1066,Vertex Motors,Customer receipt,TXN2300138,,126440,3549224
+2024-06-08,Receipt INV-1096,Orbit Tractors,Customer receipt,TXN2300139,,138630,3687854
+2024-06-08,Receipt INV-1108,Prime Forge,Customer receipt,TXN2300140,,108270,3796124
+2024-06-10,Material purchase,Bharat Supplies,Materials,TXN2300141,701365,,3094759
+2024-06-10,Receipt INV-1111,Kaveri Pumps,Customer receipt,TXN2300142,,67690,3162449
+2024-06-11,Receipt INV-1091,Nova Gearworks,Customer receipt,TXN2300143,,38940,3201389
+2024-06-12,Receipt INV-1078,Vertex Motors,Customer receipt,TXN2300144,,193290,3394679
+2024-06-14,Power bill,Power bill,Utilities,TXN2300145,68636,,3326043
+2024-06-16,Receipt INV-1097,Nova Gearworks,Customer receipt,TXN2300146,,81390,3407433
+2024-06-17,Receipt INV-1103,Kaveri Pumps,Customer receipt,TXN2300147,,67360,3474793
+2024-06-17,Receipt INV-1112,Prime Forge,Customer receipt,TXN2300148,,127110,3601903
+2024-06-20,Receipt INV-1081,Vertex Motors,Customer receipt,TXN2300149,,72840,3674743
+2024-06-20,Receipt INV-1087,Orbit Tractors,Customer receipt,TXN2300150,,128880,3803623
+2024-06-20,Transport,Transport,Logistics,TXN2300151,36240,,3767383
+2024-06-21,Receipt INV-1082,Orbit Tractors,Customer receipt,TXN2300152,,62520,3829903
+2024-06-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300153,24750,,3805153
+2024-06-22,Receipt INV-1106,Orbit Tractors,Customer receipt,TXN2300154,,96840,3901993
+2024-06-22,Receipt INV-1113,Kaveri Pumps,Customer receipt,TXN2300155,,46380,3948373
+2024-06-25,Material purchase,Bharat Supplies,Materials,TXN2300156,573844,,3374529
+2024-06-25,Receipt INV-1120,Kaveri Pumps,Customer receipt,TXN2300157,,75670,3450199
+2024-06-27,Receipt INV-1076,Vertex Motors,Customer receipt,TXN2300158,,182040,3632239
+2024-06-28,Owner drawings and tax,Proprietor,Drawings,TXN2300159,202600,,3429639
+2024-06-30,Receipt INV-1117,Orbit Tractors,Customer receipt,TXN2300160,,109600,3539239
+2024-06-30,Receipt INV-1126,Nova Gearworks,Customer receipt,TXN2300161,,52160,3591399
+2024-07-01,Wages,Wages,Salaries,TXN2300162,262978,,3328421
+2024-07-03,Receipt INV-1124,Prime Forge,Customer receipt,TXN2300163,,33240,3361661
+2024-07-05,Factory rent,Factory rent,Rent,TXN2300164,85324,,3276337
+2024-07-05,Receipt INV-1105,Nova Gearworks,Customer receipt,TXN2300165,,102770,3379107
+2024-07-06,Receipt INV-1118,Kaveri Pumps,Customer receipt,TXN2300166,,80900,3460007
+2024-07-07,Receipt INV-1130,Kaveri Pumps,Customer receipt,TXN2300167,,109260,3569267
+2024-07-08,Receipt INV-1092,Vertex Motors,Customer receipt,TXN2300168,,129520,3698787
+2024-07-10,Material purchase,Bharat Supplies,Materials,TXN2300169,744538,,2954249
+2024-07-10,Receipt INV-1123,Kaveri Pumps,Customer receipt,TXN2300170,,112150,3066399
+2024-07-13,Receipt INV-1114,Nova Gearworks,Customer receipt,TXN2300171,,85050,3151449
+2024-07-14,Power bill,Power bill,Utilities,TXN2300172,70179,,3081270
+2024-07-15,Receipt INV-1102,Orbit Tractors,Customer receipt,TXN2300173,,86220,3167490
+2024-07-17,Receipt INV-1135,Prime Forge,Customer receipt,TXN2300174,,60000,3227490
+2024-07-19,Receipt INV-1133,Prime Forge,Customer receipt,TXN2300175,,59210,3286700
+2024-07-20,Receipt INV-1093,Vertex Motors,Customer receipt,TXN2300176,,58980,3345680
+2024-07-20,Transport,Transport,Logistics,TXN2300177,36245,,3309435
+2024-07-21,Receipt INV-1129,Vertex Motors,Customer receipt,TXN2300178,,88340,3397775
+2024-07-21,Receipt INV-1138,Prime Forge,Customer receipt,TXN2300179,,50780,3448555
+2024-07-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300180,24323,,3424232
+2024-07-22,Receipt INV-1136,Kaveri Pumps,Customer receipt,TXN2300181,,88260,3512492
+2024-07-24,Receipt INV-1086,Vertex Motors,Customer receipt,TXN2300182,,103750,3616242
+2024-07-24,Receipt INV-1137,Prime Forge,Customer receipt,TXN2300183,,47270,3663512
+2024-07-25,Material purchase,Bharat Supplies,Materials,TXN2300184,609167,,3054345
+2024-07-27,Receipt INV-1107,Vertex Motors,Customer receipt,TXN2300185,,109010,3163355
+2024-07-27,Receipt INV-1110,Vertex Motors,Customer receipt,TXN2300186,,110270,3273625
+2024-07-28,Owner drawings and tax,Proprietor,Drawings,TXN2300187,210800,,3062825
+2024-07-29,Receipt INV-1109,Orbit Tractors,Customer receipt,TXN2300188,,88430,3151255
+2024-07-29,Receipt INV-1140,Prime Forge,Customer receipt,TXN2300189,,51780,3203035
+2024-07-30,Receipt INV-1101,Vertex Motors,Customer receipt,TXN2300190,,114550,3317585
+2024-07-30,Receipt INV-1128,Nova Gearworks,Customer receipt,TXN2300191,,50730,3368315
+2024-07-30,Receipt INV-1134,Vertex Motors,Customer receipt,TXN2300192,,88050,3456365
+2024-07-30,Receipt INV-1144,Prime Forge,Customer receipt,TXN2300193,,211780,3668145
+2024-08-01,Receipt INV-1125,Nova Gearworks,Customer receipt,TXN2300194,,68570,3736715
+2024-08-01,Receipt INV-1143,Kaveri Pumps,Customer receipt,TXN2300195,,92630,3829345
+2024-08-01,Wages,Wages,Salaries,TXN2300196,256242,,3573103
+2024-08-04,Receipt INV-1100,Vertex Motors,Customer receipt,TXN2300197,,93110,3666213
+2024-08-04,Receipt INV-1145,Nova Gearworks,Customer receipt,TXN2300198,,69810,3736023
+2024-08-05,Factory rent,Factory rent,Rent,TXN2300199,85575,,3650448
+2024-08-08,Receipt INV-1116,Vertex Motors,Customer receipt,TXN2300200,,108590,3759038
+2024-08-08,Receipt INV-1119,Vertex Motors,Customer receipt,TXN2300201,,94960,3853998
+2024-08-09,Receipt INV-1115,Vertex Motors,Customer receipt,TXN2300202,,104270,3958268
+2024-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300203,754151,,3204117
+2024-08-11,Receipt INV-1122,Orbit Tractors,Customer receipt,TXN2300204,,252020,3456137
+2024-08-11,Receipt INV-1155,Nova Gearworks,Customer receipt,TXN2300205,,143330,3599467
+2024-08-14,Power bill,Power bill,Utilities,TXN2300206,70147,,3529320
+2024-08-15,Receipt INV-1142,Orbit Tractors,Customer receipt,TXN2300207,,63620,3592940
+2024-08-19,Receipt INV-1121,Vertex Motors,Customer receipt,TXN2300208,,138150,3731090
+2024-08-19,Receipt INV-1127,Orbit Tractors,Customer receipt,TXN2300209,,160290,3891380
+2024-08-19,Receipt INV-1146,Orbit Tractors,Customer receipt,TXN2300210,,71640,3963020
+2024-08-19,Receipt INV-1147,Vertex Motors,Customer receipt,TXN2300211,,82670,4045690
+2024-08-20,Transport,Transport,Logistics,TXN2300212,37554,,4008136
+2024-08-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300213,24106,,3984030
+2024-08-24,Receipt INV-1164,Prime Forge,Customer receipt,TXN2300214,,114880,4098910
+2024-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300215,617033,,3481877
+2024-08-25,Receipt INV-1150,Orbit Tractors,Customer receipt,TXN2300216,,55760,3537637
+2024-08-25,Receipt INV-1152,Orbit Tractors,Customer receipt,TXN2300217,,66720,3604357
+2024-08-26,Receipt INV-1165,Nova Gearworks,Customer receipt,TXN2300218,,86500,3690857
+2024-08-27,Receipt INV-1156,Vertex Motors,Customer receipt,TXN2300219,,105920,3796777
+2024-08-27,Receipt INV-1166,Prime Forge,Customer receipt,TXN2300220,,80850,3877627
+2024-08-28,Owner drawings and tax,Proprietor,Drawings,TXN2300221,213700,,3663927
+2024-08-29,Receipt INV-1169,Prime Forge,Customer receipt,TXN2300222,,66960,3730887
+2024-09-01,Wages,Wages,Salaries,TXN2300223,256865,,3474022
+2024-09-02,Receipt INV-1157,Kaveri Pumps,Customer receipt,TXN2300224,,97640,3571662
+2024-09-05,Factory rent,Factory rent,Rent,TXN2300225,88539,,3483123
+2024-09-05,Receipt INV-1158,Vertex Motors,Customer receipt,TXN2300226,,86930,3570053
+2024-09-05,Receipt INV-1160,Kaveri Pumps,Customer receipt,TXN2300227,,106580,3676633
+2024-09-06,Receipt INV-1159,Kaveri Pumps,Customer receipt,TXN2300228,,104030,3780663
+2024-09-07,Receipt INV-1163,Kaveri Pumps,Customer receipt,TXN2300229,,151980,3932643
+2024-09-10,Material purchase,Bharat Supplies,Materials,TXN2300230,762555,,3170088
+2024-09-11,Receipt INV-1141,Vertex Motors,Customer receipt,TXN2300231,,113960,3284048
+2024-09-11,Receipt INV-1162,Orbit Tractors,Customer receipt,TXN2300232,,97240,3381288
+2024-09-13,Receipt INV-1161,Vertex Motors,Customer receipt,TXN2300233,,78930,3460218
+2024-09-14,Power bill,Power bill,Utilities,TXN2300234,70389,,3389829
+2024-09-14,Receipt INV-1132,Vertex Motors,Customer receipt,TXN2300235,,179770,3569599
+2024-09-19,Receipt INV-1131,Vertex Motors,Customer receipt,TXN2300236,,105110,3674709
+2024-09-20,Transport,Transport,Logistics,TXN2300237,37308,,3637401
+2024-09-21,Receipt INV-1171,Vertex Motors,Customer receipt,TXN2300238,,64670,3702071
+2024-09-21,Receipt INV-1176,Kaveri Pumps,Customer receipt,TXN2300239,,125530,3827601
+2024-09-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300240,25041,,3802560
+2024-09-22,Receipt INV-1148,Vertex Motors,Customer receipt,TXN2300241,,93020,3895580
+2024-09-23,Receipt INV-1153,Orbit Tractors,Customer receipt,TXN2300242,,82160,3977740
+2024-09-25,Material purchase,Bharat Supplies,Materials,TXN2300243,623908,,3353832
+2024-09-27,Receipt INV-1139,Vertex Motors,Customer receipt,TXN2300244,,116260,3470092
+2024-09-28,Owner drawings and tax,Proprietor,Drawings,TXN2300245,228200,,3241892
+2024-09-28,Receipt INV-1151,Orbit Tractors,Customer receipt,TXN2300246,,81680,3323572
+2024-10-01,Receipt INV-1149,Vertex Motors,Customer receipt,TXN2300247,,145870,3469442
+2024-10-01,Wages,Wages,Salaries,TXN2300248,264462,,3204980
+2024-10-04,Receipt INV-1173,Nova Gearworks,Customer receipt,TXN2300249,,113210,3318190
+2024-10-05,Factory rent,Factory rent,Rent,TXN2300250,88138,,3230052
+2024-10-05,Receipt INV-1179,Vertex Motors,Customer receipt,TXN2300251,,63890,3293942
+2024-10-08,Receipt INV-1189,Prime Forge,Customer receipt,TXN2300252,,63740,3357682
+2024-10-09,Receipt INV-1190,Kaveri Pumps,Customer receipt,TXN2300253,,121770,3479452
+2024-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300254,804266,,2675186
+2024-10-10,Receipt INV-1167,Vertex Motors,Customer receipt,TXN2300255,,107770,2782956
+2024-10-10,Receipt INV-1181,Vertex Motors,Customer receipt,TXN2300256,,192600,2975556
+2024-10-11,Receipt INV-1183,Kaveri Pumps,Customer receipt,TXN2300257,,116550,3092106
+2024-10-11,Receipt INV-1193,Prime Forge,Customer receipt,TXN2300258,,46690,3138796
+2024-10-12,Receipt INV-1184,Prime Forge,Customer receipt,TXN2300259,,43100,3181896
+2024-10-12,Receipt INV-1185,Nova Gearworks,Customer receipt,TXN2300260,,131470,3313366
+2024-10-12,Receipt INV-1187,Prime Forge,Customer receipt,TXN2300261,,40390,3353756
+2024-10-14,Power bill,Power bill,Utilities,TXN2300262,70929,,3282827
+2024-10-14,Receipt INV-1194,Prime Forge,Customer receipt,TXN2300263,,70320,3353147
+2024-10-15,Receipt INV-1170,Orbit Tractors,Customer receipt,TXN2300264,,153380,3506527
+2024-10-17,Receipt INV-1191,Prime Forge,Customer receipt,TXN2300265,,59260,3565787
+2024-10-20,Transport,Transport,Logistics,TXN2300266,36435,,3529352
+2024-10-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300267,24577,,3504775
+2024-10-22,Receipt INV-1168,Vertex Motors,Customer receipt,TXN2300268,,94370,3599145
+2024-10-22,Receipt INV-1186,Orbit Tractors,Customer receipt,TXN2300269,,91860,3691005
+2024-10-25,Material purchase,Bharat Supplies,Materials,TXN2300270,658035,,3032970
+2024-10-25,Receipt INV-1154,Vertex Motors,Customer receipt,TXN2300271,,112490,3145460
+2024-10-27,Receipt INV-1203,Kaveri Pumps,Customer receipt,TXN2300272,,72360,3217820
+2024-10-28,Owner drawings and tax,Proprietor,Drawings,TXN2300273,233400,,2984420
+2024-11-01,Wages,Wages,Salaries,TXN2300274,267105,,2717315
+2024-11-04,Receipt INV-1196,Kaveri Pumps,Customer receipt,TXN2300275,,93840,2811155
+2024-11-05,Factory rent,Factory rent,Rent,TXN2300276,87888,,2723267
+2024-11-05,Receipt INV-1172,Vertex Motors,Customer receipt,TXN2300277,,77170,2800437
+2024-11-07,Receipt INV-1204,Prime Forge,Customer receipt,TXN2300278,,131630,2932067
+2024-11-08,Receipt INV-1174,Orbit Tractors,Customer receipt,TXN2300279,,115930,3047997
+2024-11-08,Receipt INV-1205,Nova Gearworks,Customer receipt,TXN2300280,,53390,3101387
+2024-11-09,Receipt INV-1182,Orbit Tractors,Customer receipt,TXN2300281,,83100,3184487
+2024-11-09,Receipt INV-1198,Nova Gearworks,Customer receipt,TXN2300282,,145800,3330287
+2024-11-09,Receipt INV-1210,Nova Gearworks,Customer receipt,TXN2300283,,27500,3357787
+2024-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300284,742378,,2615409
+2024-11-11,Receipt INV-1180,Orbit Tractors,Customer receipt,TXN2300285,,139200,2754609
+2024-11-12,Receipt INV-1212,Nova Gearworks,Customer receipt,TXN2300286,,29660,2784269
+2024-11-13,Receipt INV-1202,Orbit Tractors,Customer receipt,TXN2300287,,189280,2973549
+2024-11-13,Receipt INV-1211,Nova Gearworks,Customer receipt,TXN2300288,,42190,3015739
+2024-11-14,Power bill,Power bill,Utilities,TXN2300289,69552,,2946187
+2024-11-14,Receipt INV-1177,Vertex Motors,Customer receipt,TXN2300290,,103600,3049787
+2024-11-16,Receipt INV-1217,Kaveri Pumps,Customer receipt,TXN2300291,,71560,3121347
+2024-11-20,Receipt INV-1213,Prime Forge,Customer receipt,TXN2300292,,141710,3263057
+2024-11-20,Transport,Transport,Logistics,TXN2300293,36905,,3226152
+2024-11-21,Receipt INV-1206,Kaveri Pumps,Customer receipt,TXN2300294,,122180,3348332
+2024-11-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300295,24544,,3323788
+2024-11-24,Receipt INV-1188,Orbit Tractors,Customer receipt,TXN2300296,,81460,3405248
+2024-11-25,Material purchase,Bharat Supplies,Materials,TXN2300297,607400,,2797848
+2024-11-25,Receipt INV-1218,Nova Gearworks,Customer receipt,TXN2300298,,33350,2831198
+2024-11-25,Receipt INV-1219,Nova Gearworks,Customer receipt,TXN2300299,,27460,2858658
+2024-11-27,Receipt INV-1192,Orbit Tractors,Customer receipt,TXN2300300,,85040,2943698
+2024-11-28,Owner drawings and tax,Proprietor,Drawings,TXN2300301,222400,,2721298
+2024-11-29,Receipt INV-1175,Vertex Motors,Customer receipt,TXN2300302,,111800,2833098
+2024-12-01,Wages,Wages,Salaries,TXN2300303,266876,,2566222
+2024-12-02,Receipt INV-1223,Kaveri Pumps,Customer receipt,TXN2300304,,63840,2630062
+2024-12-02,Receipt INV-1224,Prime Forge,Customer receipt,TXN2300305,,170650,2800712
+2024-12-05,Factory rent,Factory rent,Rent,TXN2300306,87798,,2712914
+2024-12-05,Receipt INV-1226,Kaveri Pumps,Customer receipt,TXN2300307,,50670,2763584
+2024-12-06,Receipt INV-1225,Nova Gearworks,Customer receipt,TXN2300308,,197870,2961454
+2024-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300309,812714,,2148740
+2024-12-10,Receipt INV-1195,Vertex Motors,Customer receipt,TXN2300310,,270790,2419530
+2024-12-10,Receipt INV-1197,Orbit Tractors,Customer receipt,TXN2300311,,83690,2503220
+2024-12-14,Power bill,Power bill,Utilities,TXN2300312,70718,,2432502
+2024-12-14,Receipt INV-1222,Orbit Tractors,Customer receipt,TXN2300313,,170640,2603142
+2024-12-15,Receipt INV-1208,Vertex Motors,Customer receipt,TXN2300314,,200020,2803162
+2024-12-15,Receipt INV-1220,Kaveri Pumps,Customer receipt,TXN2300315,,75250,2878412
+2024-12-15,Receipt INV-1235,Prime Forge,Customer receipt,TXN2300316,,133550,3011962
+2024-12-16,Receipt INV-1201,Vertex Motors,Customer receipt,TXN2300317,,169200,3181162
+2024-12-16,Receipt INV-1234,Kaveri Pumps,Customer receipt,TXN2300318,,88930,3270092
+2024-12-18,Receipt INV-1178,Vertex Motors,Customer receipt,TXN2300319,,68520,3338612
+2024-12-20,Transport,Transport,Logistics,TXN2300320,37409,,3301203
+2024-12-21,Receipt INV-1230,Kaveri Pumps,Customer receipt,TXN2300321,,86370,3387573
+2024-12-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300322,25195,,3362378
+2024-12-23,Receipt INV-1200,Vertex Motors,Customer receipt,TXN2300323,,202740,3565118
+2024-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300324,664947,,2900171
+2024-12-27,Receipt INV-1199,Vertex Motors,Customer receipt,TXN2300325,,128370,3028541
+2024-12-28,Owner drawings and tax,Proprietor,Drawings,TXN2300326,228000,,2800541
+2024-12-28,Receipt INV-1231,Vertex Motors,Customer receipt,TXN2300327,,90480,2891021
+2024-12-28,Receipt INV-1232,Vertex Motors,Customer receipt,TXN2300328,,84050,2975071
+2024-12-29,Receipt INV-1237,Kaveri Pumps,Customer receipt,TXN2300329,,96670,3071741
+2024-12-31,Receipt INV-1236,Vertex Motors,Customer receipt,TXN2300330,,103120,3174861
+2024-12-31,Receipt INV-1243,Kaveri Pumps,Customer receipt,TXN2300331,,136290,3311151
+2025-01-01,Receipt INV-1216,Vertex Motors,Customer receipt,TXN2300332,,156540,3467691
+2025-01-01,Wages,Wages,Salaries,TXN2300333,269847,,3197844
+2025-01-02,Receipt INV-1214,Orbit Tractors,Customer receipt,TXN2300334,,214540,3412384
+2025-01-03,Receipt INV-1244,Prime Forge,Customer receipt,TXN2300335,,125620,3538004
+2025-01-03,Receipt INV-1245,Nova Gearworks,Customer receipt,TXN2300336,,210130,3748134
+2025-01-04,Receipt INV-1240,Orbit Tractors,Customer receipt,TXN2300337,,105420,3853554
+2025-01-04,Receipt INV-1246,Kaveri Pumps,Customer receipt,TXN2300338,,123070,3976624
+2025-01-05,Factory rent,Factory rent,Rent,TXN2300339,86831,,3889793
+2025-01-06,Receipt INV-1239,Vertex Motors,Customer receipt,TXN2300340,,91820,3981613
+2025-01-09,Receipt INV-1229,Orbit Tractors,Customer receipt,TXN2300341,,88640,4070253
+2025-01-10,Material purchase,Bharat Supplies,Materials,TXN2300342,847604,,3222649
+2025-01-12,Receipt INV-1249,Kaveri Pumps,Customer receipt,TXN2300343,,96600,3319249
+2025-01-14,Power bill,Power bill,Utilities,TXN2300344,71189,,3248060
+2025-01-17,Receipt INV-1215,Vertex Motors,Customer receipt,TXN2300345,,114070,3362130
+2025-01-17,Receipt INV-1233,Vertex Motors,Customer receipt,TXN2300346,,105700,3467830
+2025-01-19,Receipt INV-1257,Prime Forge,Customer receipt,TXN2300347,,108450,3576280
+2025-01-20,Receipt INV-1248,Orbit Tractors,Customer receipt,TXN2300348,,108690,3684970
+2025-01-20,Transport,Transport,Logistics,TXN2300349,38090,,3646880
+2025-01-21,Receipt INV-1221,Vertex Motors,Customer receipt,TXN2300350,,96130,3743010
+2025-01-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300351,25092,,3717918
+2025-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300352,693494,,3024424
+2025-01-25,Receipt INV-1207,Vertex Motors,Customer receipt,TXN2300353,,133130,3157554
+2025-01-27,Receipt INV-1260,Prime Forge,Customer receipt,TXN2300354,,60630,3218184
+2025-01-28,Owner drawings and tax,Proprietor,Drawings,TXN2300355,228800,,2989384
+2025-01-29,Receipt INV-1265,Nova Gearworks,Customer receipt,TXN2300356,,77780,3067164
+2025-01-30,Receipt INV-1251,Orbit Tractors,Customer receipt,TXN2300357,,80240,3147404
+2025-01-30,Receipt INV-1254,Vertex Motors,Customer receipt,TXN2300358,,80490,3227894
+2025-01-31,Receipt INV-1209,Vertex Motors,Customer receipt,TXN2300359,,197330,3425224
+2025-02-01,Receipt INV-1270,Prime Forge,Customer receipt,TXN2300360,,124840,3550064
+2025-02-01,Wages,Wages,Salaries,TXN2300361,262717,,3287347
+2025-02-03,Receipt INV-1263,Kaveri Pumps,Customer receipt,TXN2300362,,72970,3360317
+2025-02-04,Receipt INV-1264,Prime Forge,Customer receipt,TXN2300363,,84520,3444837
+2025-02-05,Factory rent,Factory rent,Rent,TXN2300364,88636,,3356201
+2025-02-07,Receipt INV-1238,Orbit Tractors,Customer receipt,TXN2300365,,109390,3465591
+2025-02-08,Receipt INV-1273,Kaveri Pumps,Customer receipt,TXN2300366,,46620,3512211
+2025-02-10,Material purchase,Bharat Supplies,Materials,TXN2300367,801611,,2710600
+2025-02-10,Receipt INV-1227,Vertex Motors,Customer receipt,TXN2300368,,85980,2796580
+2025-02-10,Receipt INV-1261,Vertex Motors,Customer receipt,TXN2300369,,84330,2880910
+2025-02-12,Receipt INV-1268,Kaveri Pumps,Customer receipt,TXN2300370,,59890,2940800
+2025-02-13,Receipt INV-1242,Orbit Tractors,Customer receipt,TXN2300371,,90340,3031140
+2025-02-14,Power bill,Power bill,Utilities,TXN2300372,72305,,2958835
+2025-02-15,Receipt INV-1276,Kaveri Pumps,Customer receipt,TXN2300373,,88220,3047055
+2025-02-16,Receipt INV-1275,Kaveri Pumps,Customer receipt,TXN2300374,,49030,3096085
+2025-02-18,Receipt INV-1228,Vertex Motors,Customer receipt,TXN2300375,,78110,3174195
+2025-02-20,Receipt INV-1247,Orbit Tractors,Customer receipt,TXN2300376,,100220,3274415
+2025-02-20,Transport,Transport,Logistics,TXN2300377,37268,,3237147
+2025-02-21,Receipt INV-1278,Prime Forge,Customer receipt,TXN2300378,,82050,3319197
+2025-02-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300379,25158,,3294039
+2025-02-24,Receipt INV-1252,Vertex Motors,Customer receipt,TXN2300380,,119550,3413589
+2025-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300381,655863,,2757726
+2025-02-26,Receipt INV-1258,Vertex Motors,Customer receipt,TXN2300382,,72390,2830116
+2025-02-28,Owner drawings and tax,Proprietor,Drawings,TXN2300383,230400,,2599716
+2025-02-28,Receipt INV-1283,Kaveri Pumps,Customer receipt,TXN2300384,,56920,2656636
+2025-03-01,Receipt INV-1271,Nova Gearworks,Customer receipt,TXN2300385,,66000,2722636
+2025-03-01,Wages,Wages,Salaries,TXN2300386,272050,,2450586
+2025-03-02,Receipt INV-1241,Vertex Motors,Customer receipt,TXN2300387,,107560,2558146
+2025-03-02,Receipt INV-1255,Orbit Tractors,Customer receipt,TXN2300388,,89070,2647216
+2025-03-02,Receipt INV-1274,Vertex Motors,Customer receipt,TXN2300389,,74340,2721556
+2025-03-03,Receipt INV-1284,Prime Forge,Customer receipt,TXN2300390,,123380,2844936
+2025-03-05,Factory rent,Factory rent,Rent,TXN2300391,89026,,2755910
+2025-03-07,Receipt INV-1259,Vertex Motors,Customer receipt,TXN2300392,,91510,2847420
+2025-03-07,Receipt INV-1287,Kaveri Pumps,Customer receipt,TXN2300393,,82480,2929900
+2025-03-09,Receipt INV-1291,Kaveri Pumps,Customer receipt,TXN2300394,,79000,3008900
+2025-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300395,921648,,2087252
+2025-03-12,Receipt INV-1256,Vertex Motors,Customer receipt,TXN2300396,,129170,2216422
+2025-03-14,Power bill,Power bill,Utilities,TXN2300397,70475,,2145947
+2025-03-14,Receipt INV-1250,Vertex Motors,Customer receipt,TXN2300398,,104030,2249977
+2025-03-15,Receipt INV-1262,Orbit Tractors,Customer receipt,TXN2300399,,597950,2847927
+2025-03-16,Receipt INV-1280,Vertex Motors,Customer receipt,TXN2300400,,76160,2924087
+2025-03-19,Receipt INV-1290,Prime Forge,Customer receipt,TXN2300401,,195600,3119687
+2025-03-20,Receipt INV-1289,Vertex Motors,Customer receipt,TXN2300402,,125500,3245187
+2025-03-20,Transport,Transport,Logistics,TXN2300403,37509,,3207678
+2025-03-21,Receipt INV-1299,Kaveri Pumps,Customer receipt,TXN2300404,,81290,3288968
+2025-03-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300405,25267,,3263701
+2025-03-22,Receipt INV-1269,Vertex Motors,Customer receipt,TXN2300406,,89710,3353411
+2025-03-24,Receipt INV-1285,Nova Gearworks,Customer receipt,TXN2300407,,63780,3417191
+2025-03-24,Receipt INV-1297,Nova Gearworks,Customer receipt,TXN2300408,,60310,3477501
+2025-03-25,Material purchase,Bharat Supplies,Materials,TXN2300409,754076,,2723425
+2025-03-25,Receipt INV-1298,Nova Gearworks,Customer receipt,TXN2300410,,50930,2774355
+2025-03-27,Receipt INV-1253,Vertex Motors,Customer receipt,TXN2300411,,116680,2891035
+2025-03-27,Receipt INV-1293,Orbit Tractors,Customer receipt,TXN2300412,,152760,3043795
+2025-03-28,Owner drawings and tax,Proprietor,Drawings,TXN2300413,263200,,2780595
+2025-03-29,Receipt INV-1292,Nova Gearworks,Customer receipt,TXN2300414,,52770,2833365
+2025-03-29,Receipt INV-1304,Prime Forge,Customer receipt,TXN2300415,,74030,2907395
+2025-04-01,Wages,Wages,Salaries,TXN2300416,268698,,2638697
+2025-04-02,Receipt INV-1272,Vertex Motors,Customer receipt,TXN2300417,,64100,2702797
+2025-04-05,Factory rent,Factory rent,Rent,TXN2300418,90547,,2612250
+2025-04-05,Receipt INV-1266,Vertex Motors,Customer receipt,TXN2300419,,104870,2717120
+2025-04-05,Receipt INV-1267,Vertex Motors,Customer receipt,TXN2300420,,100560,2817680
+2025-04-06,Receipt INV-1281,Vertex Motors,Customer receipt,TXN2300421,,173570,2991250
+2025-04-06,Receipt INV-1296,Vertex Motors,Customer receipt,TXN2300422,,154010,3145260
+2025-04-08,Receipt INV-1302,Orbit Tractors,Customer receipt,TXN2300423,,142710,3287970
+2025-04-10,Material purchase,Bharat Supplies,Materials,TXN2300424,742336,,2545634
+2025-04-10,Receipt INV-1282,Orbit Tractors,Customer receipt,TXN2300425,,101030,2646664
+2025-04-11,Receipt INV-1309,Prime Forge,Customer receipt,TXN2300426,,124050,2770714
+2025-04-13,Receipt INV-1303,Kaveri Pumps,Customer receipt,TXN2300427,,77170,2847884
+2025-04-14,Power bill,Power bill,Utilities,TXN2300428,70873,,2777011
+2025-04-15,Receipt INV-1277,Vertex Motors,Customer receipt,TXN2300429,,108580,2885591
+2025-04-15,Receipt INV-1286,Vertex Motors,Customer receipt,TXN2300430,,118060,3003651
+2025-04-15,Receipt INV-1306,Vertex Motors,Customer receipt,TXN2300431,,81030,3084681
+2025-04-17,Receipt INV-1315,Kaveri Pumps,Customer receipt,TXN2300432,,73520,3158201
+2025-04-19,Receipt INV-1305,Nova Gearworks,Customer receipt,TXN2300433,,338920,3497121
+2025-04-19,Receipt INV-1314,Kaveri Pumps,Customer receipt,TXN2300434,,68150,3565271
+2025-04-20,Transport,Transport,Logistics,TXN2300435,37712,,3527559
+2025-04-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300436,24743,,3502816
+2025-04-24,Receipt INV-1279,Vertex Motors,Customer receipt,TXN2300437,,106270,3609086
+2025-04-24,Receipt INV-1319,Prime Forge,Customer receipt,TXN2300438,,85390,3694476
+2025-04-25,Material purchase,Bharat Supplies,Materials,TXN2300439,607365,,3087111
+2025-04-25,Receipt INV-1300,Orbit Tractors,Customer receipt,TXN2300440,,156070,3243181
+2025-04-28,Owner drawings and tax,Proprietor,Drawings,TXN2300441,224600,,3018581
+2025-04-28,Receipt INV-1295,Orbit Tractors,Customer receipt,TXN2300442,,106700,3125281
+2025-04-29,Receipt INV-1318,Kaveri Pumps,Customer receipt,TXN2300443,,126440,3251721
+2025-05-01,Receipt INV-1311,Vertex Motors,Customer receipt,TXN2300444,,92490,3344211
+2025-05-01,Wages,Wages,Salaries,TXN2300445,270622,,3073589
+2025-05-02,Receipt INV-1323,Kaveri Pumps,Customer receipt,TXN2300446,,104240,3177829
+2025-05-03,Receipt INV-1325,Nova Gearworks,Customer receipt,TXN2300447,,273090,3450919
+2025-05-04,Receipt INV-1288,Vertex Motors,Customer receipt,TXN2300448,,152150,3603069
+2025-05-05,Factory rent,Factory rent,Rent,TXN2300449,91051,,3512018
+2025-05-07,Receipt INV-1324,Prime Forge,Customer receipt,TXN2300450,,64660,3576678
+2025-05-07,Receipt INV-1331,Kaveri Pumps,Customer receipt,TXN2300451,,136530,3713208
+2025-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300452,788379,,2924829
+2025-05-10,Receipt INV-1329,Prime Forge,Customer receipt,TXN2300453,,49310,2974139
+2025-05-11,Receipt INV-1332,Kaveri Pumps,Customer receipt,TXN2300454,,135030,3109169
+2025-05-12,Receipt INV-1322,Orbit Tractors,Customer receipt,TXN2300455,,86400,3195569
+2025-05-14,Power bill,Power bill,Utilities,TXN2300456,72058,,3123511
+2025-05-14,Receipt INV-1333,Prime Forge,Customer receipt,TXN2300457,,59540,3183051
+2025-05-18,Receipt INV-1294,Vertex Motors,Customer receipt,TXN2300458,,87130,3270181
+2025-05-20,Transport,Transport,Logistics,TXN2300459,37751,,3232430
+2025-05-21,Receipt INV-1330,Orbit Tractors,Customer receipt,TXN2300460,,109970,3342400
+2025-05-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300461,24986,,3317414
+2025-05-24,Receipt INV-1327,Vertex Motors,Customer receipt,TXN2300462,,87000,3404414
+2025-05-25,Material purchase,Bharat Supplies,Materials,TXN2300463,645037,,2759377
+2025-05-26,Receipt INV-1307,Orbit Tractors,Customer receipt,TXN2300464,,116470,2875847
+2025-05-27,Receipt INV-1340,Prime Forge,Customer receipt,TXN2300465,,84400,2960247
+2025-05-27,Receipt INV-1343,Kaveri Pumps,Customer receipt,TXN2300466,,111270,3071517
+2025-05-28,Owner drawings and tax,Proprietor,Drawings,TXN2300467,234600,,2836917
+2025-05-29,Receipt INV-1301,Vertex Motors,Customer receipt,TXN2300468,,115830,2952747
+2025-05-31,Receipt INV-1348,Kaveri Pumps,Customer receipt,TXN2300469,,99150,3051897
+2025-05-31,Receipt INV-1349,Prime Forge,Customer receipt,TXN2300470,,64640,3116537
+2025-06-01,Receipt INV-1310,Vertex Motors,Customer receipt,TXN2300471,,167260,3283797
+2025-06-01,Wages,Wages,Salaries,TXN2300472,270335,,3013462
+2025-06-02,Receipt INV-1308,Orbit Tractors,Customer receipt,TXN2300473,,77410,3090872
+2025-06-02,Receipt INV-1313,Vertex Motors,Customer receipt,TXN2300474,,151680,3242552
+2025-06-02,Receipt INV-1316,Vertex Motors,Customer receipt,TXN2300475,,121170,3363722
+2025-06-02,Receipt INV-1317,Orbit Tractors,Customer receipt,TXN2300476,,132210,3495932
+2025-06-02,Receipt INV-1344,Prime Forge,Customer receipt,TXN2300477,,56700,3552632
+2025-06-05,Factory rent,Factory rent,Rent,TXN2300478,90885,,3461747
+2025-06-07,Receipt INV-1321,Vertex Motors,Customer receipt,TXN2300479,,72870,3534617
+2025-06-07,Receipt INV-1335,Vertex Motors,Customer receipt,TXN2300480,,71980,3606597
+2025-06-07,Receipt INV-1339,Orbit Tractors,Customer receipt,TXN2300481,,112890,3719487
+2025-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300482,815352,,2904135
+2025-06-12,Receipt INV-1352,Prime Forge,Customer receipt,TXN2300483,,53140,2957275
+2025-06-13,Receipt INV-1312,Vertex Motors,Customer receipt,TXN2300484,,177370,3134645
+2025-06-14,Power bill,Power bill,Utilities,TXN2300485,70707,,3063938
+2025-06-14,Receipt INV-1357,Prime Forge,Customer receipt,TXN2300486,,63620,3127558
+2025-06-18,Receipt INV-1328,Vertex Motors,Customer receipt,TXN2300487,,131690,3259248
+2025-06-20,Transport,Transport,Logistics,TXN2300488,37778,,3221470
+2025-06-21,Receipt INV-1345,Nova Gearworks,Customer receipt,TXN2300489,,271180,3492650
+2025-06-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300490,24942,,3467708
+2025-06-22,Receipt INV-1360,Kaveri Pumps,Customer receipt,TXN2300491,,143420,3611128
+2025-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300492,667106,,2944022
+2025-06-26,Receipt INV-1320,Orbit Tractors,Customer receipt,TXN2300493,,139470,3083492
+2025-06-27,Receipt INV-1359,Prime Forge,Customer receipt,TXN2300494,,76330,3159822
+2025-06-28,Owner drawings and tax,Proprietor,Drawings,TXN2300495,235900,,2923922
+2025-06-28,Receipt INV-1338,Orbit Tractors,Customer receipt,TXN2300496,,69220,2993142
+2025-07-01,Receipt INV-1363,Kaveri Pumps,Customer receipt,TXN2300497,,142130,3135272
+2025-07-01,Wages,Wages,Salaries,TXN2300498,273701,,2861571
+2025-07-05,Factory rent,Factory rent,Rent,TXN2300499,88233,,2773338
+2025-07-07,Receipt INV-1366,Kaveri Pumps,Customer receipt,TXN2300500,,117650,2890988
+2025-07-08,Receipt INV-1334,Vertex Motors,Customer receipt,TXN2300501,,112390,3003378
+2025-07-08,Receipt INV-1342,Orbit Tractors,Customer receipt,TXN2300502,,143650,3147028
+2025-07-09,Receipt INV-1365,Nova Gearworks,Customer receipt,TXN2300503,,290260,3437288
+2025-07-10,Material purchase,Bharat Supplies,Materials,TXN2300504,848770,,2588518
+2025-07-10,Receipt INV-1361,Vertex Motors,Customer receipt,TXN2300505,,110010,2698528
+2025-07-10,Receipt INV-1371,Prime Forge,Customer receipt,TXN2300506,,63790,2762318
+2025-07-12,Receipt INV-1347,Vertex Motors,Customer receipt,TXN2300507,,128180,2890498
+2025-07-13,Receipt INV-1326,Vertex Motors,Customer receipt,TXN2300508,,129480,3019978
+2025-07-13,Receipt INV-1362,Orbit Tractors,Customer receipt,TXN2300509,,86090,3106068
+2025-07-14,Power bill,Power bill,Utilities,TXN2300510,73400,,3032668
+2025-07-14,Receipt INV-1367,Prime Forge,Customer receipt,TXN2300511,,41420,3074088
+2025-07-14,Receipt INV-1372,Prime Forge,Customer receipt,TXN2300512,,53320,3127408
+2025-07-15,Receipt INV-1346,Vertex Motors,Customer receipt,TXN2300513,,117110,3244518
+2025-07-15,Receipt INV-1370,Kaveri Pumps,Customer receipt,TXN2300514,,135570,3380088
+2025-07-16,Receipt INV-1336,Vertex Motors,Customer receipt,TXN2300515,,109020,3489108
+2025-07-16,Receipt INV-1364,Prime Forge,Customer receipt,TXN2300516,,39620,3528728
+2025-07-20,Transport,Transport,Logistics,TXN2300517,37737,,3490991
+2025-07-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300518,25184,,3465807
+2025-07-22,Receipt INV-1373,Prime Forge,Customer receipt,TXN2300519,,41320,3507127
+2025-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300520,694448,,2812679
+2025-07-26,Receipt INV-1337,Vertex Motors,Customer receipt,TXN2300521,,119210,2931889
+2025-07-28,Owner drawings and tax,Proprietor,Drawings,TXN2300522,238600,,2693289
+2025-07-28,Receipt INV-1341,Vertex Motors,Customer receipt,TXN2300523,,141050,2834339
+2025-07-28,Receipt INV-1350,Vertex Motors,Customer receipt,TXN2300524,,112450,2946789
+2025-07-29,Receipt INV-1369,Vertex Motors,Customer receipt,TXN2300525,,121800,3068589
+2025-07-30,Receipt INV-1351,Vertex Motors,Customer receipt,TXN2300526,,113430,3182019
+2025-07-31,Receipt INV-1358,Orbit Tractors,Customer receipt,TXN2300527,,85450,3267469
+2025-07-31,Receipt INV-1368,Vertex Motors,Customer receipt,TXN2300528,,96580,3364049
+2025-08-01,Receipt INV-1377,Vertex Motors,Customer receipt,TXN2300529,,133400,3497449
+2025-08-01,Wages,Wages,Salaries,TXN2300530,275736,,3221713
+2025-08-03,Receipt INV-1375,Orbit Tractors,Customer receipt,TXN2300531,,79230,3300943
+2025-08-05,Factory rent,Factory rent,Rent,TXN2300532,91024,,3209919
+2025-08-06,Receipt INV-1354,Orbit Tractors,Customer receipt,TXN2300533,,105260,3315179
+2025-08-06,Receipt INV-1356,Orbit Tractors,Customer receipt,TXN2300534,,100180,3415359
+2025-08-08,Receipt INV-1353,Vertex Motors,Customer receipt,TXN2300535,,74460,3489819
+2025-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300536,862738,,2627081
+2025-08-10,Receipt INV-1385,Nova Gearworks,Customer receipt,TXN2300537,,266720,2893801
+2025-08-11,Receipt INV-1390,Kaveri Pumps,Customer receipt,TXN2300538,,118410,3012211
+2025-08-13,Receipt INV-1392,Prime Forge,Customer receipt,TXN2300539,,144920,3157131
+2025-08-14,Power bill,Power bill,Utilities,TXN2300540,71222,,3085909
+2025-08-14,Receipt INV-1384,Prime Forge,Customer receipt,TXN2300541,,103140,3189049
+2025-08-15,Receipt INV-1383,Kaveri Pumps,Customer receipt,TXN2300542,,106030,3295079
+2025-08-16,Receipt INV-1355,Vertex Motors,Customer receipt,TXN2300543,,152320,3447399
+2025-08-17,Receipt INV-1381,Vertex Motors,Customer receipt,TXN2300544,,88650,3536049
+2025-08-19,Receipt INV-1386,Kaveri Pumps,Customer receipt,TXN2300545,,121500,3657549
+2025-08-19,Receipt INV-1397,Kaveri Pumps,Customer receipt,TXN2300546,,59100,3716649
+2025-08-20,Transport,Transport,Logistics,TXN2300547,38725,,3677924
+2025-08-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300548,25815,,3652109
+2025-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300549,705877,,2946232
+2025-08-25,Receipt INV-1395,Vertex Motors,Customer receipt,TXN2300550,,62610,3008842
+2025-08-28,Owner drawings and tax,Proprietor,Drawings,TXN2300551,250600,,2758242
+2025-08-28,Receipt INV-1394,Vertex Motors,Customer receipt,TXN2300552,,57100,2815342
+2025-08-29,Receipt INV-1404,Prime Forge,Customer receipt,TXN2300553,,302740,3118082
+2025-09-01,Receipt INV-1379,Orbit Tractors,Customer receipt,TXN2300554,,134000,3252082
+2025-09-01,Wages,Wages,Salaries,TXN2300555,267904,,2984178
+2025-09-02,Receipt INV-1396,Vertex Motors,Customer receipt,TXN2300556,,85970,3070148
+2025-09-02,Receipt INV-1409,Kaveri Pumps,Customer receipt,TXN2300557,,72180,3142328
+2025-09-03,Receipt INV-1403,Kaveri Pumps,Customer receipt,TXN2300558,,50510,3192838
+2025-09-03,Receipt INV-1407,Nova Gearworks,Customer receipt,TXN2300559,,89450,3282288
+2025-09-05,Factory rent,Factory rent,Rent,TXN2300560,88870,,3193418
+2025-09-07,Receipt INV-1380,Vertex Motors,Customer receipt,TXN2300561,,176710,3370128
+2025-09-08,Receipt INV-1374,Orbit Tractors,Customer receipt,TXN2300562,,116590,3486718
+2025-09-10,Material purchase,Bharat Supplies,Materials,TXN2300563,913512,,2573206
+2025-09-10,Receipt INV-1398,Vertex Motors,Customer receipt,TXN2300564,,65930,2639136
+2025-09-13,Receipt INV-1382,Orbit Tractors,Customer receipt,TXN2300565,,164360,2803496
+2025-09-14,Power bill,Power bill,Utilities,TXN2300566,72033,,2731463
+2025-09-15,Receipt INV-1376,Orbit Tractors,Customer receipt,TXN2300567,,95340,2826803
+2025-09-15,Receipt INV-1402,Orbit Tractors,Customer receipt,TXN2300568,,119980,2946783
+2025-09-18,Receipt INV-1410,Orbit Tractors,Customer receipt,TXN2300569,,78190,3024973
+2025-09-20,Receipt INV-1408,Orbit Tractors,Customer receipt,TXN2300570,,90430,3115403
+2025-09-20,Transport,Transport,Logistics,TXN2300571,37831,,3077572
+2025-09-21,Receipt INV-1388,Orbit Tractors,Customer receipt,TXN2300572,,155870,3233442
+2025-09-21,Receipt INV-1405,Nova Gearworks,Customer receipt,TXN2300573,,75620,3309062
+2025-09-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300574,25092,,3283970
+2025-09-24,Receipt INV-1399,Orbit Tractors,Customer receipt,TXN2300575,,117120,3401090
+2025-09-25,Material purchase,Bharat Supplies,Materials,TXN2300576,747418,,2653672
+2025-09-25,Receipt INV-1415,Kaveri Pumps,Customer receipt,TXN2300577,,82340,2736012
+2025-09-25,Receipt INV-1423,Kaveri Pumps,Customer receipt,TXN2300578,,73930,2809942
+2025-09-26,Receipt INV-1389,Orbit Tractors,Customer receipt,TXN2300579,,134040,2943982
+2025-09-26,Receipt INV-1413,Orbit Tractors,Customer receipt,TXN2300580,,64330,3008312
+2025-09-27,Receipt INV-1378,Vertex Motors,Customer receipt,TXN2300581,,150650,3158962
+2025-09-27,Receipt INV-1426,Prime Forge,Customer receipt,TXN2300582,,170120,3329082
+2025-09-28,Owner drawings and tax,Proprietor,Drawings,TXN2300583,268200,,3060882
+2025-09-29,Receipt INV-1391,Vertex Motors,Customer receipt,TXN2300584,,115540,3176422
+2025-10-01,Receipt INV-1424,Prime Forge,Customer receipt,TXN2300585,,78740,3255162
+2025-10-01,Wages,Wages,Salaries,TXN2300586,273340,,2981822
+2025-10-03,Receipt INV-1400,Vertex Motors,Customer receipt,TXN2300587,,75260,3057082
+2025-10-05,Factory rent,Factory rent,Rent,TXN2300588,89334,,2967748
+2025-10-07,Receipt INV-1417,Kaveri Pumps,Customer receipt,TXN2300589,,76490,3044238
+2025-10-07,Receipt INV-1419,Kaveri Pumps,Customer receipt,TXN2300590,,74060,3118298
+2025-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300591,923801,,2194497
+2025-10-10,Receipt INV-1421,Vertex Motors,Customer receipt,TXN2300592,,183600,2378097
+2025-10-10,Receipt INV-1430,Prime Forge,Customer receipt,TXN2300593,,93370,2471467
+2025-10-12,Receipt INV-1393,Vertex Motors,Customer receipt,TXN2300594,,77560,2549027
+2025-10-14,Power bill,Power bill,Utilities,TXN2300595,71315,,2477712
+2025-10-14,Receipt INV-1387,Vertex Motors,Customer receipt,TXN2300596,,130790,2608502
+2025-10-16,Receipt INV-1414,Nova Gearworks,Customer receipt,TXN2300597,,57040,2665542
+2025-10-16,Receipt INV-1427,Kaveri Pumps,Customer receipt,TXN2300598,,79930,2745472
+2025-10-19,Receipt INV-1437,Kaveri Pumps,Customer receipt,TXN2300599,,110240,2855712
+2025-10-20,Transport,Transport,Logistics,TXN2300600,39005,,2816707
+2025-10-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300601,26113,,2790594
+2025-10-22,Receipt INV-1406,Orbit Tractors,Customer receipt,TXN2300602,,131480,2922074
+2025-10-23,Receipt INV-1436,Kaveri Pumps,Customer receipt,TXN2300603,,80860,3002934
+2025-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300604,755837,,2247097
+2025-10-25,Receipt INV-1401,Vertex Motors,Customer receipt,TXN2300605,,162030,2409127
+2025-10-28,Owner drawings and tax,Proprietor,Drawings,TXN2300606,254900,,2154227
+2025-10-29,Receipt INV-1443,Kaveri Pumps,Customer receipt,TXN2300607,,66230,2220457
+2025-10-30,Receipt INV-1425,Nova Gearworks,Customer receipt,TXN2300608,,87570,2308027
+2025-10-31,Receipt INV-1444,Prime Forge,Customer receipt,TXN2300609,,257000,2565027
+2025-10-31,Receipt INV-1445,Nova Gearworks,Customer receipt,TXN2300610,,92690,2657717
+2025-11-01,Receipt INV-1411,Vertex Motors,Customer receipt,TXN2300611,,124900,2782617
+2025-11-01,Wages,Wages,Salaries,TXN2300612,277046,,2505571
+2025-11-04,Receipt INV-1418,Vertex Motors,Customer receipt,TXN2300613,,185400,2690971
+2025-11-05,Factory rent,Factory rent,Rent,TXN2300614,89699,,2601272
+2025-11-05,Receipt INV-1438,Kaveri Pumps,Customer receipt,TXN2300615,,60860,2662132
+2025-11-08,Receipt INV-1434,Nova Gearworks,Customer receipt,TXN2300616,,128770,2790902
+2025-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300617,881708,,1909194
+2025-11-11,Receipt INV-1440,Orbit Tractors,Customer receipt,TXN2300618,,76080,1985274
+2025-11-13,Receipt INV-1412,Vertex Motors,Customer receipt,TXN2300619,,140370,2125644
+2025-11-13,Receipt INV-1431,Orbit Tractors,Customer receipt,TXN2300620,,104280,2229924
+2025-11-14,Power bill,Power bill,Utilities,TXN2300621,73357,,2156567
+2025-11-14,Receipt INV-1422,Orbit Tractors,Customer receipt,TXN2300622,,138510,2295077
+2025-11-18,Receipt INV-1416,Vertex Motors,Customer receipt,TXN2300623,,196340,2491417
+2025-11-20,Receipt INV-1454,Nova Gearworks,Customer receipt,TXN2300624,,59190,2550607
+2025-11-20,Transport,Transport,Logistics,TXN2300625,38338,,2512269
+2025-11-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300626,25264,,2487005
+2025-11-22,Receipt INV-1449,Kaveri Pumps,Customer receipt,TXN2300627,,101500,2588505
+2025-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300628,721397,,1867108
+2025-11-26,Receipt INV-1441,Vertex Motors,Customer receipt,TXN2300629,,179250,2046358
+2025-11-26,Receipt INV-1447,Kaveri Pumps,Customer receipt,TXN2300630,,57010,2103368
+2025-11-27,Receipt INV-1420,Vertex Motors,Customer receipt,TXN2300631,,190190,2293558
+2025-11-28,Owner drawings and tax,Proprietor,Drawings,TXN2300632,251700,,2041858
+2025-11-28,Receipt INV-1448,Kaveri Pumps,Customer receipt,TXN2300633,,104070,2145928
+2025-12-01,Receipt INV-1451,Nova Gearworks,Customer receipt,TXN2300634,,99670,2245598
+2025-12-01,Receipt INV-1452,Kaveri Pumps,Customer receipt,TXN2300635,,55900,2301498
+2025-12-01,Wages,Wages,Salaries,TXN2300636,276504,,2024994
+2025-12-02,Receipt INV-1439,Vertex Motors,Customer receipt,TXN2300637,,171190,2196184
+2025-12-02,Receipt INV-1458,Orbit Tractors,Customer receipt,TXN2300638,,67830,2264014
+2025-12-03,Receipt INV-1432,Vertex Motors,Customer receipt,TXN2300639,,225360,2489374
+2025-12-04,Receipt INV-1453,Orbit Tractors,Customer receipt,TXN2300640,,69910,2559284
+2025-12-05,Factory rent,Factory rent,Rent,TXN2300641,90119,,2469165
+2025-12-05,Receipt INV-1464,Prime Forge,Customer receipt,TXN2300642,,116270,2585435
+2025-12-09,Receipt INV-1429,Orbit Tractors,Customer receipt,TXN2300643,,106210,2691645
+2025-12-09,Receipt INV-1466,Kaveri Pumps,Customer receipt,TXN2300644,,132700,2824345
+2025-12-10,Material purchase,Bharat Supplies,Materials,TXN2300645,909526,,1914819
+2025-12-10,Receipt INV-1468,Nova Gearworks,Customer receipt,TXN2300646,,67840,1982659
+2025-12-13,Receipt INV-1428,Vertex Motors,Customer receipt,TXN2300647,,235920,2218579
+2025-12-14,Power bill,Power bill,Utilities,TXN2300648,73036,,2145543
+2025-12-14,Receipt INV-1442,Orbit Tractors,Customer receipt,TXN2300649,,115580,2261123
+2025-12-14,Receipt INV-1469,Prime Forge,Customer receipt,TXN2300650,,122650,2383773
+2025-12-14,Receipt INV-1470,Kaveri Pumps,Customer receipt,TXN2300651,,77790,2461563
+2025-12-15,Receipt INV-1463,Kaveri Pumps,Customer receipt,TXN2300652,,111810,2573373
+2025-12-16,Receipt INV-1467,Nova Gearworks,Customer receipt,TXN2300653,,78030,2651403
+2025-12-16,Receipt INV-1475,Kaveri Pumps,Customer receipt,TXN2300654,,132880,2784283
+2025-12-17,Receipt INV-1433,Orbit Tractors,Customer receipt,TXN2300655,,121120,2905403
+2025-12-19,Receipt INV-1435,Vertex Motors,Customer receipt,TXN2300656,,203240,3108643
+2025-12-20,Transport,Transport,Logistics,TXN2300657,38983,,3069660
+2025-12-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300658,26048,,3043612
+2025-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300659,744157,,2299455
+2025-12-25,Receipt INV-1479,Prime Forge,Customer receipt,TXN2300660,,57230,2356685
+2025-12-27,Receipt INV-1465,Nova Gearworks,Customer receipt,TXN2300661,,77870,2434555
+2025-12-27,Receipt INV-1483,Kaveri Pumps,Customer receipt,TXN2300662,,138060,2572615
+2025-12-28,Owner drawings and tax,Proprietor,Drawings,TXN2300663,259900,,2312715
+2025-12-30,Receipt INV-1474,Prime Forge,Customer receipt,TXN2300664,,87120,2399835
+2025-12-30,Receipt INV-1484,Prime Forge,Customer receipt,TXN2300665,,68040,2467875
+2026-01-01,Receipt INV-1476,Orbit Tractors,Customer receipt,TXN2300666,,71920,2539795
+2026-01-01,Wages,Wages,Salaries,TXN2300667,273043,,2266752
+2026-01-04,Receipt INV-1459,Orbit Tractors,Customer receipt,TXN2300668,,122090,2388842
+2026-01-04,Receipt INV-1472,Vertex Motors,Customer receipt,TXN2300669,,161250,2550092
+2026-01-05,Factory rent,Factory rent,Rent,TXN2300670,90746,,2459346
+2026-01-07,Receipt INV-1488,Prime Forge,Customer receipt,TXN2300671,,42280,2501626
+2026-01-10,Material purchase,Bharat Supplies,Materials,TXN2300672,897356,,1604270
+2026-01-10,Receipt INV-1482,Orbit Tractors,Customer receipt,TXN2300673,,93910,1698180
+2026-01-10,Receipt INV-1489,Prime Forge,Customer receipt,TXN2300674,,82640,1780820
+2026-01-12,Receipt INV-1460,Orbit Tractors,Customer receipt,TXN2300675,,88410,1869230
+2026-01-14,Power bill,Power bill,Utilities,TXN2300676,73135,,1796095
+2026-01-15,Receipt INV-1450,Vertex Motors,Customer receipt,TXN2300677,,175770,1971865
+2026-01-15,Receipt INV-1492,Prime Forge,Customer receipt,TXN2300678,,79470,2051335
+2026-01-17,Receipt INV-1455,Vertex Motors,Customer receipt,TXN2300679,,160000,2211335
+2026-01-19,Receipt INV-1456,Vertex Motors,Customer receipt,TXN2300680,,207280,2418615
+2026-01-20,Transport,Transport,Logistics,TXN2300681,38561,,2380054
+2026-01-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300682,25876,,2354178
+2026-01-23,Receipt INV-1446,Vertex Motors,Customer receipt,TXN2300683,,141170,2495348
+2026-01-23,Receipt INV-1490,Vertex Motors,Customer receipt,TXN2300684,,154710,2650058
+2026-01-24,Receipt INV-1500,Prime Forge,Customer receipt,TXN2300685,,81890,2731948
+2026-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300686,734201,,1997747
+2026-01-25,Receipt INV-1503,Kaveri Pumps,Customer receipt,TXN2300687,,75760,2073507
+2026-01-26,Receipt INV-1485,Nova Gearworks,Customer receipt,TXN2300688,,137070,2210577
+2026-01-26,Receipt INV-1504,Prime Forge,Customer receipt,TXN2300689,,120640,2331217
+2026-01-26,Receipt INV-1505,Nova Gearworks,Customer receipt,TXN2300690,,104800,2436017
+2026-01-28,Owner drawings and tax,Proprietor,Drawings,TXN2300691,264000,,2172017
+2026-01-29,Receipt INV-1462,Orbit Tractors,Customer receipt,TXN2300692,,97850,2269867
+2026-02-01,Receipt INV-1508,Kaveri Pumps,Customer receipt,TXN2300693,,80190,2350057
+2026-02-01,Wages,Wages,Salaries,TXN2300694,280417,,2069640
+2026-02-05,Factory rent,Factory rent,Rent,TXN2300695,90945,,1978695
+2026-02-05,Receipt INV-1471,Orbit Tractors,Customer receipt,TXN2300696,,139960,2118655
+2026-02-06,Receipt INV-1477,Orbit Tractors,Customer receipt,TXN2300697,,68300,2186955
+2026-02-09,Receipt INV-1461,Vertex Motors,Customer receipt,TXN2300698,,162860,2349815
+2026-02-10,Material purchase,Bharat Supplies,Materials,TXN2300699,963191,,1386624
+2026-02-10,Receipt INV-1457,Vertex Motors,Customer receipt,TXN2300700,,183880,1570504
+2026-02-10,Receipt INV-1497,Kaveri Pumps,Customer receipt,TXN2300701,,202660,1773164
+2026-02-10,Receipt INV-1513,Prime Forge,Customer receipt,TXN2300702,,100780,1873944
+2026-02-12,Receipt INV-1511,Nova Gearworks,Customer receipt,TXN2300703,,65770,1939714
+2026-02-13,Receipt INV-1478,Vertex Motors,Customer receipt,TXN2300704,,256500,2196214
+2026-02-13,Receipt INV-1494,Nova Gearworks,Customer receipt,TXN2300705,,91050,2287264
+2026-02-14,Power bill,Power bill,Utilities,TXN2300706,74387,,2212877
+2026-02-18,Receipt INV-1506,Kaveri Pumps,Customer receipt,TXN2300707,,119130,2332007
+2026-02-19,Receipt INV-1487,Orbit Tractors,Customer receipt,TXN2300708,,162920,2494927
+2026-02-20,Transport,Transport,Logistics,TXN2300709,38352,,2456575
+2026-02-21,Receipt INV-1507,Orbit Tractors,Customer receipt,TXN2300710,,101730,2558305
+2026-02-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300711,25444,,2532861
+2026-02-23,Receipt INV-1518,Nova Gearworks,Customer receipt,TXN2300712,,98390,2631251
+2026-02-24,Receipt INV-1510,Orbit Tractors,Customer receipt,TXN2300713,,63770,2695021
+2026-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300714,788065,,1906956
+2026-02-25,Receipt INV-1514,Orbit Tractors,Customer receipt,TXN2300715,,53300,1960256
+2026-02-28,Owner drawings and tax,Proprietor,Drawings,TXN2300716,269400,,1690856
+2026-02-28,Receipt INV-1473,Vertex Motors,Customer receipt,TXN2300717,,277980,1968836
+2026-02-28,Receipt INV-1486,Orbit Tractors,Customer receipt,TXN2300718,,135730,2104566
+2026-03-01,Wages,Wages,Salaries,TXN2300719,274605,,1829961
+2026-03-02,Receipt INV-1480,Orbit Tractors,Customer receipt,TXN2300720,,75600,1905561
+2026-03-03,Receipt INV-1525,Nova Gearworks,Customer receipt,TXN2300721,,330730,2236291
+2026-03-05,Factory rent,Factory rent,Rent,TXN2300722,91709,,2144582
+2026-03-06,Receipt INV-1519,Prime Forge,Customer receipt,TXN2300723,,104190,2248772
+2026-03-06,Receipt INV-1520,Orbit Tractors,Customer receipt,TXN2300724,,72770,2321542
+2026-03-06,Receipt INV-1523,Kaveri Pumps,Customer receipt,TXN2300725,,320010,2641552
+2026-03-06,Receipt INV-1524,Prime Forge,Customer receipt,TXN2300726,,108830,2750382
+2026-03-10,Material purchase,Bharat Supplies,Materials,TXN2300727,1103566,,1646816
+2026-03-10,Receipt INV-1481,Vertex Motors,Customer receipt,TXN2300728,,132480,1779296
+2026-03-12,Receipt INV-1495,Orbit Tractors,Customer receipt,TXN2300729,,166280,1945576
+2026-03-14,Power bill,Power bill,Utilities,TXN2300730,74718,,1870858
+2026-03-14,Receipt INV-1502,Orbit Tractors,Customer receipt,TXN2300731,,53420,1924278
+2026-03-15,Receipt INV-1517,Kaveri Pumps,Customer receipt,TXN2300732,,100000,2024278
+2026-03-15,Receipt INV-1522,Orbit Tractors,Customer receipt,TXN2300733,,56970,2081248
+2026-03-20,Transport,Transport,Logistics,TXN2300734,39056,,2042192
+2026-03-21,Receipt INV-1496,Vertex Motors,Customer receipt,TXN2300735,,136860,2179052
+2026-03-21,Receipt INV-1537,Prime Forge,Customer receipt,TXN2300736,,59730,2238782
+2026-03-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300737,26501,,2212281
+2026-03-22,Receipt INV-1499,Vertex Motors,Customer receipt,TXN2300738,,86890,2299171
+2026-03-25,Material purchase,Bharat Supplies,Materials,TXN2300739,902918,,1396253
+2026-03-25,Receipt INV-1538,Prime Forge,Customer receipt,TXN2300740,,51640,1447893
+2026-03-26,Cash withdrawal,Self,Miscellaneous,TXN2300741,166500,,1281393
+2026-03-26,Receipt INV-1526,Orbit Tractors,Customer receipt,TXN2300742,,82630,1364023
+2026-03-28,Owner drawings and tax,Proprietor,Drawings,TXN2300743,301600,,1062423
+2026-03-28,Receipt INV-1509,Orbit Tractors,Customer receipt,TXN2300744,,97130,1159553
+2026-03-28,Receipt INV-1543,Kaveri Pumps,Customer receipt,TXN2300745,,71650,1231203
+2026-03-29,Receipt INV-1493,Vertex Motors,Customer receipt,TXN2300746,,149480,1380683
+2026-03-30,Receipt INV-1531,Vertex Motors,Customer receipt,TXN2300747,,138880,1519563
+2026-03-30,Receipt INV-1544,Prime Forge,Customer receipt,TXN2300748,,95970,1615533
+2026-03-31,Receipt INV-1533,Prime Forge,Customer receipt,TXN2300749,,91510,1707043
+2026-04-01,Wages,Wages,Salaries,TXN2300750,275740,,1431303
+2026-04-02,Receipt INV-1546,Prime Forge,Customer receipt,TXN2300751,,133350,1564653
+2026-04-05,Factory rent,Factory rent,Rent,TXN2300752,93544,,1471109
+2026-04-05,Receipt INV-1545,Nova Gearworks,Customer receipt,TXN2300753,,69700,1540809
+2026-04-09,Receipt INV-1501,Vertex Motors,Customer receipt,TXN2300754,,340370,1881179
+2026-04-09,Receipt INV-1539,Vertex Motors,Customer receipt,TXN2300755,,112380,1993559
+2026-04-10,Material purchase,Bharat Supplies,Materials,TXN2300756,940330,,1053229
+2026-04-11,Receipt INV-1498,Vertex Motors,Customer receipt,TXN2300757,,151460,1204689
+2026-04-14,Power bill,Power bill,Utilities,TXN2300758,73491,,1131198
+2026-04-14,Receipt INV-1550,Kaveri Pumps,Customer receipt,TXN2300759,,87630,1218828
+2026-04-16,Receipt INV-1491,Vertex Motors,Customer receipt,TXN2300760,,158020,1376848
+2026-04-19,Receipt INV-1552,Kaveri Pumps,Customer receipt,TXN2300761,,91880,1468728
+2026-04-20,Transport,Transport,Logistics,TXN2300762,39874,,1428854
+2026-04-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300763,26151,,1402703
+2026-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300764,769361,,633342
+2026-04-25,Receipt INV-1560,Kaveri Pumps,Customer receipt,TXN2300765,,152050,785392
+2026-04-27,Receipt INV-1556,Nova Gearworks,Customer receipt,TXN2300766,,110200,895592
+2026-04-28,Owner drawings and tax,Proprietor,Drawings,TXN2300767,259600,,635992
+2026-04-29,Receipt INV-1559,Prime Forge,Customer receipt,TXN2300768,,125000,760992
+2026-05-01,Wages,Wages,Salaries,TXN2300769,278180,,482812
+2026-05-02,Receipt INV-1564,Prime Forge,Customer receipt,TXN2300770,,80920,563732
+2026-05-04,Receipt INV-1516,Orbit Tractors,Customer receipt,TXN2300771,,73640,637372
+2026-05-04,Receipt INV-1534,Orbit Tractors,Customer receipt,TXN2300772,,122820,760192
+2026-05-05,Factory rent,Factory rent,Rent,TXN2300773,92203,,667989
+2026-05-05,Receipt INV-1554,Vertex Motors,Customer receipt,TXN2300774,,175880,843869
+2026-05-06,Receipt INV-1515,Vertex Motors,Customer receipt,TXN2300775,,284480,1128349
+2026-05-06,Receipt INV-1529,Orbit Tractors,Customer receipt,TXN2300776,,115510,1243859
+2026-05-07,Receipt INV-1527,Orbit Tractors,Customer receipt,TXN2300777,,118520,1362379
+2026-05-07,Receipt INV-1558,Orbit Tractors,Customer receipt,TXN2300778,,121970,1484349
+2026-05-07,Receipt INV-1567,Prime Forge,Customer receipt,TXN2300779,,69870,1554219
+2026-05-08,Receipt INV-1528,Orbit Tractors,Customer receipt,TXN2300780,,99590,1653809
+2026-05-09,Receipt INV-1565,Nova Gearworks,Customer receipt,TXN2300781,,119250,1773059
+2026-05-09,Receipt INV-1572,Kaveri Pumps,Customer receipt,TXN2300782,,197460,1970519
+2026-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300783,902668,,1067851
+2026-05-13,Receipt INV-1569,Prime Forge,Customer receipt,TXN2300784,,56670,1124521
+2026-05-13,Receipt INV-1574,Prime Forge,Customer receipt,TXN2300785,,66050,1190571
+2026-05-14,Power bill,Power bill,Utilities,TXN2300786,74801,,1115770
+2026-05-20,Receipt INV-1521,Vertex Motors,Customer receipt,TXN2300787,,143000,1258770
+2026-05-20,Receipt INV-1536,Vertex Motors,Customer receipt,TXN2300788,,110740,1369510
+2026-05-20,Transport,Transport,Logistics,TXN2300789,39467,,1330043
+2026-05-21,Receipt INV-1549,Nova Gearworks,Customer receipt,TXN2300790,,79660,1409703
+2026-05-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300791,26472,,1383231
+2026-05-24,Receipt INV-1563,Kaveri Pumps,Customer receipt,TXN2300792,,238580,1621811
+2026-05-24,Receipt INV-1568,Vertex Motors,Customer receipt,TXN2300793,,73520,1695331
+2026-05-24,Receipt INV-1570,Vertex Motors,Customer receipt,TXN2300794,,91240,1786571
+2026-05-25,Material purchase,Bharat Supplies,Materials,TXN2300795,738547,,1048024
+2026-05-25,Receipt INV-1579,Prime Forge,Customer receipt,TXN2300796,,86410,1134434
+2026-05-28,Owner drawings and tax,Proprietor,Drawings,TXN2300797,260500,,873934
+2026-05-28,Receipt INV-1540,Vertex Motors,Customer receipt,TXN2300798,,136300,1010234
+2026-05-30,Receipt INV-1512,Vertex Motors,Customer receipt,TXN2300799,,380420,1390654
+2026-05-30,Receipt INV-1530,Vertex Motors,Customer receipt,TXN2300800,,115350,1506004
+2026-06-01,Wages,Wages,Salaries,TXN2300801,278881,,1227123
+2026-06-05,Factory rent,Factory rent,Rent,TXN2300802,93140,,1133983
+2026-06-06,Receipt INV-1578,Vertex Motors,Customer receipt,TXN2300803,,87110,1221093
+2026-06-07,Receipt INV-1532,Vertex Motors,Customer receipt,TXN2300804,,137940,1359033
+2026-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300805,885651,,473382
+2026-06-10,Receipt INV-1535,Vertex Motors,Customer receipt,TXN2300806,,88010,561392
+2026-06-10,Receipt INV-1590,Kaveri Pumps,Customer receipt,TXN2300807,,140750,702142
+2026-06-10,Receipt INV-1593,Prime Forge,Customer receipt,TXN2300808,,132510,834652
+2026-06-12,Receipt INV-1542,Orbit Tractors,Customer receipt,TXN2300809,,176240,1010892
+2026-06-14,Power bill,Power bill,Utilities,TXN2300810,75471,,935421
+2026-06-17,Receipt INV-1584,Prime Forge,Customer receipt,TXN2300811,,216600,1152021
+2026-06-18,Receipt INV-1548,Orbit Tractors,Customer receipt,TXN2300812,,150180,1302201
+2026-06-20,Receipt INV-1583,Kaveri Pumps,Customer receipt,TXN2300813,,92800,1395001
+2026-06-20,Transport,Transport,Logistics,TXN2300814,39331,,1355670
+2026-06-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300815,25976,,1329694
+2026-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300816,724623,,605071
+2026-06-27,Receipt INV-1541,Vertex Motors,Customer receipt,TXN2300817,,138340,743411
+2026-06-27,Receipt INV-1553,Orbit Tractors,Customer receipt,TXN2300818,,168500,911911
+2026-06-27,Receipt INV-1604,Prime Forge,Customer receipt,TXN2300819,,394550,1306461
+2026-06-28,Owner drawings and tax,Proprietor,Drawings,TXN2300820,264400,,1042061
+2026-07-01,Wages,Wages,Salaries,TXN2300821,284052,,758009
+2026-07-03,Receipt INV-1551,Vertex Motors,Customer receipt,TXN2300822,,250250,1008259
+2026-07-03,Receipt INV-1566,Orbit Tractors,Customer receipt,TXN2300823,,228430,1236689
+2026-07-05,Factory rent,Factory rent,Rent,TXN2300824,94469,,1142220
+2026-07-05,Receipt INV-1562,Orbit Tractors,Customer receipt,TXN2300825,,223020,1365240
+2026-07-06,Receipt INV-1555,Vertex Motors,Customer receipt,TXN2300826,,176280,1541520
+2026-07-10,Material purchase,Bharat Supplies,Materials,TXN2300827,976020,,565500
+2026-07-10,Receipt INV-1580,Nova Gearworks,Customer receipt,TXN2300828,,129960,695460
+2026-07-12,Receipt INV-1585,Nova Gearworks,Customer receipt,TXN2300829,,155170,850630
+2026-07-12,Receipt INV-1598,Kaveri Pumps,Customer receipt,TXN2300830,,122210,972840
+2026-07-12,Receipt INV-1599,Orbit Tractors,Customer receipt,TXN2300831,,59730,1032570
+2026-07-13,Receipt INV-1557,Vertex Motors,Customer receipt,TXN2300832,,221670,1254240
+2026-07-14,Power bill,Power bill,Utilities,TXN2300833,74123,,1180117
+2026-07-15,Receipt INV-1601,Vertex Motors,Customer receipt,TXN2300834,,99380,1279497
+2026-07-16,Receipt INV-1547,Vertex Motors,Customer receipt,TXN2300835,,248850,1528347
+2026-07-17,Receipt INV-1575,Vertex Motors,Customer receipt,TXN2300836,,105140,1633487
+2026-07-17,Receipt INV-1597,Nova Gearworks,Customer receipt,TXN2300837,,108490,1741977
+2026-07-18,Receipt INV-1616,Kaveri Pumps,Customer receipt,TXN2300838,,150550,1892527
+2026-07-20,Transport,Transport,Logistics,TXN2300839,39527,,1853000
+2026-07-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300840,25856,,1827144
+2026-07-22,Receipt INV-1561,Vertex Motors,Customer receipt,TXN2300841,,102930,1930074
+2026-07-22,Receipt INV-1609,Orbit Tractors,Customer receipt,TXN2300842,,95060,2025134
+2026-07-23,Receipt INV-1571,Vertex Motors,Customer receipt,TXN2300843,,121310,2146444
+2026-07-23,Receipt INV-1603,Kaveri Pumps,Customer receipt,TXN2300844,,169130,2315574
+2026-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300845,798561,,1517013
+2026-07-25,Receipt INV-1610,Vertex Motors,Customer receipt,TXN2300846,,64850,1581863
+2026-07-27,Urgent advance,Quick Deal Agency,Miscellaneous,TXN2300847,407000,,1174863
+2026-07-28,Owner drawings and tax,Proprietor,Drawings,TXN2300848,273300,,901563
+2026-07-31,Receipt INV-1576,Orbit Tractors,Customer receipt,TXN2300849,,161510,1063073
+2026-08-01,Wages,Wages,Salaries,TXN2300850,282612,,780461
+2026-08-02,Receipt INV-1577,Vertex Motors,Customer receipt,TXN2300851,,103350,883811
+2026-08-05,Factory rent,Factory rent,Rent,TXN2300852,92487,,791324
+2026-08-05,Receipt INV-1605,Nova Gearworks,Customer receipt,TXN2300853,,163870,955194
+2026-08-05,Receipt INV-1614,Vertex Motors,Customer receipt,TXN2300854,,68360,1023554
+2026-08-06,Receipt INV-1618,Orbit Tractors,Customer receipt,TXN2300855,,93020,1116574
+2026-08-08,Receipt INV-1573,Vertex Motors,Customer receipt,TXN2300856,,106110,1222684
+2026-08-08,Receipt INV-1582,Orbit Tractors,Customer receipt,TXN2300857,,89570,1312254
+2026-08-08,Receipt INV-1627,Prime Forge,Customer receipt,TXN2300858,,103890,1416144
+2026-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300859,962915,,453229
+2026-08-14,Power bill,Power bill,Utilities,TXN2300860,73770,,379459
+2026-08-14,Receipt INV-1581,Vertex Motors,Customer receipt,TXN2300861,,199080,578539
+2026-08-15,Receipt INV-1587,Orbit Tractors,Customer receipt,TXN2300862,,101290,679829
+2026-08-19,Receipt INV-1589,Orbit Tractors,Customer receipt,TXN2300863,,57500,737329
+2026-08-20,Transport,Transport,Logistics,TXN2300864,39500,,697829
+2026-08-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300865,26290,,671539
+2026-08-22,Receipt INV-1592,Orbit Tractors,Customer receipt,TXN2300866,,94770,766309
+2026-08-22,Receipt INV-1594,Vertex Motors,Customer receipt,TXN2300867,,128970,895279
+2026-08-22,Receipt INV-1600,Orbit Tractors,Customer receipt,TXN2300868,,88200,983479
+2026-08-22,Receipt INV-1624,Prime Forge,Customer receipt,TXN2300869,,147750,1131229
+2026-08-22,Receipt INV-1638,Kaveri Pumps,Customer receipt,TXN2300870,,64890,1196119
+2026-08-24,Receipt INV-1595,Orbit Tractors,Customer receipt,TXN2300871,,85450,1281569
+2026-08-24,Receipt INV-1635,Kaveri Pumps,Customer receipt,TXN2300872,,71710,1353279
+2026-08-25,Material purchase,Bharat Supplies,Materials,TXN2300873,787839,,565440
+2026-08-26,Receipt INV-1617,Nova Gearworks,Customer receipt,TXN2300874,,154860,720300
+2026-08-26,Receipt INV-1639,Prime Forge,Customer receipt,TXN2300875,,93700,814000
+2026-08-27,Receipt INV-1623,Kaveri Pumps,Customer receipt,TXN2300876,,119660,933660
+2026-08-28,Owner drawings and tax,Proprietor,Drawings,TXN2300877,276300,,657360
+2026-08-29,Receipt INV-1644,Prime Forge,Customer receipt,TXN2300878,,69020,726380
+2026-08-30,Receipt INV-1643,Kaveri Pumps,Customer receipt,TXN2300879,,354340,1080720
+2026-09-01,Wages,Wages,Salaries,TXN2300880,284322,,796398
+2026-09-03,Receipt INV-1606,Orbit Tractors,Customer receipt,TXN2300881,,149260,945658
+2026-09-05,Factory rent,Factory rent,Rent,TXN2300882,91960,,853698
+2026-09-06,Receipt INV-1596,Vertex Motors,Customer receipt,TXN2300883,,114130,967828
+2026-09-08,Receipt INV-1625,Nova Gearworks,Customer receipt,TXN2300884,,84900,1052728
+2026-09-10,Material purchase,Bharat Supplies,Materials,TXN2300885,1071925,,-19197
+2026-09-10,Receipt INV-1588,Vertex Motors,Customer receipt,TXN2300886,,162230,143033
+2026-09-10,Receipt INV-1591,Vertex Motors,Customer receipt,TXN2300887,,117080,260113
+2026-09-10,Receipt INV-1646,Prime Forge,Customer receipt,TXN2300888,,95000,355113
+2026-09-11,Receipt INV-1633,Kaveri Pumps,Customer receipt,TXN2300889,,145880,500993
+2026-09-14,Power bill,Power bill,Utilities,TXN2300890,74280,,426713
+2026-09-14,Receipt INV-1602,Orbit Tractors,Customer receipt,TXN2300891,,152360,579073
+2026-09-14,Receipt INV-1607,Vertex Motors,Customer receipt,TXN2300892,,92850,671923
+2026-09-14,Receipt INV-1651,Prime Forge,Customer receipt,TXN2300893,,76880,748803
+2026-09-18,Receipt INV-1586,Vertex Motors,Customer receipt,TXN2300894,,191380,940183
+2026-09-18,Receipt INV-1654,Prime Forge,Customer receipt,TXN2300895,,52590,992773
+2026-09-20,Transport,Transport,Logistics,TXN2300896,39918,,952855
+2026-09-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300897,26059,,926796
+2026-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300898,877030,,49766
+2026-09-27,Receipt INV-1632,Nova Gearworks,Customer receipt,TXN2300899,,91540,141306
+2026-09-27,Receipt INV-1660,Prime Forge,Customer receipt,TXN2300900,,49300,190606
+2026-09-28,Owner drawings and tax,Proprietor,Drawings,TXN2300901,311100,,-120494
+2026-09-30,Receipt INV-1663,Kaveri Pumps,Customer receipt,TXN2300902,,75570,-44924
+2026-09-30,Receipt INV-1664,Prime Forge,Customer receipt,TXN2300903,,169370,124446
+2026-10-01,Wages,Wages,Salaries,TXN2300904,285251,,-160805
+2026-10-02,Receipt INV-1634,Nova Gearworks,Customer receipt,TXN2300905,,60250,-100555
+2026-10-04,Receipt INV-1615,Vertex Motors,Customer receipt,TXN2300906,,84830,-15725
+2026-10-05,Factory rent,Factory rent,Rent,TXN2300907,92980,,-108705
+2026-10-07,Receipt INV-1611,Vertex Motors,Customer receipt,TXN2300908,,113270,4565
+2026-10-08,Receipt INV-1612,Vertex Motors,Customer receipt,TXN2300909,,77540,82105
+2026-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300910,993495,,-911390
+2026-10-10,Receipt INV-1672,Kaveri Pumps,Customer receipt,TXN2300911,,88170,-823220
+2026-10-11,Receipt INV-1608,Vertex Motors,Customer receipt,TXN2300912,,68820,-754400
+2026-10-11,Receipt INV-1613,Vertex Motors,Customer receipt,TXN2300913,,112400,-642000
+2026-10-11,Receipt INV-1621,Vertex Motors,Customer receipt,TXN2300914,,162280,-479720
+2026-10-11,Receipt INV-1673,Kaveri Pumps,Customer receipt,TXN2300915,,98270,-381450
+2026-10-14,Power bill,Power bill,Utilities,TXN2300916,74141,,-455591
+2026-10-15,Receipt INV-1645,Nova Gearworks,Customer receipt,TXN2300917,,96340,-359251
+2026-10-15,Receipt INV-1662,Orbit Tractors,Customer receipt,TXN2300918,,218910,-140341
+2026-10-16,Receipt INV-1622,Orbit Tractors,Customer receipt,TXN2300919,,123180,-17161
+2026-10-16,Receipt INV-1674,Prime Forge,Customer receipt,TXN2300920,,150660,133499
+2026-10-18,Receipt INV-1671,Orbit Tractors,Customer receipt,TXN2300921,,155950,289449
+2026-10-19,Receipt INV-1666,Vertex Motors,Customer receipt,TXN2300922,,209500,498949
+2026-10-20,Receipt INV-1667,Vertex Motors,Customer receipt,TXN2300923,,141360,640309
+2026-10-20,Transport,Transport,Logistics,TXN2300924,39553,,600756
+2026-10-21,Receipt INV-1620,Vertex Motors,Customer receipt,TXN2300925,,76830,677586
+2026-10-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300926,26825,,650761
+2026-10-22,Receipt INV-1679,Kaveri Pumps,Customer receipt,TXN2300927,,83650,734411
+2026-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN2300928,812859,,-78448
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN2300929,111000,,-189448
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN2300930,111000,,-300448
+2026-10-25,Receipt INV-1619,Vertex Motors,Customer receipt,TXN2300931,,112980,-187468
+2026-10-28,Owner drawings and tax,Proprietor,Drawings,TXN2300932,303900,,-491368
+2026-10-30,Receipt INV-1675,Vertex Motors,Customer receipt,TXN2300933,,132250,-359118
+2026-11-01,Receipt INV-1683,Kaveri Pumps,Customer receipt,TXN2300934,,227650,-131468
+2026-11-01,Wages,Wages,Salaries,TXN2300935,287423,,-418891
+2026-11-02,Receipt INV-1630,Vertex Motors,Customer receipt,TXN2300936,,279610,-139281
+2026-11-04,Receipt INV-1640,Orbit Tractors,Customer receipt,TXN2300937,,131080,-8201
+2026-11-05,Factory rent,Factory rent,Rent,TXN2300938,93849,,-102050
+2026-11-05,Receipt INV-1631,Orbit Tractors,Customer receipt,TXN2300939,,94340,-7710
+2026-11-05,Receipt INV-1668,Kaveri Pumps,Customer receipt,TXN2300940,,68290,60580
+2026-11-07,Receipt INV-1649,Orbit Tractors,Customer receipt,TXN2300941,,78400,138980
+2026-11-08,Receipt INV-1665,Nova Gearworks,Customer receipt,TXN2300942,,159360,298340
+2026-11-09,Receipt INV-1636,Orbit Tractors,Customer receipt,TXN2300943,,119860,418200
+2026-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN2300944,1016573,,-598373
+2026-11-10,Receipt INV-1677,Orbit Tractors,Customer receipt,TXN2300945,,149460,-448913
+2026-11-10,Receipt INV-1684,Prime Forge,Customer receipt,TXN2300946,,186620,-262293
+2026-11-11,Receipt INV-1626,Vertex Motors,Customer receipt,TXN2300947,,215450,-46843
+2026-11-11,Receipt INV-1637,Orbit Tractors,Customer receipt,TXN2300948,,163870,117027
+2026-11-11,Receipt INV-1656,Nova Gearworks,Customer receipt,TXN2300949,,80440,197467
+2026-11-11,Receipt INV-1670,Nova Gearworks,Customer receipt,TXN2300950,,146390,343857
+2026-11-13,Receipt INV-1659,Nova Gearworks,Customer receipt,TXN2300951,,57410,401267
+2026-11-14,Power bill,Power bill,Utilities,TXN2300952,75010,,326257
+2026-11-16,Receipt INV-1629,Vertex Motors,Customer receipt,TXN2300953,,151640,477897
+2026-11-16,Receipt INV-1691,Prime Forge,Customer receipt,TXN2300954,,130490,608387
+2026-11-17,Receipt INV-1695,Nova Gearworks,Customer receipt,TXN2300955,,77610,685997
+2026-11-18,Receipt INV-1628,Vertex Motors,Customer receipt,TXN2300956,,153170,839167
+2026-11-19,Receipt INV-1682,Orbit Tractors,Customer receipt,TXN2300957,,222740,1061907
+2026-11-20,Transport,Transport,Logistics,TXN2300958,40632,,1021275
+2026-11-22,Machine maintenance,Machine maintenance,Maintenance,TXN2300959,26376,,994899
+2026-11-24,Receipt INV-1697,Kaveri Pumps,Customer receipt,TXN2300960,,189560,1184459
+2026-11-25,Material purchase,Bharat Supplies,Materials,TXN2300961,831741,,352718
+2026-11-25,Receipt INV-1642,Orbit Tractors,Customer receipt,TXN2300962,,111960,464678
+2026-11-25,Receipt INV-1680,Kaveri Pumps,Customer receipt,TXN2300963,,69870,534548
+2026-11-28,Owner drawings and tax,Proprietor,Drawings,TXN2300964,285800,,248748
+2026-11-28,Receipt INV-1694,Orbit Tractors,Customer receipt,TXN2300965,,211650,460398
+2026-11-30,Receipt INV-1647,Orbit Tractors,Customer receipt,TXN2300966,,109860,570258

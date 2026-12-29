@@ -1,5 +1,6 @@
 """SQLite storage with salted passwords and owner checks on every workspace action."""
 from contextlib import contextmanager
+import hashlib
 from hashlib import pbkdf2_hmac
 import hmac
 import json
@@ -33,6 +34,9 @@ class Store:
                     decision TEXT NOT NULL, notes TEXT NOT NULL,
                     updated_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
                     PRIMARY KEY(business_id, row_id));
+                CREATE TABLE IF NOT EXISTS sessions (
+                    token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+                    expires_at REAL NOT NULL);
             """)
         try:
             self.path.chmod(0o600)
@@ -70,6 +74,26 @@ class Store:
         except sqlite3.IntegrityError:
             raise ValueError("That username is unavailable.") from None
 
+    # ---- demo visitors: throwaway accounts that can never be signed in to with a password ----
+    DEMO = "!demo"  # not a hex digest, so it can never equal a real password hash
+
+    def create_demo(self, names, keep=200):
+        with self.connection() as db:
+            old = [r["id"] for r in db.execute("SELECT id FROM users WHERE digest=? ORDER BY id DESC LIMIT -1 OFFSET ?",
+                                               (self.DEMO, keep - 1))]
+            for user_id in old:
+                owned = "(SELECT id FROM businesses WHERE user_id=?)"
+                db.execute(f"DELETE FROM runs WHERE business_id IN {owned}", (user_id,))
+                db.execute(f"DELETE FROM reviews WHERE business_id IN {owned}", (user_id,))
+                for table in ("businesses", "sessions"):
+                    db.execute(f"DELETE FROM {table} WHERE user_id=?", (user_id,))
+                db.execute("DELETE FROM users WHERE id=?", (user_id,))
+            username = f"guest-{secrets.token_hex(4)}"
+            user_id = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
+                                 (username, secrets.token_bytes(32).hex(), self.DEMO, 1)).lastrowid
+            db.executemany("INSERT INTO businesses(user_id,name) VALUES(?,?)", [(user_id, n) for n in names])
+        return {"id": user_id, "username": username}
+
     def login(self, username, password):
         username = username.strip().lower()
         now = time.time()
@@ -89,6 +113,33 @@ class Store:
             db.execute("DELETE FROM login_attempts WHERE username=?", (username,))
             return {"id": user["id"], "username": user["username"]}, None
 
+    # ---- API sessions: only a SHA-256 hash of the random token is stored ----
+    @staticmethod
+    def _token_hash(token):
+        return hashlib.sha256(token.encode()).hexdigest()
+
+    def create_session(self, user_id, ttl_seconds=7 * 24 * 3600):
+        token = secrets.token_urlsafe(32)
+        now = time.time()
+        with self.connection() as db:
+            db.execute("DELETE FROM sessions WHERE expires_at < ?", (now,))
+            db.execute("INSERT INTO sessions(token_hash,user_id,expires_at) VALUES(?,?,?)",
+                       (self._token_hash(token), user_id, now + ttl_seconds))
+        return token
+
+    def session_user(self, token):
+        if not token:
+            return None
+        with self.connection() as db:
+            row = db.execute("""SELECT u.id, u.username FROM sessions s JOIN users u ON u.id=s.user_id
+                WHERE s.token_hash=? AND s.expires_at>?""", (self._token_hash(token), time.time())).fetchone()
+            return dict(row) if row else None
+
+    def delete_session(self, token):
+        if token:
+            with self.connection() as db:
+                db.execute("DELETE FROM sessions WHERE token_hash=?", (self._token_hash(token),))
+
     def businesses(self, user_id):
         with self.connection() as db:
             return [dict(r) for r in db.execute("SELECT id,name FROM businesses WHERE user_id=? ORDER BY name", (user_id,))]
@@ -102,6 +153,25 @@ class Store:
                 return db.execute("INSERT INTO businesses(user_id,name) VALUES(?,?)", (user_id, name)).lastrowid
             except sqlite3.IntegrityError:
                 raise ValueError("A workspace with that name already exists.") from None
+
+    def rename_business(self, user_id, business_id, name):
+        name = name.strip()
+        if not name or len(name) > 120:
+            raise ValueError("Enter a business name of 1–120 characters.")
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            try:
+                db.execute("UPDATE businesses SET name=? WHERE id=? AND user_id=?", (name, business_id, user_id))
+            except sqlite3.IntegrityError:
+                raise ValueError("A workspace with that name already exists.") from None
+            return {"id": business_id, "name": name}
+
+    def delete_business(self, user_id, business_id):
+        with self.connection() as db:
+            self._owner(db, user_id, business_id)
+            db.execute("DELETE FROM runs WHERE business_id=?", (business_id,))
+            db.execute("DELETE FROM reviews WHERE business_id=?", (business_id,))
+            db.execute("DELETE FROM businesses WHERE id=? AND user_id=?", (business_id, user_id))
 
     @staticmethod
     def _owner(db, user_id, business_id):

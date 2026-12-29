@@ -1,0 +1,14 @@
+# Render Blueprint: in Render choose New > Blueprint and pick this repository.
+services:
+  - type: web
+    name: udyog-mitra
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY   # Render asks for this value. Never put the key in GitHub.
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite

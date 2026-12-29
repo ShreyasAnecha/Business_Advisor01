@@ -49,7 +49,12 @@ def screen_transactions(transactions, settings):
         out["model_flag"] = False
         note = f"Only duplicate checks are active: {len(out)} rows supplied; {settings['minimum_rows']} required for the configured model."
     out["possible_duplicate"] = duplicate
-    out["flagged"] = out.model_flag | duplicate
+    # A one-off payee with a large amount is worth a look even when the model ranks other rows higher.
+    rare = pd.Series(False, index=out.index)
+    if enough and "vendor" in out and out.vendor.ne("").any():
+        count = out.groupby("vendor").vendor.transform("size")
+        rare = out.vendor.ne("") & (count <= 2) & (absolute >= absolute.quantile(0.75))
+    out["flagged"] = out.model_flag | duplicate | rare
     reasons = []
     for i, row in out.iterrows():
         items = []
@@ -57,6 +62,8 @@ def screen_transactions(transactions, settings):
             items.append("Repeated ID or matching dated transaction; verify against source")
         if row.model_flag:
             items.append("Unusual multifeature pattern within this upload")
+        if rare.loc[i]:
+            items.append("Large amount for a vendor seen only once or twice")
         if row.flagged:
             items.append(f"Amount magnitude {absolute.loc[i]:,.2f}; comparison median {local_median.loc[i]:,.2f}")
         reasons.append(". ".join(items) if items else "No configured flag")

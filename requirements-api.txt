@@ -1,0 +1,4 @@
+# API layer for the web front end (in addition to requirements.txt)
+-r requirements.txt
+fastapi>=0.115.12
+uvicorn[standard]>=0.34.0
