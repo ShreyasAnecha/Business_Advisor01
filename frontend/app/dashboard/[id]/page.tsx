@@ -6,7 +6,7 @@ import { ArrowUpRight, BriefcaseBusiness, FileChartColumnIncreasing, FileDown, M
 import { Analysis, AnalysisOptions, api, ApiError, Business, Mapping, Preview, RunSummary } from '@/lib/api';
 import { LineChart } from '@/components/line-chart';
 import { MarginGauge, MonthlyBars, RevenueDonut } from '@/components/analysis-charts';
-import { AiChat, AiRecommendations } from '@/components/ai-advisor';
+import { AiChatBot, AiRecommendations } from '@/components/ai-advisor';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { HealthScore, LoanReadiness } from '@/components/advice-panels';
 import { CustomersPanel } from '@/components/customers-panel';
@@ -214,7 +214,7 @@ export default function Workspace() {
 
   return (
     <main className='min-h-screen bg-zinc-50 text-zinc-950 dark:bg-[#090d16] dark:text-zinc-100'>
-      <div className='mx-auto max-w-6xl space-y-5 px-4 py-5 sm:px-8 sm:py-8'>
+      <div className='mx-auto max-w-6xl space-y-5 px-4 pb-24 pt-5 sm:px-8 sm:pt-8'>
       <header className='flex items-center justify-between gap-4'>
         <Link href='/dashboard' className='inline-flex items-center gap-2 text-sm text-zinc-500 transition hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-300'><span aria-hidden>←</span> {t('All workspaces')}</Link>
         <div className='flex items-center gap-2'><LanguageSelect /><ThemeToggle /></div>
@@ -415,12 +415,10 @@ export default function Workspace() {
             </section>
           )}
 
-          <AiChat analysis={result} card={card} onError={fail} />
-
           <AiRecommendations analysis={result} card={card} onError={fail} />
 
           {series && result.forecasts && (
-            <section className={`${card} lg:col-span-2`}>
+            <section className={`${card} ${cash ? 'lg:col-span-2' : 'lg:col-span-4'}`}>
               <div className='mb-2 flex flex-wrap items-center justify-between gap-2'>
                 <div><p className='text-xs font-medium uppercase tracking-[0.15em] text-blue-600 dark:text-blue-300'>Historical + projected</p><h2 className='mt-1 text-lg font-semibold'>{t('Forecast')}</h2></div>
                 <select aria-label='Forecast metric' className='h-10 min-w-36 rounded-xl border border-zinc-200 bg-zinc-50 px-3 text-sm dark:border-white/10 dark:bg-[#0d131e]' value={target} onChange={(e) => setTarget(e.target.value)}>
@@ -500,6 +498,7 @@ export default function Workspace() {
       )}
       </div>
       </div>
+      <AiChatBot analysis={result?.ok ? result : undefined} onError={fail} />
     </main>
   );
 }

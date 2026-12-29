@@ -18,6 +18,7 @@ MAPPING = {k: k for k in ("date", "revenue", "expenses", "cash_received", "cash_
 def no_key(monkeypatch):
     monkeypatch.delenv("GEMINI_API_KEY", raising=False)
     monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    monkeypatch.setattr(ai.time, "sleep", lambda seconds: None)
 
     def blocked(*args, **kwargs):
         raise AssertionError("tests must not call Gemini")
@@ -40,14 +41,17 @@ def client(tmp_path, config):
 
 
 def gemini(monkeypatch, reply):
-    """Set a key and answer with `reply` (text, or an exception). Returns the captured requests."""
-    sent = []
+    """Set a key and answer with `reply` (text, an exception, or a list of these, one for each call).
+
+    Returns the captured requests."""
+    sent, replies = [], list(reply) if isinstance(reply, list) else None
 
     def urlopen(request, timeout):
         sent.append(request)
-        if isinstance(reply, Exception):
-            raise reply
-        parts = [{"text": "private thinking", "thought": True}, {"text": reply}]
+        now = replies.pop(0) if replies is not None else reply
+        if isinstance(now, Exception):
+            raise now
+        parts = [{"text": "private thinking", "thought": True}, {"text": now}]
         return io.BytesIO(json.dumps({"candidates": [{"content": {"parts": parts}}]}).encode())
     monkeypatch.setenv("GEMINI_API_KEY", "test-key")
     monkeypatch.setattr(ai.urllib.request, "urlopen", urlopen)
@@ -112,7 +116,8 @@ def test_recommendations_show_only_figures_the_app_calculated(result, monkeypatc
 @pytest.mark.parametrize("failure,message", [
     (http_error(429), "usage limit"),
     (http_error(400, b'{"reason":"API_KEY_INVALID"}'), "API key"),
-    (http_error(503), "not available"),
+    (http_error(503), "very busy"),
+    (http_error(400), "could not process"),
     (TimeoutError(), "could not be reached"),
     ("", "did not give an answer"),
 ])
@@ -120,6 +125,28 @@ def test_failures_fall_back_offline(result, monkeypatch, failure, message):
     gemini(monkeypatch, failure)
     reply = ai.chat("What is the revenue forecast?", [], result, "INR")
     assert reply["source"] == "offline" and message in reply["notice"] and "projected at" in reply["answer"]
+
+
+def models(sent):
+    return [r.full_url.split("/models/")[1].split(":")[0] for r in sent]
+
+
+def test_a_busy_model_is_asked_again(result, monkeypatch):
+    sent = gemini(monkeypatch, [http_error(503), http_error(500), "Profit rose."])
+    assert ai.chat("Why?", [], result, "INR") == {"answer": "Profit rose.", "source": "gemini", "notice": None}
+    assert models(sent) == [ai.DEFAULT_MODEL] * 3
+
+
+@pytest.mark.parametrize("failures", [[http_error(503) for _ in range(3)], [http_error(429)], [TimeoutError()]])
+def test_backup_model_answers_when_the_main_one_cannot(result, monkeypatch, failures):
+    sent = gemini(monkeypatch, [*failures, "Profit rose."])
+    assert ai.chat("Why?", [], result, "INR")["source"] == "gemini"
+    assert models(sent) == [ai.DEFAULT_MODEL] * len(failures) + [ai.BACKUP_MODEL]
+
+
+def test_a_rejected_key_is_not_retried(result, monkeypatch):
+    sent = gemini(monkeypatch, http_error(403))
+    assert "API key" in ai.chat("Why?", [], result, "INR")["notice"] and len(sent) == 1
 
 
 def test_unusable_recommendations_fall_back(result, monkeypatch):

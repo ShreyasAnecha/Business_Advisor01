@@ -1,6 +1,6 @@
 'use client';
-import { FormEvent, useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, MessageCircle, Sparkles } from 'lucide-react';
+import { FormEvent, KeyboardEvent, useEffect, useRef, useState } from 'react';
+import { ArrowUpRight, Bot, Sparkles, X } from 'lucide-react';
 import { AiStatus, Analysis, api, ApiError, ChatReply, ChatTurn, RecommendationReply } from '@/lib/api';
 
 type Props = { analysis: Analysis; card: string; onError: (exc: unknown) => void };
@@ -17,8 +17,12 @@ function useAiStatus() {
 const mode = (status?: AiStatus) => (!status ? 'AI advisor' : status.enabled ? 'Powered by Gemini' : 'Offline mode');
 const messageOf = (exc: unknown) => (exc instanceof Error ? exc.message : 'Something went wrong.');
 
-export function AiChat({ analysis, card, onError }: Props) {
+/** Chat bot in the bottom left corner. It stays mounted when closed, so the conversation is kept. */
+export function AiChatBot({ analysis, onError }: { analysis?: Analysis; onError: Props['onError'] }) {
   const status = useAiStatus();
+  const [open, setOpen] = useState(false);
+  const field = useRef<HTMLInputElement>(null);
+  const launcher = useRef<HTMLButtonElement>(null);
   const [turns, setTurns] = useState<(ChatTurn & Pick<ChatReply, 'source' | 'notice'>)[]>([]);
   const [question, setQuestion] = useState('');
   const [pending, setPending] = useState<string>();
@@ -28,11 +32,15 @@ export function AiChat({ analysis, card, onError }: Props) {
 
   // A new analysis has new figures, so earlier answers no longer apply.
   useEffect(() => { current.current = analysis; setTurns([]); setPending(undefined); setError(undefined); }, [analysis]);
-  useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight }); }, [turns, pending]);
+  useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight }); }, [turns, pending, open]);
+  useEffect(() => { if (open) field.current?.focus(); }, [open]);
+
+  const close = () => { setOpen(false); launcher.current?.focus(); };
+  const onKeyDown = (event: KeyboardEvent) => { if (event.key === 'Escape' && open) close(); };
 
   const ask = async (text: string) => {
     const asked = text.trim();
-    if (!asked || pending) return;
+    if (!asked || pending || !analysis) return;
     setError(undefined); setPending(asked); setQuestion('');
     try {
       const history = turns.slice(-4).map(({ question, answer }) => ({ question, answer }));
@@ -47,17 +55,21 @@ export function AiChat({ analysis, card, onError }: Props) {
   const bubble = 'ml-auto w-fit max-w-[85%] whitespace-pre-wrap break-words rounded-2xl bg-blue-600 px-3.5 py-2 text-white';
 
   return (
-    <section className={`${card} relative overflow-hidden lg:col-span-2`} aria-labelledby='ai-chat-heading'>
-      <div className='pointer-events-none absolute -right-12 -top-16 size-48 rounded-full bg-blue-500/10 blur-3xl' />
-      <div className='relative flex h-full flex-col'>
-        <div className='flex items-start gap-3'><span className='grid size-10 shrink-0 place-items-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300'><MessageCircle size={18} /></span><div><p className='text-xs font-medium uppercase tracking-[0.15em] text-blue-600 dark:text-blue-300'>{mode(status)}</p><h2 id='ai-chat-heading' className='mt-1 text-lg font-semibold'>Ask your AI business advisor</h2></div></div>
-        {turns.length === 0 && !pending ? (
-          <>
-            <p className='mt-4 max-w-lg text-sm leading-6 text-zinc-600 dark:text-zinc-400'>Ask about your uploaded financials, forecasts, and business performance.</p>
+    <div className='fixed bottom-4 left-4 z-40 sm:bottom-6 sm:left-6' onKeyDown={onKeyDown}>
+      <div id='ai-chat-panel' role='dialog' aria-labelledby='ai-chat-heading' hidden={!open} className='absolute bottom-full left-0 mb-3 w-[calc(100vw-2rem)] overflow-hidden rounded-3xl border border-zinc-200/80 bg-white shadow-2xl shadow-black/20 dark:border-white/[0.08] dark:bg-[#111722] sm:w-96'>
+        <div className='pointer-events-none absolute -right-12 -top-16 size-48 rounded-full bg-blue-500/10 blur-3xl' />
+        <div className='relative flex max-h-[min(34rem,calc(100dvh-7rem))] flex-col p-4 sm:p-5'>
+          <div className='flex items-start gap-3'>
+            <span className='grid size-10 shrink-0 place-items-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300'><Bot size={18} /></span>
+            <div className='min-w-0 flex-1'><p className='text-xs font-medium uppercase tracking-[0.15em] text-blue-600 dark:text-blue-300'>{mode(status)}</p><h2 id='ai-chat-heading' className='mt-1 font-semibold'>AI business advisor</h2></div>
+            <button type='button' onClick={close} aria-label='Close chat' className='grid size-9 shrink-0 place-items-center rounded-lg text-zinc-500 transition hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/10 dark:hover:text-white'><X size={16} /></button>
+          </div>
+          <div ref={log} role='log' aria-label='Conversation' tabIndex={0} className='mt-4 min-h-0 flex-1 space-y-3 overflow-y-auto pr-1 text-sm leading-6'>
+            {!analysis && <p className='text-zinc-600 dark:text-zinc-400'>Run an analysis first. Then ask me about your revenue, expenses, forecasts and cash.</p>}
+            {analysis && turns.length === 0 && !pending && <>
+              <p className='text-zinc-600 dark:text-zinc-400'>Ask about your uploaded financials, forecasts, and business performance.</p>
             <div className='mt-3 flex flex-wrap gap-2'>{SUGGESTIONS.map((s) => <button key={s} type='button' onClick={() => void ask(s)} className='rounded-full border border-zinc-200 px-3 py-1.5 text-left text-xs text-zinc-600 transition hover:border-blue-500 hover:text-blue-600 dark:border-white/10 dark:text-zinc-300 dark:hover:text-blue-300'>{s}</button>)}</div>
-          </>
-        ) : (
-          <div ref={log} role='log' aria-label='Conversation' tabIndex={0} className='mt-4 max-h-80 space-y-3 overflow-y-auto pr-1 text-sm leading-6'>
+            </>}
             {turns.map((t, i) => (
               <div key={i} className='space-y-2'>
                 <p className={bubble}>{t.question}</p>
@@ -69,17 +81,18 @@ export function AiChat({ analysis, card, onError }: Props) {
             ))}
             {pending && <div className='space-y-2'><p className={bubble}>{pending}</p><p className='text-zinc-500 dark:text-zinc-400'>Reading your figures…</p></div>}
           </div>
-        )}
-        <div className='mt-auto pt-5'>
+          <div className='pt-4'>
           {error && <p role='alert' className='mb-2 text-sm text-red-600 dark:text-red-400'>{error}</p>}
           <form onSubmit={submit} className='flex items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 transition focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-500/15 dark:border-white/10 dark:bg-[#0d131e]'>
-            <input value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={1000} aria-label='Your question' placeholder='Ask a question about this analysis…' className='min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-zinc-400' />
-            <button type='submit' disabled={!question.trim() || !!pending} aria-label='Send question' className='grid size-8 shrink-0 place-items-center rounded-lg bg-blue-600 text-white transition hover:bg-blue-500 disabled:opacity-50'><ArrowUpRight size={16} /></button>
+            <input ref={field} value={question} onChange={(e) => setQuestion(e.target.value)} maxLength={1000} aria-label='Your question' disabled={!analysis} placeholder={analysis ? 'Ask a question…' : 'Run an analysis to start'} className='min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-zinc-400' />
+            <button type='submit' disabled={!analysis || !question.trim() || !!pending} aria-label='Send question' className='grid size-8 shrink-0 place-items-center rounded-lg bg-blue-600 text-white transition hover:bg-blue-500 disabled:opacity-50'><ArrowUpRight size={16} /></button>
           </form>
           {status && <p className={small}>{status.enabled ? GEMINI_NOTE : 'Gemini is not set up, so answers come from the offline assistant.'}</p>}
+          </div>
         </div>
       </div>
-    </section>
+      <button ref={launcher} type='button' onClick={() => (open ? close() : setOpen(true))} aria-expanded={open} aria-controls='ai-chat-panel' className='theme-hover-button inline-flex h-12 items-center gap-2 rounded-full bg-blue-600 px-5 text-sm font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#090d16]'><Bot size={20} />Ask AI</button>
+    </div>
   );
 }
 

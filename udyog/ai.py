@@ -9,6 +9,7 @@ import json
 import logging
 import math
 import os
+import random
 import re
 import threading
 import time
@@ -25,8 +26,10 @@ from .finance import cash_summary, kpis
 log = logging.getLogger("udyog.ai")
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
+BACKUP_MODEL = "gemini-3.1-flash-lite"  # also free, with its own limit; used when the main model is busy
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-TIMEOUT_SECONDS = 20  # below the 30 s limit of the Next.js proxy
+TIMEOUT_SECONDS = 20
+RETRY_WAITS = (1, 2.5)  # seconds before asking a busy model again
 TARGETS = ("revenue", "expenses", "cash_received", "cash_paid")
 MAX_MONTHS = 1200
 PROMPT_MONTHS = 60
@@ -44,6 +47,14 @@ RULES = (
 
 class AIUnavailable(Exception):
     """Gemini could not answer. The message is safe to show to the user."""
+
+
+class _TryAgain(AIUnavailable):
+    """A passing failure. `same_model` says if the same model is worth another try."""
+
+    def __init__(self, message, same_model):
+        super().__init__(message)
+        self.same_model = same_model
 
 
 class RateLimiter:
@@ -191,30 +202,51 @@ def evidence(data, currency):
 
 # ---------------- Gemini ----------------
 def generate(system, contents, schema=None):
+    """Ask Gemini. The free tier is often briefly overloaded, so retry, then use the backup model."""
     config = {"maxOutputTokens": 4096, "thinkingConfig": {"thinkingLevel": "LOW"}}
     if schema:
         config["responseFormat"] = {"text": {"mimeType": "APPLICATION_JSON", "schema": schema}}
+    payload = json.dumps({"systemInstruction": {"parts": [{"text": system}]}, "contents": contents,
+                          "generationConfig": config}).encode()
+    for wait in (*RETRY_WAITS, None):
+        try:
+            return _ask(model_name(), payload)
+        except _TryAgain as exc:
+            failure = exc
+            if wait is None or not exc.same_model:
+                break
+            time.sleep(wait + random.random() / 2)
+    if model_name() == BACKUP_MODEL:
+        raise failure
+    try:
+        return _ask(BACKUP_MODEL, payload)
+    except AIUnavailable:
+        raise failure from None  # the first model's problem is the one worth reporting
+
+
+def _ask(model, payload):
     request = urllib.request.Request(
-        ENDPOINT.format(model=urllib.request.quote(model_name(), safe="")),
-        data=json.dumps({"systemInstruction": {"parts": [{"text": system}]}, "contents": contents,
-                         "generationConfig": config}).encode(),
+        ENDPOINT.format(model=urllib.request.quote(model, safe="")), data=payload,
         headers={"Content-Type": "application/json", "x-goog-api-key": api_key()})
     try:
         with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
             result = json.load(response)
     except urllib.error.HTTPError as exc:
         body = exc.read(4000).decode("utf-8", "replace")
-        log.warning("Gemini returned HTTP %s", exc.code)
+        reason = re.search(r'"status":\s*"([A-Z_]+)"', body)
+        log.warning("Gemini %s returned HTTP %s %s", model, exc.code, reason[1] if reason else "")
         if exc.code == 429:
-            raise AIUnavailable("The Gemini usage limit has been reached for now.") from None
+            raise _TryAgain("The Gemini usage limit has been reached for now.", same_model=False) from None
         if exc.code in (401, 403) or "API_KEY_INVALID" in body:
             raise AIUnavailable("Gemini did not accept the API key set on the server.") from None
         if exc.code == 404:
-            raise AIUnavailable("The Gemini model set on the server was not found.") from None
-        raise AIUnavailable("Gemini is not available right now.") from None
+            raise _TryAgain("The Gemini model set on the server was not found.", same_model=False) from None
+        if exc.code >= 500:
+            raise _TryAgain("Gemini is very busy right now. Try again in a minute.", same_model=True) from None
+        raise AIUnavailable("Gemini could not process this request.") from None
     except (OSError, ValueError) as exc:  # network errors, timeouts, bad JSON
-        log.warning("Gemini request failed: %s", type(exc).__name__)
-        raise AIUnavailable("Gemini could not be reached.") from None
+        log.warning("Gemini %s request failed: %s", model, type(exc).__name__)
+        raise _TryAgain("Gemini could not be reached.", same_model=False) from None
     try:
         parts = result["candidates"][0]["content"]["parts"]
         text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
