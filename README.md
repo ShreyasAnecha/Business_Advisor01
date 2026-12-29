@@ -11,6 +11,7 @@ A business advisor for small businesses in India. Upload everyday records and ge
 | Customers & payments | Profit by customer and product, overdue invoices, late-payment prediction with a tested accuracy |
 | Transactions | Possible double payments and unusual bank entries, with saved decisions |
 | Invoices | Number, due date and total read from a PDF or photo |
+| Government schemes | Central schemes that may fit, matched by fixed rules to your sales, surplus, collections and a few answers, with reasons and official links |
 | Reminders | GST, TDS and advance tax dates, with a calendar download |
 
 It reads monthly tables, bank statements, and Tally-style sales and purchase registers (CSV or Excel). Main headings are available in English, Hindi and Marathi.
@@ -26,6 +27,7 @@ FastAPI server (udyog/api.py, udyog/api_tools.py)
   |-- imports.py, data.py            read files, find headers, check and clean rows
   |-- forecasting.py                 compare 5 models on past months, keep the most accurate
   |-- finance.py, advice.py          cash, EMI, health score, loan checks, tax dates
+  |-- schemes.py                     government scheme rules, limits and the date they were checked
   |-- customers.py                   profitability and late-payment model
   |-- anomalies.py                   unusual and duplicate transactions
   |-- ai.py                          Gemini, or the offline assistant
@@ -102,6 +104,7 @@ python scripts/smoke.py http://localhost:3000   # opens every section of a runni
 
 - Results on sample data show that the software works, not how accurate it is for real businesses.
 - The health score and loan checks are rules with visible thresholds, not a credit rating or a bank decision.
+- Scheme suggestions are not approval. Limits and closing dates change: review the rules and `CHECKED_ON` in `udyog/schemes.py` regularly.
 - A flagged transaction means "check this", not fraud.
 - Tax dates are the standard ones. Confirm them on the GST and income tax portals.
 

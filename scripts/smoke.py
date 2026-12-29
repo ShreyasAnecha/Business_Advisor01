@@ -31,6 +31,8 @@ for sample in samples:
     body = {**files["financials"], "mapping": mapping, "options": full["options"]}
     result = call("/api/analysis/run", body)
     assert result["ok"] and result["health"]["score"] > 0, result["errors"]
+    view = {"forecasts": result["forecasts"], "cash": result["cash"], "loan": None, "alerts": result["alerts"]}
+    assert len(call("/api/tools/schemes", {"analysis": view, "profile": full["profile"]})["items"]) >= 7
     assert call("/api/tools/customers", files["invoices"])["payments"]["open_count"] > 0
     business = next(b["id"] for b in businesses if b["name"] == sample["name"])
     assert call(f"/api/businesses/{business}/transactions", files["transactions"])["duplicates"] >= 2
