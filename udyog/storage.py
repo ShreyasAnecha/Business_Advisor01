@@ -11,6 +11,9 @@ import sqlite3
 import time
 
 
+EMAIL = re.compile(r"[a-z0-9._%+\-]+@[a-z0-9\-]+(?:\.[a-z0-9\-]+)+")
+
+
 class Store:
     def __init__(self, path, security):
         self.path = Path(path)
@@ -37,6 +40,9 @@ class Store:
                 CREATE TABLE IF NOT EXISTS sessions (
                     token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
                     expires_at REAL NOT NULL);
+                CREATE TABLE IF NOT EXISTS password_resets (
+                    user_id INTEGER PRIMARY KEY REFERENCES users(id), salt TEXT NOT NULL,
+                    code_hash TEXT NOT NULL, expires_at REAL NOT NULL, attempts INTEGER NOT NULL DEFAULT 0);
             """)
         try:
             self.path.chmod(0o600)
@@ -59,20 +65,62 @@ class Store:
 
     def register(self, username, password):
         username = username.strip().lower()
-        if not re.fullmatch(r"[a-z0-9_.-]{3,64}", username):
+        # Web accounts use an email address; the Streamlit app still allows a plain username.
+        if "@" in username:
+            if len(username) > 254 or not EMAIL.fullmatch(username):
+                raise ValueError("Enter a valid email address.")
+        elif not re.fullmatch(r"[a-z0-9_.-]{3,64}", username):
             raise ValueError("Username: 3–64 letters, numbers, dots, dashes or underscores.")
-        if len(password) < self.security["password_min_length"]:
-            raise ValueError(f"Use at least {self.security['password_min_length']} password characters.")
-        salt = secrets.token_bytes(32)
-        iterations = self.security["pbkdf2_iterations"]
-        digest = pbkdf2_hmac("sha256", password.encode(), salt, iterations).hex()
+        salt, digest, iterations = self._hash_password(password)
         try:
             with self.connection() as db:
                 row = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
-                    (username, salt.hex(), digest, iterations))
+                    (username, salt, digest, iterations))
                 return row.lastrowid
         except sqlite3.IntegrityError:
-            raise ValueError("That username is unavailable.") from None
+            raise ValueError("An account with this email already exists. Sign in or reset the password."
+                             if "@" in username else "That username is unavailable.") from None
+
+    def _hash_password(self, password):
+        if len(password) < self.security["password_min_length"]:
+            raise ValueError(f"Use at least {self.security['password_min_length']} password characters.")
+        salt, iterations = secrets.token_bytes(32), self.security["pbkdf2_iterations"]
+        return salt.hex(), pbkdf2_hmac("sha256", password.encode(), salt, iterations).hex(), iterations
+
+    # ---- password reset: a short-lived emailed code, of which only a salted hash is stored ----
+    RESET_SECONDS, RESET_ATTEMPTS = 15 * 60, 5
+
+    def has_email_account(self, email):
+        with self.connection() as db:
+            return "@" in email and bool(db.execute("SELECT 1 FROM users WHERE username=?", (email.strip().lower(),)).fetchone())
+
+    def create_reset_code(self, email):
+        """A new code replaces the old one. The caller limits how often this happens."""
+        code, salt = f"{secrets.randbelow(10 ** 6):06d}", secrets.token_hex(16)
+        with self.connection() as db:
+            user = db.execute("SELECT id FROM users WHERE username=?", (email.strip().lower(),)).fetchone()
+            if not user or "@" not in email:
+                return None
+            db.execute("INSERT OR REPLACE INTO password_resets(user_id,salt,code_hash,expires_at,attempts) VALUES(?,?,?,?,0)",
+                       (user["id"], salt, self._token_hash(salt + code), time.time() + self.RESET_SECONDS))
+        return code
+
+    def reset_password(self, email, code, password):
+        username = email.strip().lower()
+        salt, digest, iterations = self._hash_password(password)  # a weak password must not use up an attempt
+        with self.connection() as db:
+            # Count the attempt in the same statement that checks the limit, so parallel guesses cannot slip past it.
+            counted = db.execute("""UPDATE password_resets SET attempts=attempts+1 WHERE attempts<? AND expires_at>?
+                AND user_id=(SELECT id FROM users WHERE username=?)""", (self.RESET_ATTEMPTS, time.time(), username)).rowcount
+            row = db.execute("""SELECT r.* FROM password_resets r JOIN users u ON u.id=r.user_id
+                WHERE u.username=?""", (username,)).fetchone() if counted else None
+            if not row or not hmac.compare_digest(self._token_hash(row["salt"] + code.strip()), row["code_hash"]):
+                return None
+            db.execute("UPDATE users SET salt=?,digest=?,iterations=? WHERE id=?", (salt, digest, iterations, row["user_id"]))
+            db.execute("DELETE FROM password_resets WHERE user_id=?", (row["user_id"],))
+            db.execute("DELETE FROM sessions WHERE user_id=?", (row["user_id"],))  # sign out every device
+            db.execute("DELETE FROM login_attempts WHERE username=?", (username,))
+            return {"id": row["user_id"], "username": username}
 
     # ---- demo visitors: throwaway accounts that can never be signed in to with a password ----
     DEMO = "!demo"  # not a hex digest, so it can never equal a real password hash

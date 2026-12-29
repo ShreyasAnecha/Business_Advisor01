@@ -7,22 +7,31 @@ All workspace routes reuse Store, which already enforces per-user ownership.
 import os
 from typing import Any
 
-from fastapi import Depends, FastAPI, HTTPException, Request, Response
+from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from . import ai, analysis
+from . import ai, analysis, mailer
 from .api_tools import add_tools
 from .config import database_path, load_config
-from .storage import Store
+from .storage import EMAIL, Store
 
 COOKIE = "udyog_session"
 SESSION_TTL = 7 * 24 * 3600
 
 
 class Credentials(BaseModel):
-    username: str = Field(min_length=1, max_length=64)
+    username: str = Field(min_length=1, max_length=254)  # an email address for web accounts
     password: str = Field(min_length=1, max_length=256)  # upper bound limits PBKDF2 abuse
+
+
+class ForgotIn(BaseModel):
+    email: str = Field(min_length=3, max_length=254)
+
+
+class ResetIn(ForgotIn):
+    code: str = Field(min_length=1, max_length=20)
+    password: str = Field(min_length=1, max_length=256)
 
 
 class BusinessIn(BaseModel):
@@ -100,6 +109,8 @@ def create_app(store: Store | None = None) -> FastAPI:
     # ---------------- auth ----------------
     @app.post("/api/auth/register", status_code=201)
     def register(body: Credentials, response: Response):
+        if not EMAIL.fullmatch(body.username.strip().lower()):
+            raise HTTPException(400, "Enter a valid email address.")
         try:
             user_id = app.state.store.register(body.username, body.password)
         except ValueError as exc:
@@ -112,6 +123,36 @@ def create_app(store: Store | None = None) -> FastAPI:
         user, error = app.state.store.login(body.username, body.password)
         if error:
             raise HTTPException(429 if error.startswith("Too many") else 401, error)
+        set_session(response, user["id"])
+        return {"user": user}
+
+    reset_limits = ai.RateLimiter(per_minute=1, per_day=5)  # per account
+    mail_limit = ai.RateLimiter(per_minute=20, per_day=250)  # whole site; Brevo's free plan allows 300 a day
+
+    def email_code(email):
+        # Runs after the reply, so its timing does not reveal whether the account exists.
+        store = app.state.store
+        if store.has_email_account(email) and reset_limits.allow(email) and mail_limit.allow("all"):
+            mailer.send_reset_code(email, store.create_reset_code(email), store.RESET_SECONDS // 60)
+
+    @app.post("/api/auth/forgot")
+    def forgot(body: ForgotIn, tasks: BackgroundTasks):
+        email = body.email.strip().lower()
+        if not EMAIL.fullmatch(email):
+            raise HTTPException(400, "Enter a valid email address.")
+        if not mailer.enabled():
+            raise HTTPException(503, "Password reset by email is not set up on this site yet.")
+        tasks.add_task(email_code, email)
+        return {"ok": True}
+
+    @app.post("/api/auth/reset")
+    def reset(body: ResetIn, response: Response):
+        try:
+            user = app.state.store.reset_password(body.email, body.code, body.password)
+        except ValueError as exc:
+            raise HTTPException(400, str(exc)) from None
+        if not user:
+            raise HTTPException(400, "That code is wrong or has expired. Check it or ask for a new one.")
         set_session(response, user["id"])
         return {"user": user}
 

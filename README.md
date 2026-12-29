@@ -41,9 +41,20 @@ Python does all the arithmetic. Gemini only explains figures that were already c
 1. Sign in to [Render](https://dashboard.render.com) with GitHub.
 2. Choose **New > Blueprint** and pick this repository. Render reads `render.yaml`.
 3. Paste your Gemini key when asked for `GEMINI_API_KEY`. Never put the key in GitHub. The app also works without it.
-4. Choose **Apply** and wait for the build. Your link appears at the top of the service page.
+4. To let people reset a forgotten password, also fill in `BREVO_API_KEY` and `MAIL_FROM` (see below). You can leave them empty and add them later.
+5. Choose **Apply** and wait for the build. Your link appears at the top of the service page.
 
 On Render's free plan the app sleeps after 15 minutes without visitors and takes about a minute to wake. Accounts and saved analyses are deleted when it sleeps, restarts or is redeployed, so use **Explore the demo without an account** when presenting. Real customers need a paid plan with permanent storage and backups.
+
+### Password reset emails
+
+People sign in with an email address and can reset a forgotten password with a 6-digit code sent to it. Render's free plan blocks normal email ports, so the app sends mail through [Brevo](https://www.brevo.com), whose free plan allows 300 emails a day.
+
+1. Create a free Brevo account.
+2. Open **Settings > Senders, Domains, IPs > Senders**, add your own email address and enter the code Brevo sends to it.
+3. Open **Settings > SMTP & API > API Keys & MCP** and generate a key.
+4. Open **Settings > Security > Authorized IPs** and deactivate blocking for API keys. Render's address can change, and a blocked address stops the emails.
+5. In Render, open the service, then **Environment**. Add `BREVO_API_KEY` with the key and `MAIL_FROM` with the sender address. Never put the key in GitHub.
 
 ## Run it on your computer
 

@@ -124,6 +124,9 @@ export const api = {
       request<{ user: User }>("/auth/register", { method: "POST", ...json({ username, password }) }),
     login: (username: string, password: string) =>
       request<{ user: User }>("/auth/login", { method: "POST", ...json({ username, password }) }),
+    forgot: (email: string) => request<{ ok: true }>("/auth/forgot", { method: "POST", ...json({ email }) }),
+    reset: (email: string, code: string, password: string) =>
+      request<{ user: User }>("/auth/reset", { method: "POST", ...json({ email, code, password }) }),
     logout: () => request<{ ok: true }>("/auth/logout", { method: "POST" }),
     me: () => request<{ user: User }>("/auth/me"),
   },
