@@ -23,9 +23,18 @@ def test_errors_never_show_the_password():
     with pytest.raises(RuntimeError) as bad:
         clean_url("host=x password=hunter2")
     assert "hunter2" not in str(bad.value)
-    with pytest.raises(RuntimeError) as down:
-        Store(None, {}, "postgresql://u:hunter2@127.0.0.1:1/db")
-    assert "hunter2" not in str(down.value) and down.value.__suppress_context__
+
+
+def test_site_starts_while_the_database_is_unreachable(monkeypatch, caplog):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://u:hunter2@127.0.0.1:1/db")
+    app = create_app()
+    client = TestClient(app)
+    assert client.get("/api/health").json() == {"status": "ok", "accounts": "database not reached yet"}
+    client.cookies.set("udyog_session", "token")
+    response = client.get("/api/auth/me")
+    assert response.status_code == 503 and "set-cookie" not in response.headers  # stay signed in
+    assert "hunter2" not in caplog.text + response.text
+    app.state.store.postgres.pool.close()
 
 
 @pytest.fixture
@@ -71,6 +80,24 @@ def test_recovers_when_the_database_drops_connections(security):
     with psycopg.connect(URL, autocommit=True) as db:  # what happens when Neon goes to sleep
         db.execute("SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE pid<>pg_backend_pid() AND datname=current_database()")
     assert store.login("asha@example.com", "123456")[0]
+    store.postgres.pool.close()
+
+
+@needs_server
+def test_sign_in_works_once_the_database_wakes(security, monkeypatch):
+    import psycopg
+    real, calls = psycopg.connect, []
+
+    def asleep_at_first(*args, **kwargs):
+        calls.append(1)
+        if len(calls) == 1:
+            raise psycopg.OperationalError("asleep")
+        return real(*args, **kwargs)
+    monkeypatch.setattr("udyog.postgres.psycopg.connect", asleep_at_first)
+    store = Store(None, security, URL)
+    assert store.kind == "database not reached yet"
+    store.register("asha@example.com", "123456")
+    assert store.kind == "permanent" and store.login("asha@example.com", "123456")[0]
     store.postgres.pool.close()
 
 

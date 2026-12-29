@@ -74,6 +74,11 @@ class Store:
         except OSError:
             pass
 
+    @property
+    def kind(self):
+        """Where accounts live, for the health check: no query, just what start-up found."""
+        return "local" if not self.postgres else "permanent" if self.postgres.ready else "database not reached yet"
+
     @contextmanager
     def connection(self):
         if self.postgres:
