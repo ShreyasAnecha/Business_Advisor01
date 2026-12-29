@@ -69,6 +69,10 @@ Set `DATABASE_URL` to keep accounts and saved analyses in a Postgres database. [
 
 Accounts made before this step are not copied across. If the address is wrong, the new deploy fails and its log says so. The free plan is fine for a project demo. Before taking on real customers, set up backups.
 
+## Marketing website
+
+`website/` is a static site that introduces the project and links to the app's login page. It has no build step: open `website/index.html` in a browser to see it. `.github/workflows/website.yml` publishes it with GitHub Pages whenever it changes on `main`. This needs one setting first: **Settings > Pages > Source > GitHub Actions**. The app's address appears in the links of `website/index.html`; replace it there if the app moves.
+
 ## Run it on your computer
 
 Needs Python 3.12 and Node.js 22.
