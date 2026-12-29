@@ -9,6 +9,5 @@ data
 tmp
 *.sqlite*
 tests
-website
 frontend/node_modules
 frontend/.next
