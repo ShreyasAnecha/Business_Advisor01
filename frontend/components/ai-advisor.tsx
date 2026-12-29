@@ -7,7 +7,7 @@ type Props = { analysis: Analysis; card: string; onError: (exc: unknown) => void
 const SUGGESTIONS = ['Why did profit change last month?', 'What is the revenue forecast?', 'Will cash fall below my buffer?'];
 const notice = 'mt-2 text-xs leading-5 text-amber-700 dark:text-amber-300';
 const small = 'mt-2 text-[11px] text-zinc-500 dark:text-zinc-500';
-const GEMINI_NOTE = 'Sends your monthly figures to Google Gemini. On its free tier, use sample data only. AI can make mistakes.';
+const GEMINI_NOTE = 'AI can make mistakes.';
 
 function useAiStatus() {
   const [status, setStatus] = useState<AiStatus>();

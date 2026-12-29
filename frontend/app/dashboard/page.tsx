@@ -135,7 +135,7 @@ export default function Dashboard() {
           <div className="relative flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-xl">
               <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/75 px-3 py-1.5 text-xs text-blue-700 shadow-sm dark:border-white/10 dark:bg-white/[0.06] dark:text-blue-100"><Sparkles size={13} /> Your business overview</span>
-              <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Good to see you, {user?.username ?? 'there'}.</h1>
+              <h1 className="break-words text-3xl font-semibold tracking-tight sm:text-4xl">Good to see you, {user?.username.split('@')[0] ?? 'there'}.</h1>
               <p className="mt-3 max-w-lg text-sm leading-6 text-zinc-600 dark:text-slate-300">Keep your financial work organized, review saved analyses, and start a new forecast when you’re ready.</p>
             </div>
           </div>

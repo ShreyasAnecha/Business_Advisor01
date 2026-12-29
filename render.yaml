@@ -12,3 +12,7 @@ services:
         sync: false
       - key: GEMINI_MODEL
         value: gemini-3.5-flash-lite
+      - key: BREVO_API_KEY    # Sends password reset emails. Render asks for both values.
+        sync: false
+      - key: MAIL_FROM        # The sender address you verified in Brevo.
+        sync: false

@@ -36,7 +36,7 @@ def result(financials, config):
 def client(tmp_path, config):
     store = Store(tmp_path / "ai.sqlite", {**config["security"], "pbkdf2_iterations": 1000})
     client = TestClient(create_app(store))
-    client.post("/api/auth/register", json={"username": "asha", "password": "long-password-1"})
+    client.post("/api/auth/register", json={"username": "asha@example.com", "password": "long-password-1"})
     return client
 
 
