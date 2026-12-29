@@ -92,3 +92,11 @@ def test_analysis_reports_validation_errors(client, financials):
     file = {"filename": "a.csv", "content_b64": _csv_b64(financials)}
     result = client.post("/api/analysis/run", json={**file, "mapping": {"date": "date"}, "options": {}}).json()
     assert result["ok"] is False and result["errors"]
+
+
+def test_dead_session_cookie_is_cleared(client):
+    # Otherwise the web app keeps redirecting /login back to an empty dashboard.
+    client.cookies.set("udyog_session", "erased")
+    response = client.get("/api/auth/me")
+    assert response.status_code == 401
+    assert 'udyog_session=""' in response.headers["set-cookie"] and "Max-Age=0" in response.headers["set-cookie"]

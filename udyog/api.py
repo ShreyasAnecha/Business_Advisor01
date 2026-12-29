@@ -99,7 +99,11 @@ def create_app(store: Store | None = None) -> FastAPI:
     def current_user(request: Request) -> dict:
         user = app.state.store.session_user(request.cookies.get(COOKIE))
         if not user:
-            raise HTTPException(401, "Not signed in.")
+            # Drop a dead cookie (expired, or the free host erased the account); the web app
+            # sends any browser that still holds one away from the login page.
+            expired = Response()
+            expired.delete_cookie(COOKIE, path="/")
+            raise HTTPException(401, "Not signed in.", headers={"set-cookie": expired.headers["set-cookie"]})
         return user
 
     @app.get("/api/health")
