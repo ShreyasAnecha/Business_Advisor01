@@ -51,6 +51,13 @@ export type AnalysisOptions = {
   loan?: { principal: number; annual_rate: number; months: number; upfront_spend?: number; existing_emi?: number; existing_in_paid?: boolean };
 };
 
+export type AiSource = "gemini" | "offline";
+export type AiStatus = { enabled: boolean; model: string | null };
+export type ChatTurn = { question: string; answer: string };
+export type ChatReply = { answer: string; source: AiSource; notice: string | null };
+export type Recommendation = { priority: string; title: string; action: string; reason: string; evidence: string[] };
+export type RecommendationReply = { items: Recommendation[]; source: AiSource; notice: string | null };
+
 export class ApiError extends Error {
   constructor(public status: number, message: string) {
     super(message);
@@ -86,7 +93,24 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 
 const json = (data: unknown): RequestInit => ({ body: JSON.stringify(data) });
 
+// Only what the advisor needs: no file name, business name or uploaded rows.
+const advisorView = ({ forecasts, cash, loan, alerts }: Analysis) => ({
+  forecasts: Object.fromEntries(
+    Object.entries(forecasts ?? {}).map(([k, { model, actual, forecast }]) => [k, { model, actual, forecast }])
+  ),
+  cash,
+  loan: loan && { emi: loan.emi, total_interest: loan.total_interest },
+  alerts,
+});
+
 export const api = {
+  ai: {
+    status: () => request<AiStatus>("/ai/status"),
+    chat: (analysis: Analysis, question: string, history: ChatTurn[]) =>
+      request<ChatReply>("/ai/chat", { method: "POST", ...json({ analysis: advisorView(analysis), question, history }) }),
+    recommendations: (analysis: Analysis) =>
+      request<RecommendationReply>("/ai/recommendations", { method: "POST", ...json({ analysis: advisorView(analysis) }) }),
+  },
   analysis: {
     preview: (filename: string, content_b64: string) =>
       request<Preview>("/analysis/preview", { method: "POST", ...json({ filename, content_b64 }) }),

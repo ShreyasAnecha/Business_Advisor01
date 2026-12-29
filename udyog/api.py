@@ -11,7 +11,7 @@ from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from . import analysis
+from . import ai, analysis
 from .config import database_path, load_config
 from .storage import Store
 
@@ -49,6 +49,20 @@ class PreviewIn(BaseModel):
 class AnalysisIn(PreviewIn):
     mapping: dict[str, str | None]
     options: dict[str, Any] = Field(default_factory=dict)
+
+
+class ChatTurn(BaseModel):
+    question: str = Field(min_length=1, max_length=1000)
+    answer: str = Field(min_length=1, max_length=8000)
+
+
+class RecommendIn(BaseModel):
+    analysis: dict[str, Any]
+
+
+class ChatIn(RecommendIn):
+    question: str = Field(min_length=1, max_length=1000)
+    history: list[ChatTurn] = Field(default_factory=list, max_length=6)
 
 
 class ReviewsIn(BaseModel):
@@ -170,6 +184,23 @@ def create_app(store: Store | None = None) -> FastAPI:
     def analysis_run(body: AnalysisIn, user: dict = Depends(current_user)):
         return guarded(lambda: analysis.run(body.filename, body.content_b64, body.mapping,
                                             body.options, load_config()))
+
+    # ---------------- AI advisor (Gemini when GEMINI_API_KEY is set, otherwise offline) ----------------
+    limiter = ai.RateLimiter()
+
+    @app.get("/api/ai/status")
+    def ai_status(user: dict = Depends(current_user)):
+        return ai.status()
+
+    @app.post("/api/ai/chat")
+    def ai_chat(body: ChatIn, user: dict = Depends(current_user)):
+        return guarded(lambda: ai.chat(body.question, [t.model_dump() for t in body.history], body.analysis,
+                                       load_config()["app"]["currency"], lambda: limiter.allow(user["id"])))
+
+    @app.post("/api/ai/recommendations")
+    def ai_recommendations(body: RecommendIn, user: dict = Depends(current_user)):
+        return guarded(lambda: ai.recommend(body.analysis, load_config()["app"]["currency"],
+                                            lambda: limiter.allow(user["id"])))
 
     return app
 

@@ -2,10 +2,11 @@
 import { ChangeEvent, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
-import { ArrowUpRight, BriefcaseBusiness, FileChartColumnIncreasing, MessageCircle, Sparkles, Upload } from 'lucide-react';
+import { ArrowUpRight, BriefcaseBusiness, FileChartColumnIncreasing, Upload } from 'lucide-react';
 import { Analysis, AnalysisOptions, api, ApiError, Business, Mapping, Preview, RunSummary } from '@/lib/api';
 import { LineChart } from '@/components/line-chart';
 import { MarginGauge, MonthlyBars, RevenueDonut } from '@/components/analysis-charts';
+import { AiChat, AiRecommendations } from '@/components/ai-advisor';
 import { ThemeToggle } from '@/components/theme-toggle';
 
 const FIELDS: { key: keyof Mapping; label: string; required: boolean }[] = [
@@ -327,23 +328,9 @@ export default function Workspace() {
             </section>
           )}
 
-          <section className={`${card} relative overflow-hidden lg:col-span-2`} aria-labelledby='ai-chat-heading'>
-            <div className='pointer-events-none absolute -right-12 -top-16 size-48 rounded-full bg-blue-500/10 blur-3xl' />
-            <div className='relative flex h-full flex-col'>
-              <div className='flex items-start gap-3'><span className='grid size-10 shrink-0 place-items-center rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300'><MessageCircle size={18} /></span><div><p className='text-xs font-medium uppercase tracking-[0.15em] text-blue-600 dark:text-blue-300'>Coming soon</p><h2 id='ai-chat-heading' className='mt-1 text-lg font-semibold'>Ask your AI business advisor</h2></div></div>
-              <p className='mt-4 max-w-lg text-sm leading-6 text-zinc-600 dark:text-zinc-400'>A dedicated space for questions about your uploaded financials, forecasts, and business performance.</p>
-              <div className='mt-auto pt-5'><div className='flex items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 dark:border-white/10 dark:bg-[#0d131e]'><span className='flex-1 text-sm text-zinc-400'>Ask a question about this analysis…</span><button type='button' disabled aria-label='AI chat will be available soon' className='grid size-8 place-items-center rounded-lg bg-blue-600/50 text-white opacity-60' title='AI chat is coming soon'><ArrowUpRight size={16} /></button></div><p className='mt-2 text-[11px] text-zinc-500 dark:text-zinc-500'>AI chat is not active yet.</p></div>
-            </div>
-          </section>
+          <AiChat analysis={result} card={card} onError={fail} />
 
-          <section className={`${card} relative overflow-hidden lg:col-span-2`} aria-labelledby='ai-recommendations-heading'>
-            <div className='pointer-events-none absolute -right-12 -top-16 size-48 rounded-full bg-violet-500/10 blur-3xl' />
-            <div className='relative flex h-full flex-col'>
-              <div className='flex items-start gap-3'><span className='grid size-10 shrink-0 place-items-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-500/10 dark:text-violet-300'><Sparkles size={18} /></span><div><p className='text-xs font-medium uppercase tracking-[0.15em] text-violet-600 dark:text-violet-300'>Coming soon</p><h2 id='ai-recommendations-heading' className='mt-1 text-lg font-semibold'>AI recommendations</h2></div></div>
-              <p className='mt-4 max-w-lg text-sm leading-6 text-zinc-600 dark:text-zinc-400'>A future panel for personalized next steps grounded in your trends, cash outlook, and uploaded records.</p>
-              <div className='mt-auto space-y-2 pt-5' aria-label='Planned recommendation insights'><div className='rounded-xl border border-dashed border-zinc-200 px-3 py-2.5 text-sm text-zinc-500 dark:border-white/10 dark:text-zinc-400'>Revenue and expense trend insights</div><div className='rounded-xl border border-dashed border-zinc-200 px-3 py-2.5 text-sm text-zinc-500 dark:border-white/10 dark:text-zinc-400'>Cash flow and planning suggestions</div></div>
-            </div>
-          </section>
+          <AiRecommendations analysis={result} card={card} onError={fail} />
 
           {series && result.forecasts && (
             <section className={`${card} lg:col-span-2`}>
