@@ -19,6 +19,9 @@ def call(path, body=None, method=None):
     return data if data[:4] == b"%PDF" else json.loads(data) if data[:1] in b"{[" else data
 
 
+home = call("/")
+assert b'href="/login"' in home and b"udyogmitraai@gmail.com" in home
+assert call("/site/style.css") and call("/site/assets/logo.svg")
 assert b"Udyog Mitra" in call("/login")
 call("/api/auth/demo", {}, "POST")
 businesses = call("/api/businesses")["businesses"]

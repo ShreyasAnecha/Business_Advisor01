@@ -45,7 +45,7 @@
 
   // Clicking the logo plays the animation again; from further down the page it returns to the top first.
   let plays = 0;
-  const replay = () => { picture.src = `assets/logo.svg?play=${++plays}`; };
+  const replay = () => { picture.src = `/site/assets/logo.svg?play=${++plays}`; };
   logo.addEventListener('click', (event) => {
     event.preventDefault();
     const away = scrollY > 4;

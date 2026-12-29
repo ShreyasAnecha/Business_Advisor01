@@ -19,6 +19,7 @@ COPY udyog ./udyog
 COPY sample_data ./sample_data
 COPY --from=web /web/.next/standalone ./web
 COPY --from=web /web/.next/static ./web/.next/static
+COPY --from=web /web/public ./web/public
 # One thread per library keeps memory low and is faster on a small shared CPU.
 ENV PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NEXT_TELEMETRY_DISABLED=1 \
     UDYOG_COOKIE_SECURE=true UDYOG_FORECAST_CACHE=/app/sample_forecasts.pkl PORT=10000
