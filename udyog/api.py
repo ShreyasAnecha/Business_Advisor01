@@ -12,6 +12,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from . import analysis
+from .api_tools import add_tools
 from .config import database_path, load_config
 from .storage import Store
 
@@ -171,6 +172,7 @@ def create_app(store: Store | None = None) -> FastAPI:
         return guarded(lambda: analysis.run(body.filename, body.content_b64, body.mapping,
                                             body.options, load_config()))
 
+    add_tools(app, current_user, guarded, set_session)
     return app
 
 

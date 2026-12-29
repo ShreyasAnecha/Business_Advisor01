@@ -1,0 +1,75 @@
+[
+  {
+    "id": "sharma_kirana",
+    "name": "Sharma Kirana Store",
+    "kind": "Grocery shop",
+    "story": "Healthy shop with a festival peak every October and November.",
+    "shows": "Seasonal forecasting and a strong health score",
+    "options": {
+      "opening_cash": 520000,
+      "buffer": 250000
+    }
+  },
+  {
+    "id": "deccan_auto",
+    "name": "Deccan Auto Components",
+    "kind": "Small manufacturer",
+    "story": "Profitable on paper, but big buyers pay late and cash keeps running short.",
+    "shows": "Late-payment prediction and a cash shortfall warning",
+    "options": {
+      "opening_cash": 7300000,
+      "buffer": 600000,
+      "loan": {
+        "principal": 1000000,
+        "annual_rate": 13,
+        "months": 36,
+        "upfront_spend": 1000000
+      }
+    }
+  },
+  {
+    "id": "meera_boutique",
+    "name": "Meera Boutique",
+    "kind": "Clothing retailer",
+    "story": "Earns most of its profit in the wedding and festival months and loses money in summer.",
+    "shows": "Loss-making months and planning for the off season",
+    "options": {
+      "opening_cash": 520000,
+      "buffer": 200000
+    }
+  },
+  {
+    "id": "annapurna_foods",
+    "name": "Annapurna Foods",
+    "kind": "Catering kitchen",
+    "story": "Sales are flat while ingredient costs climb, so the margin is slowly disappearing.",
+    "shows": "Falling margins, a weak health score and a loan that is not affordable",
+    "options": {
+      "opening_cash": 1650000,
+      "buffer": 300000,
+      "loan": {
+        "principal": 800000,
+        "annual_rate": 14,
+        "months": 24,
+        "upfront_spend": 800000
+      }
+    }
+  },
+  {
+    "id": "techfix_services",
+    "name": "TechFix IT Services",
+    "kind": "IT support firm",
+    "story": "Growing quickly on service contracts and thinking about a loan to expand.",
+    "shows": "Growth forecasting and a loan check that passes",
+    "options": {
+      "opening_cash": 900000,
+      "buffer": 300000,
+      "loan": {
+        "principal": 600000,
+        "annual_rate": 12,
+        "months": 36,
+        "upfront_spend": 600000
+      }
+    }
+  }
+]

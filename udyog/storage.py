@@ -74,6 +74,26 @@ class Store:
         except sqlite3.IntegrityError:
             raise ValueError("That username is unavailable.") from None
 
+    # ---- demo visitors: throwaway accounts that can never be signed in to with a password ----
+    DEMO = "!demo"  # not a hex digest, so it can never equal a real password hash
+
+    def create_demo(self, names, keep=200):
+        with self.connection() as db:
+            old = [r["id"] for r in db.execute("SELECT id FROM users WHERE digest=? ORDER BY id DESC LIMIT -1 OFFSET ?",
+                                               (self.DEMO, keep - 1))]
+            for user_id in old:
+                owned = "(SELECT id FROM businesses WHERE user_id=?)"
+                db.execute(f"DELETE FROM runs WHERE business_id IN {owned}", (user_id,))
+                db.execute(f"DELETE FROM reviews WHERE business_id IN {owned}", (user_id,))
+                for table in ("businesses", "sessions"):
+                    db.execute(f"DELETE FROM {table} WHERE user_id=?", (user_id,))
+                db.execute("DELETE FROM users WHERE id=?", (user_id,))
+            username = f"guest-{secrets.token_hex(4)}"
+            user_id = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
+                                 (username, secrets.token_bytes(32).hex(), self.DEMO, 1)).lastrowid
+            db.executemany("INSERT INTO businesses(user_id,name) VALUES(?,?)", [(user_id, n) for n in names])
+        return {"id": user_id, "username": username}
+
     def login(self, username, password):
         username = username.strip().lower()
         now = time.time()

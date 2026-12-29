@@ -1,0 +1,793 @@
+invoice_no,invoice_date,customer,product,amount,cost,due_date,paid_date
+INV-1001,2023-12-03,Zenith Software Park,Office lunch contracts,56410,35052,2024-01-02,2024-01-11
+INV-1002,2023-12-04,City Marriage Hall,Office lunch contracts,96160,58721,2023-12-19,2023-12-18
+INV-1003,2023-12-04,Tiffin subscribers,Snack boxes,21280,13908,2023-12-04,2023-12-04
+INV-1004,2023-12-05,Lakeview Clinic,Event catering,38310,21069,2024-01-04,2024-01-12
+INV-1005,2023-12-14,Metro Coaching Classes,Tiffin service,105830,73036,2024-01-13,2024-02-04
+INV-1006,2023-12-14,City Marriage Hall,Event catering,129260,74845,2023-12-29,2024-01-08
+INV-1007,2023-12-17,Tiffin subscribers,Event catering,29530,17046,2023-12-17,2023-12-17
+INV-1008,2023-12-20,Lakeview Clinic,Tiffin service,30930,21455,2024-01-19,2024-01-16
+INV-1009,2023-12-20,Lakeview Clinic,Event catering,20850,11725,2024-01-19,2024-01-16
+INV-1010,2023-12-21,Zenith Software Park,Office lunch contracts,31270,18283,2024-01-20,2024-01-19
+INV-1011,2023-12-22,Tiffin subscribers,Office lunch contracts,28710,17898,2023-12-22,2023-12-22
+INV-1012,2023-12-23,Tiffin subscribers,Event catering,35110,19737,2023-12-23,2023-12-23
+INV-1013,2023-12-23,Zenith Software Park,Tiffin service,41540,28524,2024-01-22,2024-01-21
+INV-1014,2023-12-24,Zenith Software Park,Snack boxes,52810,32547,2024-01-23,2024-01-22
+INV-1015,2023-12-25,Lakeview Clinic,Office lunch contracts,34850,21450,2024-01-24,2024-01-21
+INV-1016,2023-12-27,Tiffin subscribers,Tiffin service,38730,26447,2023-12-27,2023-12-27
+INV-1017,2023-12-28,Zenith Software Park,Tiffin service,49650,33756,2024-01-27,2024-01-23
+INV-1018,2023-12-28,Zenith Software Park,Snack boxes,37870,24473,2024-01-27,2024-01-31
+INV-1019,2023-12-28,Tiffin subscribers,Snack boxes,21110,13446,2023-12-28,2023-12-28
+INV-1020,2023-12-29,Zenith Software Park,Office lunch contracts,28820,17310,2024-01-28,2024-01-26
+INV-1021,2023-12-29,Tiffin subscribers,Event catering,18760,10431,2023-12-29,2023-12-29
+INV-1022,2023-12-31,Zenith Software Park,Snack boxes,56980,37255,2024-01-30,2024-01-30
+INV-1023,2024-01-03,Zenith Software Park,Tiffin service,24000,16111,2024-02-02,2024-02-01
+INV-1024,2024-01-03,City Marriage Hall,Event catering,64730,37474,2024-01-18,2024-01-13
+INV-1025,2024-01-03,Tiffin subscribers,Tiffin service,46120,31110,2024-01-03,2024-01-03
+INV-1026,2024-01-06,Lakeview Clinic,Snack boxes,73010,44488,2024-02-05,2024-02-08
+INV-1027,2024-01-06,Metro Coaching Classes,Office lunch contracts,47500,28502,2024-02-05,2024-02-04
+INV-1028,2024-01-06,Tiffin subscribers,Office lunch contracts,28480,17739,2024-01-06,2024-01-06
+INV-1029,2024-01-11,Lakeview Clinic,Tiffin service,63110,44612,2024-02-10,2024-02-06
+INV-1030,2024-01-12,Zenith Software Park,Event catering,31410,17736,2024-02-11,2024-02-07
+INV-1031,2024-01-12,Tiffin subscribers,Office lunch contracts,43780,26105,2024-01-12,2024-01-12
+INV-1032,2024-01-12,Zenith Software Park,Event catering,29130,15978,2024-02-11,2024-02-04
+INV-1033,2024-01-13,Zenith Software Park,Event catering,30970,17830,2024-02-12,2024-02-06
+INV-1034,2024-01-15,Metro Coaching Classes,Tiffin service,61510,42032,2024-02-14,2024-02-29
+INV-1035,2024-01-15,Zenith Software Park,Tiffin service,22090,14839,2024-02-14,2024-02-11
+INV-1036,2024-01-17,Tiffin subscribers,Tiffin service,28300,19833,2024-01-17,2024-01-17
+INV-1037,2024-01-18,Zenith Software Park,Tiffin service,29010,19096,2024-02-17,2024-02-17
+INV-1038,2024-01-22,Zenith Software Park,Tiffin service,35350,23594,2024-02-21,2024-02-17
+INV-1039,2024-01-23,Zenith Software Park,Event catering,36500,20211,2024-02-22,2024-02-18
+INV-1040,2024-01-25,Zenith Software Park,Snack boxes,37680,23447,2024-02-24,2024-03-02
+INV-1041,2024-01-26,Zenith Software Park,Snack boxes,27940,18201,2024-02-25,2024-02-21
+INV-1042,2024-01-27,City Marriage Hall,Office lunch contracts,122430,71880,2024-02-11,2024-02-03
+INV-1043,2024-01-28,Tiffin subscribers,Event catering,26040,14970,2024-01-28,2024-01-28
+INV-1044,2024-01-29,Zenith Software Park,Tiffin service,26760,17595,2024-02-28,2024-02-25
+INV-1045,2024-02-01,Zenith Software Park,Office lunch contracts,66660,39523,2024-03-02,2024-03-14
+INV-1046,2024-02-03,City Marriage Hall,Event catering,46520,27180,2024-02-18,2024-03-03
+INV-1047,2024-02-03,Tiffin subscribers,Office lunch contracts,26470,15644,2024-02-03,2024-02-03
+INV-1048,2024-02-03,Lakeview Clinic,Event catering,40940,22410,2024-03-04,2024-03-01
+INV-1049,2024-02-03,Metro Coaching Classes,Tiffin service,62860,43423,2024-03-04,2024-03-22
+INV-1050,2024-02-04,City Marriage Hall,Event catering,31620,17941,2024-02-19,2024-02-14
+INV-1051,2024-02-05,City Marriage Hall,Tiffin service,50190,34403,2024-02-20,2024-02-14
+INV-1052,2024-02-05,Zenith Software Park,Tiffin service,42860,29801,2024-03-06,2024-03-05
+INV-1053,2024-02-05,Zenith Software Park,Event catering,75870,41374,2024-03-06,2024-03-20
+INV-1054,2024-02-06,Tiffin subscribers,Event catering,43820,24712,2024-02-06,2024-02-06
+INV-1055,2024-02-06,Tiffin subscribers,Snack boxes,48970,31129,2024-02-06,2024-02-06
+INV-1056,2024-02-09,Lakeview Clinic,Office lunch contracts,31740,18746,2024-03-10,2024-03-05
+INV-1057,2024-02-12,Tiffin subscribers,Tiffin service,46990,31654,2024-02-12,2024-02-12
+INV-1058,2024-02-12,Lakeview Clinic,Snack boxes,25560,16103,2024-03-13,2024-03-19
+INV-1059,2024-02-16,Zenith Software Park,Tiffin service,43620,29405,2024-03-17,2024-03-17
+INV-1060,2024-02-18,Zenith Software Park,Snack boxes,34770,22205,2024-03-19,2024-03-11
+INV-1061,2024-02-19,City Marriage Hall,Snack boxes,49100,31220,2024-03-05,2024-02-28
+INV-1062,2024-02-21,Zenith Software Park,Tiffin service,37530,26715,2024-03-22,2024-03-14
+INV-1063,2024-02-23,Tiffin subscribers,Snack boxes,52110,33146,2024-02-23,2024-02-23
+INV-1064,2024-02-26,Lakeview Clinic,Tiffin service,43330,30404,2024-03-27,2024-03-25
+INV-1065,2024-02-26,Metro Coaching Classes,Event catering,46790,26329,2024-03-27,2024-04-19
+INV-1066,2024-02-28,City Marriage Hall,Office lunch contracts,34670,21823,2024-03-14,2024-03-23
+INV-1067,2024-03-01,Zenith Software Park,Event catering,34100,19535,2024-03-31,2024-03-27
+INV-1068,2024-03-02,City Marriage Hall,Event catering,26660,14667,2024-03-17,2024-03-30
+INV-1069,2024-03-02,Tiffin subscribers,Tiffin service,37890,25778,2024-03-02,2024-03-02
+INV-1070,2024-03-03,Lakeview Clinic,Office lunch contracts,37640,22915,2024-04-02,2024-03-26
+INV-1071,2024-03-03,Metro Coaching Classes,Snack boxes,46490,29471,2024-04-02,2024-04-22
+INV-1072,2024-03-04,Zenith Software Park,Tiffin service,64890,44725,2024-04-03,2024-03-26
+INV-1073,2024-03-04,Tiffin subscribers,Office lunch contracts,71250,43624,2024-03-04,2024-03-04
+INV-1074,2024-03-05,Zenith Software Park,Tiffin service,50260,34360,2024-04-04,2024-04-16
+INV-1075,2024-03-06,City Marriage Hall,Office lunch contracts,15260,8970,2024-03-21,2024-03-13
+INV-1076,2024-03-06,City Marriage Hall,Event catering,29500,16512,2024-03-21,2024-03-14
+INV-1077,2024-03-06,City Marriage Hall,Event catering,29750,17139,2024-03-21,2024-04-02
+INV-1078,2024-03-11,Metro Coaching Classes,Tiffin service,56020,37935,2024-04-10,2024-04-08
+INV-1079,2024-03-13,City Marriage Hall,Event catering,35130,20049,2024-03-28,2024-04-15
+INV-1080,2024-03-13,Lakeview Clinic,Office lunch contracts,39490,23303,2024-04-12,2024-04-18
+INV-1081,2024-03-18,City Marriage Hall,Tiffin service,23130,15657,2024-04-02,2024-03-29
+INV-1082,2024-03-23,Zenith Software Park,Office lunch contracts,53410,32089,2024-04-22,2024-04-22
+INV-1083,2024-03-25,Zenith Software Park,Tiffin service,35550,24557,2024-04-24,2024-05-12
+INV-1084,2024-03-25,Lakeview Clinic,Tiffin service,43780,31149,2024-04-24,2024-04-17
+INV-1085,2024-03-25,Tiffin subscribers,Office lunch contracts,43150,27020,2024-03-25,2024-03-25
+INV-1086,2024-03-27,City Marriage Hall,Event catering,28650,16087,2024-04-11,2024-04-05
+INV-1087,2024-03-29,Zenith Software Park,Office lunch contracts,56640,33376,2024-04-28,2024-05-11
+INV-1088,2024-03-31,City Marriage Hall,Office lunch contracts,28960,17954,2024-04-15,2024-04-11
+INV-1089,2024-04-03,Zenith Software Park,Event catering,64340,35539,2024-05-03,2024-05-22
+INV-1090,2024-04-04,City Marriage Hall,Office lunch contracts,37050,22265,2024-04-19,2024-04-14
+INV-1091,2024-04-05,Tiffin subscribers,Tiffin service,36270,25816,2024-04-05,2024-04-05
+INV-1092,2024-04-05,Lakeview Clinic,Office lunch contracts,62050,36636,2024-05-05,2024-05-15
+INV-1093,2024-04-07,Metro Coaching Classes,Snack boxes,19540,12326,2024-05-07,2024-05-04
+INV-1094,2024-04-07,Zenith Software Park,Event catering,53310,31578,2024-05-07,2024-05-05
+INV-1095,2024-04-09,Metro Coaching Classes,Office lunch contracts,32760,20632,2024-05-09,2024-05-03
+INV-1096,2024-04-12,Zenith Software Park,Tiffin service,38600,27957,2024-05-12,2024-05-09
+INV-1097,2024-04-13,Zenith Software Park,Event catering,36380,20754,2024-05-13,2024-05-07
+INV-1098,2024-04-13,Zenith Software Park,Tiffin service,53610,36685,2024-05-13,2024-05-10
+INV-1099,2024-04-18,Tiffin subscribers,Office lunch contracts,43960,26403,2024-04-18,2024-04-18
+INV-1100,2024-04-18,Zenith Software Park,Event catering,64190,36406,2024-05-18,2024-05-10
+INV-1101,2024-04-19,Metro Coaching Classes,Office lunch contracts,22130,13475,2024-05-19,2024-05-16
+INV-1102,2024-04-19,City Marriage Hall,Tiffin service,31170,21856,2024-05-04,2024-04-28
+INV-1103,2024-04-23,Metro Coaching Classes,Office lunch contracts,22400,13732,2024-05-23,2024-05-18
+INV-1104,2024-04-23,City Marriage Hall,Event catering,21680,12024,2024-05-08,2024-05-06
+INV-1105,2024-04-23,Tiffin subscribers,Office lunch contracts,74900,46455,2024-04-23,2024-04-23
+INV-1106,2024-04-24,City Marriage Hall,Office lunch contracts,35580,22043,2024-05-09,2024-05-08
+INV-1107,2024-04-25,City Marriage Hall,Office lunch contracts,20920,13075,2024-05-10,2024-05-24
+INV-1108,2024-04-28,City Marriage Hall,Tiffin service,35510,24407,2024-05-13,2024-05-14
+INV-1109,2024-04-30,City Marriage Hall,Event catering,25010,14188,2024-05-15,2024-05-13
+INV-1110,2024-04-30,Lakeview Clinic,Office lunch contracts,48680,29825,2024-05-30,2024-05-22
+INV-1111,2024-05-02,Zenith Software Park,Event catering,39790,22637,2024-06-01,2024-05-26
+INV-1112,2024-05-03,City Marriage Hall,Event catering,40190,22712,2024-05-18,2024-05-27
+INV-1113,2024-05-04,Tiffin subscribers,Office lunch contracts,113030,72194,2024-05-04,2024-05-04
+INV-1114,2024-05-04,Lakeview Clinic,Snack boxes,19260,12298,2024-06-03,2024-05-30
+INV-1115,2024-05-05,Metro Coaching Classes,Office lunch contracts,35280,22607,2024-06-04,2024-06-15
+INV-1116,2024-05-06,Zenith Software Park,Tiffin service,50890,35274,2024-06-05,2024-06-01
+INV-1117,2024-05-06,Zenith Software Park,Office lunch contracts,59800,35761,2024-06-05,2024-06-21
+INV-1118,2024-05-08,City Marriage Hall,Event catering,49560,28547,2024-05-23,2024-05-19
+INV-1119,2024-05-10,Lakeview Clinic,Tiffin service,18660,12655,2024-06-09,2024-06-09
+INV-1120,2024-05-11,Zenith Software Park,Snack boxes,55620,36631,2024-06-10,2024-06-30
+INV-1121,2024-05-11,Zenith Software Park,Tiffin service,28600,19654,2024-06-10,2024-06-30
+INV-1122,2024-05-18,Lakeview Clinic,Office lunch contracts,18350,11377,2024-06-17,2024-06-16
+INV-1123,2024-05-18,City Marriage Hall,Office lunch contracts,37990,24063,2024-06-02,2024-05-27
+INV-1124,2024-05-19,City Marriage Hall,Tiffin service,53330,36988,2024-06-03,2024-06-16
+INV-1125,2024-05-21,Lakeview Clinic,Tiffin service,24270,16581,2024-06-20,2024-06-15
+INV-1126,2024-05-22,Zenith Software Park,Office lunch contracts,40700,25118,2024-06-21,2024-06-19
+INV-1127,2024-05-22,Metro Coaching Classes,Tiffin service,25020,17259,2024-06-21,2024-06-21
+INV-1128,2024-05-26,Lakeview Clinic,Office lunch contracts,13450,8460,2024-06-25,2024-06-30
+INV-1129,2024-05-26,Zenith Software Park,Event catering,57140,32669,2024-06-25,2024-07-06
+INV-1130,2024-05-28,Tiffin subscribers,Office lunch contracts,95150,57005,2024-05-28,2024-05-28
+INV-1131,2024-05-30,Lakeview Clinic,Event catering,26020,14774,2024-06-29,2024-06-29
+INV-1132,2024-05-31,Metro Coaching Classes,Snack boxes,26610,17550,2024-06-30,2024-06-23
+INV-1133,2024-06-03,Zenith Software Park,Event catering,44190,25838,2024-07-03,2024-07-09
+INV-1134,2024-06-04,City Marriage Hall,Snack boxes,42750,28228,2024-06-19,2024-06-30
+INV-1135,2024-06-09,Tiffin subscribers,Office lunch contracts,59540,36979,2024-06-09,2024-06-09
+INV-1136,2024-06-09,Lakeview Clinic,Tiffin service,28000,19147,2024-07-09,2024-07-03
+INV-1137,2024-06-11,Metro Coaching Classes,Office lunch contracts,15040,9148,2024-07-11,2024-07-06
+INV-1138,2024-06-11,Zenith Software Park,Snack boxes,60530,38920,2024-07-11,2024-07-17
+INV-1139,2024-06-14,Metro Coaching Classes,Event catering,30980,17628,2024-07-14,2024-07-29
+INV-1140,2024-06-17,City Marriage Hall,Office lunch contracts,39270,23637,2024-07-02,2024-07-11
+INV-1141,2024-06-17,Zenith Software Park,Office lunch contracts,36930,22683,2024-07-17,2024-07-09
+INV-1142,2024-06-18,Lakeview Clinic,Office lunch contracts,20890,13506,2024-07-18,2024-07-14
+INV-1143,2024-06-19,Lakeview Clinic,Tiffin service,26930,18891,2024-07-19,2024-07-17
+INV-1144,2024-06-20,Zenith Software Park,Office lunch contracts,43990,26690,2024-07-20,2024-07-14
+INV-1145,2024-06-22,Lakeview Clinic,Office lunch contracts,33960,21612,2024-07-22,2024-07-29
+INV-1146,2024-06-23,Tiffin subscribers,Office lunch contracts,46230,29505,2024-06-23,2024-06-23
+INV-1147,2024-06-25,Zenith Software Park,Event catering,32640,18323,2024-07-25,2024-07-21
+INV-1148,2024-06-25,City Marriage Hall,Tiffin service,27660,19930,2024-07-10,2024-07-26
+INV-1149,2024-06-26,Zenith Software Park,Office lunch contracts,58770,35680,2024-07-26,2024-07-23
+INV-1150,2024-06-28,City Marriage Hall,Office lunch contracts,46420,28360,2024-07-13,2024-07-08
+INV-1151,2024-06-28,Metro Coaching Classes,Tiffin service,19320,13117,2024-07-28,2024-08-07
+INV-1152,2024-06-30,Tiffin subscribers,Event catering,65850,36750,2024-06-30,2024-06-30
+INV-1153,2024-06-30,Metro Coaching Classes,Tiffin service,31210,21863,2024-07-30,2024-07-31
+INV-1154,2024-06-30,City Marriage Hall,Tiffin service,35150,25620,2024-07-15,2024-07-14
+INV-1155,2024-07-02,Zenith Software Park,Event catering,28130,16651,2024-08-01,2024-07-28
+INV-1156,2024-07-03,City Marriage Hall,Office lunch contracts,59100,35679,2024-07-18,2024-07-10
+INV-1157,2024-07-05,Tiffin subscribers,Event catering,30990,18757,2024-07-05,2024-07-05
+INV-1158,2024-07-09,Lakeview Clinic,Event catering,24820,14211,2024-08-08,2024-08-05
+INV-1159,2024-07-10,Metro Coaching Classes,Tiffin service,77470,54334,2024-08-09,2024-08-08
+INV-1160,2024-07-10,Tiffin subscribers,Office lunch contracts,24520,15394,2024-07-10,2024-07-10
+INV-1161,2024-07-10,Zenith Software Park,Office lunch contracts,42680,26346,2024-08-09,2024-08-08
+INV-1162,2024-07-11,Tiffin subscribers,Office lunch contracts,31860,19492,2024-07-11,2024-07-11
+INV-1163,2024-07-13,Zenith Software Park,Event catering,53790,32590,2024-08-12,2024-08-09
+INV-1164,2024-07-16,Zenith Software Park,Event catering,56210,33849,2024-08-15,2024-08-07
+INV-1165,2024-07-17,Zenith Software Park,Office lunch contracts,26570,16678,2024-08-16,2024-08-08
+INV-1166,2024-07-17,Tiffin subscribers,Event catering,28190,16801,2024-07-17,2024-07-17
+INV-1167,2024-07-17,Tiffin subscribers,Office lunch contracts,23630,15230,2024-07-17,2024-07-17
+INV-1168,2024-07-24,Tiffin subscribers,Event catering,25530,15509,2024-07-24,2024-07-24
+INV-1169,2024-07-24,City Marriage Hall,Office lunch contracts,78000,49260,2024-08-08,2024-08-08
+INV-1170,2024-07-25,Lakeview Clinic,Tiffin service,22800,16609,2024-08-24,2024-08-18
+INV-1171,2024-07-25,City Marriage Hall,Event catering,36990,22358,2024-08-09,2024-08-07
+INV-1172,2024-07-27,Zenith Software Park,Event catering,32560,19655,2024-08-26,2024-08-22
+INV-1173,2024-07-27,Zenith Software Park,Event catering,55670,33580,2024-08-26,2024-09-07
+INV-1174,2024-07-28,Tiffin subscribers,Tiffin service,32050,22550,2024-07-28,2024-07-28
+INV-1175,2024-07-29,Lakeview Clinic,Office lunch contracts,26360,16155,2024-08-28,2024-08-27
+INV-1176,2024-07-29,Lakeview Clinic,Event catering,19210,11190,2024-08-28,2024-08-24
+INV-1177,2024-08-05,Zenith Software Park,Event catering,35460,20042,2024-09-04,2024-08-27
+INV-1178,2024-08-06,City Marriage Hall,Snack boxes,45270,30530,2024-08-21,2024-08-17
+INV-1179,2024-08-07,Tiffin subscribers,Office lunch contracts,46900,30100,2024-08-07,2024-08-07
+INV-1180,2024-08-10,Lakeview Clinic,Event catering,59700,35463,2024-09-09,2024-09-02
+INV-1181,2024-08-11,Metro Coaching Classes,Event catering,11110,6708,2024-09-10,2024-09-09
+INV-1182,2024-08-11,Tiffin subscribers,Event catering,48500,28732,2024-08-11,2024-08-11
+INV-1183,2024-08-12,Zenith Software Park,Snack boxes,57390,38799,2024-09-11,2024-09-04
+INV-1184,2024-08-12,City Marriage Hall,Office lunch contracts,36710,23100,2024-08-27,2024-08-27
+INV-1185,2024-08-14,City Marriage Hall,Event catering,43510,25556,2024-08-29,2024-08-26
+INV-1186,2024-08-16,Metro Coaching Classes,Office lunch contracts,22550,13902,2024-09-15,2024-10-02
+INV-1187,2024-08-17,Zenith Software Park,Event catering,51540,29237,2024-09-16,2024-09-16
+INV-1188,2024-08-17,Lakeview Clinic,Office lunch contracts,45480,28867,2024-09-16,2024-09-11
+INV-1189,2024-08-17,Metro Coaching Classes,Event catering,18910,11309,2024-09-16,2024-10-07
+INV-1190,2024-08-17,City Marriage Hall,Event catering,47000,26811,2024-09-01,2024-09-14
+INV-1191,2024-08-19,Tiffin subscribers,Event catering,27820,15860,2024-08-19,2024-08-19
+INV-1192,2024-08-19,Metro Coaching Classes,Event catering,22780,12907,2024-09-18,2024-10-11
+INV-1193,2024-08-22,Zenith Software Park,Event catering,40580,24387,2024-09-21,2024-09-20
+INV-1194,2024-08-27,City Marriage Hall,Office lunch contracts,41560,27023,2024-09-11,2024-09-08
+INV-1195,2024-08-28,Zenith Software Park,Event catering,32420,18337,2024-09-27,2024-10-08
+INV-1196,2024-08-30,Metro Coaching Classes,Snack boxes,17400,11349,2024-09-29,2024-10-14
+INV-1197,2024-08-30,Tiffin subscribers,Tiffin service,57320,39959,2024-08-30,2024-08-30
+INV-1198,2024-08-31,Zenith Software Park,Event catering,49620,30325,2024-09-30,2024-09-24
+INV-1199,2024-09-01,Zenith Software Park,Event catering,28120,16833,2024-10-01,2024-10-18
+INV-1200,2024-09-01,City Marriage Hall,Event catering,78540,48317,2024-09-16,2024-09-30
+INV-1201,2024-09-02,Tiffin subscribers,Event catering,30790,17666,2024-09-02,2024-09-02
+INV-1202,2024-09-03,Lakeview Clinic,Tiffin service,38700,27541,2024-10-03,2024-10-11
+INV-1203,2024-09-04,Metro Coaching Classes,Tiffin service,31850,22446,2024-10-04,2024-10-02
+INV-1204,2024-09-05,Zenith Software Park,Office lunch contracts,39370,25291,2024-10-05,2024-10-01
+INV-1205,2024-09-06,Metro Coaching Classes,Event catering,18320,11048,2024-10-06,2024-10-29
+INV-1206,2024-09-06,Metro Coaching Classes,Snack boxes,27360,18868,2024-10-06,2024-10-23
+INV-1207,2024-09-08,Metro Coaching Classes,Event catering,18840,10928,2024-10-08,2024-10-02
+INV-1208,2024-09-08,Zenith Software Park,Office lunch contracts,33240,21195,2024-10-08,2024-10-07
+INV-1209,2024-09-10,City Marriage Hall,Snack boxes,58080,39295,2024-09-25,2024-09-20
+INV-1210,2024-09-13,City Marriage Hall,Event catering,86790,49383,2024-09-28,2024-10-16
+INV-1211,2024-09-14,Lakeview Clinic,Office lunch contracts,50600,31061,2024-10-14,2024-10-08
+INV-1212,2024-09-15,Tiffin subscribers,Office lunch contracts,31460,19790,2024-09-15,2024-09-15
+INV-1213,2024-09-16,Lakeview Clinic,Tiffin service,51040,36404,2024-10-16,2024-10-12
+INV-1214,2024-09-17,Tiffin subscribers,Office lunch contracts,27920,17316,2024-09-17,2024-09-17
+INV-1215,2024-09-18,Tiffin subscribers,Snack boxes,29790,19559,2024-09-18,2024-09-18
+INV-1216,2024-09-21,Zenith Software Park,Tiffin service,42850,31759,2024-10-21,2024-10-15
+INV-1217,2024-09-21,Tiffin subscribers,Tiffin service,37520,26206,2024-09-21,2024-09-21
+INV-1218,2024-09-22,Zenith Software Park,Tiffin service,30840,22429,2024-10-22,2024-10-19
+INV-1219,2024-09-28,Zenith Software Park,Office lunch contracts,53760,34798,2024-10-28,2024-10-27
+INV-1220,2024-09-29,Zenith Software Park,Tiffin service,51660,37019,2024-10-29,2024-10-26
+INV-1221,2024-10-01,Zenith Software Park,Snack boxes,30280,20164,2024-10-31,2024-10-31
+INV-1222,2024-10-02,City Marriage Hall,Tiffin service,67750,49252,2024-10-17,2024-10-16
+INV-1223,2024-10-02,Tiffin subscribers,Tiffin service,108330,79733,2024-10-02,2024-10-02
+INV-1224,2024-10-04,Lakeview Clinic,Tiffin service,29970,21490,2024-11-03,2024-11-07
+INV-1225,2024-10-05,Metro Coaching Classes,Office lunch contracts,17710,11329,2024-11-04,2024-11-23
+INV-1226,2024-10-06,Zenith Software Park,Tiffin service,31630,22237,2024-11-05,2024-11-22
+INV-1227,2024-10-07,Lakeview Clinic,Event catering,28650,17647,2024-11-06,2024-11-13
+INV-1228,2024-10-10,Zenith Software Park,Event catering,30350,18573,2024-11-09,2024-11-14
+INV-1229,2024-10-10,Metro Coaching Classes,Office lunch contracts,17300,10696,2024-11-09,2024-11-02
+INV-1230,2024-10-13,Zenith Software Park,Event catering,38480,23091,2024-11-12,2024-11-29
+INV-1231,2024-10-13,Zenith Software Park,Tiffin service,28630,21465,2024-11-12,2024-11-09
+INV-1232,2024-10-13,Zenith Software Park,Office lunch contracts,39710,25887,2024-11-12,2024-11-08
+INV-1233,2024-10-14,Zenith Software Park,Office lunch contracts,31550,20375,2024-11-13,2024-11-30
+INV-1234,2024-10-15,City Marriage Hall,Event catering,79900,48584,2024-10-30,2024-10-23
+INV-1235,2024-10-17,Metro Coaching Classes,Event catering,33040,20197,2024-11-16,2024-12-08
+INV-1236,2024-10-18,Metro Coaching Classes,Office lunch contracts,27140,17731,2024-11-17,2024-12-03
+INV-1237,2024-10-19,City Marriage Hall,Snack boxes,60720,41323,2024-11-03,2024-10-26
+INV-1238,2024-10-20,Zenith Software Park,Office lunch contracts,41210,27032,2024-11-19,2024-11-29
+INV-1239,2024-10-21,Zenith Software Park,Tiffin service,29950,21220,2024-11-20,2024-12-01
+INV-1240,2024-10-24,Tiffin subscribers,Event catering,114770,69855,2024-10-24,2024-10-24
+INV-1241,2024-10-26,Lakeview Clinic,Tiffin service,42380,31639,2024-11-25,2024-11-20
+INV-1242,2024-10-30,Lakeview Clinic,Tiffin service,39300,28539,2024-11-29,2024-11-28
+INV-1243,2024-11-01,Zenith Software Park,Office lunch contracts,28970,18095,2024-12-01,2024-11-27
+INV-1244,2024-11-02,City Marriage Hall,Tiffin service,35010,26234,2024-11-17,2024-11-13
+INV-1245,2024-11-03,Tiffin subscribers,Snack boxes,157640,103304,2024-11-03,2024-11-03
+INV-1246,2024-11-04,Lakeview Clinic,Office lunch contracts,25910,17082,2024-12-04,2024-11-26
+INV-1247,2024-11-06,Metro Coaching Classes,Snack boxes,67340,46235,2024-12-06,2024-12-25
+INV-1248,2024-11-07,City Marriage Hall,Office lunch contracts,33640,22027,2024-11-22,2024-11-16
+INV-1249,2024-11-09,Lakeview Clinic,Tiffin service,18390,13749,2024-12-09,2024-12-04
+INV-1250,2024-11-11,City Marriage Hall,Office lunch contracts,47380,31085,2024-11-26,2024-12-06
+INV-1251,2024-11-12,City Marriage Hall,Office lunch contracts,42370,26581,2024-11-27,2024-11-21
+INV-1252,2024-11-15,Lakeview Clinic,Event catering,19730,11495,2024-12-15,2024-12-19
+INV-1253,2024-11-17,Metro Coaching Classes,Tiffin service,57080,40317,2024-12-17,2024-12-17
+INV-1254,2024-11-18,Zenith Software Park,Snack boxes,32350,22609,2024-12-18,2024-12-14
+INV-1255,2024-11-18,Lakeview Clinic,Office lunch contracts,23740,15031,2024-12-18,2024-12-17
+INV-1256,2024-11-19,City Marriage Hall,Tiffin service,44860,32496,2024-12-04,2024-12-01
+INV-1257,2024-11-21,Zenith Software Park,Tiffin service,40850,30425,2024-12-21,2025-01-06
+INV-1258,2024-11-22,Zenith Software Park,Snack boxes,57610,40291,2024-12-22,2025-01-04
+INV-1259,2024-11-22,Zenith Software Park,Snack boxes,33180,21846,2024-12-22,2024-12-14
+INV-1260,2024-11-25,Zenith Software Park,Tiffin service,59840,43034,2024-12-25,2025-01-02
+INV-1261,2024-11-30,Zenith Software Park,Snack boxes,45090,31173,2024-12-30,2024-12-27
+INV-1262,2024-11-30,Zenith Software Park,Event catering,46640,27092,2024-12-30,2024-12-25
+INV-1263,2024-11-30,City Marriage Hall,Office lunch contracts,36740,24477,2024-12-15,2024-12-27
+INV-1264,2024-11-30,Lakeview Clinic,Office lunch contracts,34760,22400,2024-12-30,2024-12-28
+INV-1265,2024-12-01,Zenith Software Park,Snack boxes,35380,24565,2024-12-31,2024-12-24
+INV-1266,2024-12-02,City Marriage Hall,Snack boxes,56030,37563,2024-12-17,2024-12-27
+INV-1267,2024-12-02,Tiffin subscribers,Snack boxes,49150,32291,2024-12-02,2024-12-02
+INV-1268,2024-12-02,Lakeview Clinic,Event catering,52020,30960,2025-01-01,2024-12-28
+INV-1269,2024-12-02,Metro Coaching Classes,Event catering,46220,26863,2025-01-01,2024-12-29
+INV-1270,2024-12-06,Tiffin subscribers,Tiffin service,46880,33366,2024-12-06,2024-12-06
+INV-1271,2024-12-08,Tiffin subscribers,Tiffin service,52910,38619,2024-12-08,2024-12-08
+INV-1272,2024-12-08,Zenith Software Park,Tiffin service,42980,30833,2025-01-07,2024-12-30
+INV-1273,2024-12-09,Zenith Software Park,Office lunch contracts,23750,14810,2025-01-08,2025-01-07
+INV-1274,2024-12-15,Zenith Software Park,Office lunch contracts,29450,19432,2025-01-14,2025-01-11
+INV-1275,2024-12-16,Zenith Software Park,Snack boxes,25180,16725,2025-01-15,2025-01-08
+INV-1276,2024-12-16,Zenith Software Park,Office lunch contracts,38940,25242,2025-01-15,2025-01-27
+INV-1277,2024-12-17,Lakeview Clinic,Event catering,56700,35243,2025-01-16,2025-01-10
+INV-1278,2024-12-17,Tiffin subscribers,Office lunch contracts,30910,20689,2024-12-17,2024-12-17
+INV-1279,2024-12-19,City Marriage Hall,Tiffin service,32460,23649,2025-01-03,2025-01-13
+INV-1280,2024-12-23,City Marriage Hall,Snack boxes,73520,49754,2025-01-07,2025-01-22
+INV-1281,2024-12-23,Zenith Software Park,Office lunch contracts,48950,32405,2025-01-22,2025-01-14
+INV-1282,2024-12-25,Metro Coaching Classes,Tiffin service,63340,45458,2025-01-24,2025-02-11
+INV-1283,2024-12-26,Lakeview Clinic,Event catering,57740,33573,2025-01-25,2025-01-19
+INV-1284,2024-12-28,Zenith Software Park,Office lunch contracts,23990,15653,2025-01-27,2025-01-19
+INV-1285,2024-12-30,City Marriage Hall,Tiffin service,40110,29598,2025-01-14,2025-01-09
+INV-1286,2024-12-30,Zenith Software Park,Event catering,49590,30171,2025-01-29,2025-02-09
+INV-1287,2025-01-02,Zenith Software Park,Event catering,43560,26035,2025-02-01,2025-01-26
+INV-1288,2025-01-04,City Marriage Hall,Snack boxes,109930,72613,2025-01-19,2025-01-31
+INV-1289,2025-01-05,Tiffin subscribers,Snack boxes,49120,32426,2025-01-05,2025-01-05
+INV-1290,2025-01-06,Lakeview Clinic,Office lunch contracts,37020,23284,2025-02-05,2025-02-11
+INV-1291,2025-01-08,Metro Coaching Classes,Event catering,35290,20637,2025-02-07,2025-02-06
+INV-1292,2025-01-10,Lakeview Clinic,Snack boxes,40360,27266,2025-02-09,2025-02-13
+INV-1293,2025-01-10,Tiffin subscribers,Snack boxes,44200,31027,2025-01-10,2025-01-10
+INV-1294,2025-01-10,Zenith Software Park,Snack boxes,30340,20025,2025-02-09,2025-02-25
+INV-1295,2025-01-10,Tiffin subscribers,Office lunch contracts,37580,25081,2025-01-10,2025-01-10
+INV-1296,2025-01-17,Metro Coaching Classes,Tiffin service,21250,15524,2025-02-16,2025-02-26
+INV-1297,2025-01-18,Zenith Software Park,Office lunch contracts,53580,35048,2025-02-17,2025-02-16
+INV-1298,2025-01-18,Zenith Software Park,Tiffin service,41320,31479,2025-02-17,2025-02-27
+INV-1299,2025-01-19,Lakeview Clinic,Event catering,22570,14077,2025-02-18,2025-02-18
+INV-1300,2025-01-19,Lakeview Clinic,Office lunch contracts,18400,11644,2025-02-18,2025-02-25
+INV-1301,2025-01-21,Metro Coaching Classes,Snack boxes,21670,14680,2025-02-20,2025-02-16
+INV-1302,2025-01-23,Zenith Software Park,Office lunch contracts,47060,31086,2025-02-22,2025-03-07
+INV-1303,2025-01-24,Zenith Software Park,Office lunch contracts,50910,33509,2025-02-23,2025-02-17
+INV-1304,2025-01-25,Zenith Software Park,Event catering,47730,29092,2025-02-24,2025-03-04
+INV-1305,2025-01-26,Tiffin subscribers,Snack boxes,25810,18288,2025-01-26,2025-01-26
+INV-1306,2025-01-27,Zenith Software Park,Office lunch contracts,47570,29996,2025-02-26,2025-03-13
+INV-1307,2025-01-27,Tiffin subscribers,Snack boxes,37540,24917,2025-01-27,2025-01-27
+INV-1308,2025-01-29,City Marriage Hall,Office lunch contracts,64050,40811,2025-02-13,2025-02-27
+INV-1309,2025-02-01,Zenith Software Park,Office lunch contracts,79200,51271,2025-03-03,2025-02-25
+INV-1310,2025-02-03,City Marriage Hall,Tiffin service,46290,34203,2025-02-18,2025-02-15
+INV-1311,2025-02-03,Tiffin subscribers,Event catering,23640,14829,2025-02-03,2025-02-03
+INV-1312,2025-02-07,Lakeview Clinic,Office lunch contracts,33770,22320,2025-03-09,2025-03-02
+INV-1313,2025-02-09,Metro Coaching Classes,Tiffin service,31530,22747,2025-03-11,2025-03-08
+INV-1314,2025-02-09,Tiffin subscribers,Event catering,28020,17337,2025-02-09,2025-02-09
+INV-1315,2025-02-10,Tiffin subscribers,Snack boxes,16890,11543,2025-02-10,2025-02-10
+INV-1316,2025-02-12,Lakeview Clinic,Event catering,51260,31371,2025-03-14,2025-03-12
+INV-1317,2025-02-12,Metro Coaching Classes,Office lunch contracts,39760,26135,2025-03-14,2025-03-07
+INV-1318,2025-02-14,Tiffin subscribers,Tiffin service,16140,11849,2025-02-14,2025-02-14
+INV-1319,2025-02-14,City Marriage Hall,Office lunch contracts,59430,38662,2025-03-01,2025-03-08
+INV-1320,2025-02-15,Zenith Software Park,Event catering,51170,30222,2025-03-17,2025-03-11
+INV-1321,2025-02-16,Zenith Software Park,Office lunch contracts,48400,31607,2025-03-18,2025-03-31
+INV-1322,2025-02-16,Tiffin subscribers,Event catering,34630,20954,2025-02-16,2025-02-16
+INV-1323,2025-02-17,Tiffin subscribers,Event catering,23250,14644,2025-02-17,2025-02-17
+INV-1324,2025-02-18,City Marriage Hall,Event catering,34090,20663,2025-03-05,2025-03-04
+INV-1325,2025-02-19,Lakeview Clinic,Snack boxes,46970,32878,2025-03-21,2025-03-18
+INV-1326,2025-02-21,Zenith Software Park,Tiffin service,63960,48852,2025-03-23,2025-03-17
+INV-1327,2025-02-26,Tiffin subscribers,Event catering,25190,14977,2025-02-26,2025-02-26
+INV-1328,2025-02-26,City Marriage Hall,Event catering,66530,41653,2025-03-13,2025-03-13
+INV-1329,2025-02-26,Metro Coaching Classes,Office lunch contracts,39730,26263,2025-03-28,2025-03-22
+INV-1330,2025-02-27,Zenith Software Park,Tiffin service,77870,59929,2025-03-29,2025-03-25
+INV-1331,2025-03-01,Zenith Software Park,Snack boxes,59660,41200,2025-03-31,2025-04-08
+INV-1332,2025-03-03,City Marriage Hall,Office lunch contracts,19270,12696,2025-03-18,2025-03-13
+INV-1333,2025-03-04,Tiffin subscribers,Snack boxes,47570,32063,2025-03-04,2025-03-04
+INV-1334,2025-03-06,Lakeview Clinic,Tiffin service,90840,70320,2025-04-05,2025-03-29
+INV-1335,2025-03-06,Metro Coaching Classes,Office lunch contracts,20740,13145,2025-04-05,2025-04-01
+INV-1336,2025-03-07,Zenith Software Park,Event catering,62700,39657,2025-04-06,2025-03-30
+INV-1337,2025-03-09,City Marriage Hall,Snack boxes,27130,18491,2025-03-24,2025-03-22
+INV-1338,2025-03-11,Metro Coaching Classes,Tiffin service,40720,29515,2025-04-10,2025-04-09
+INV-1339,2025-03-13,Tiffin subscribers,Office lunch contracts,72460,46196,2025-03-13,2025-03-13
+INV-1340,2025-03-13,City Marriage Hall,Tiffin service,21010,15551,2025-03-28,2025-04-12
+INV-1341,2025-03-13,Zenith Software Park,Office lunch contracts,51880,33365,2025-04-12,2025-04-25
+INV-1342,2025-03-15,Tiffin subscribers,Snack boxes,69280,46026,2025-03-15,2025-03-15
+INV-1343,2025-03-17,City Marriage Hall,Event catering,28440,17873,2025-04-01,2025-04-16
+INV-1344,2025-03-20,Metro Coaching Classes,Office lunch contracts,23620,16023,2025-04-19,2025-04-19
+INV-1345,2025-03-20,Zenith Software Park,Event catering,57310,35726,2025-04-19,2025-04-12
+INV-1346,2025-03-21,City Marriage Hall,Event catering,27680,17637,2025-04-05,2025-04-18
+INV-1347,2025-03-21,Zenith Software Park,Office lunch contracts,30840,19741,2025-04-20,2025-04-16
+INV-1348,2025-03-23,City Marriage Hall,Snack boxes,17320,12408,2025-04-07,2025-03-30
+INV-1349,2025-03-25,City Marriage Hall,Snack boxes,26950,18642,2025-04-09,2025-04-24
+INV-1350,2025-03-25,City Marriage Hall,Office lunch contracts,29290,19847,2025-04-09,2025-04-22
+INV-1351,2025-03-28,City Marriage Hall,Event catering,20320,12105,2025-04-12,2025-04-10
+INV-1352,2025-03-29,Zenith Software Park,Tiffin service,58030,41678,2025-04-28,2025-04-20
+INV-1353,2025-04-05,Zenith Software Park,Tiffin service,41380,31075,2025-05-05,2025-05-05
+INV-1354,2025-04-06,City Marriage Hall,Event catering,20940,12975,2025-04-21,2025-05-04
+INV-1355,2025-04-07,Tiffin subscribers,Snack boxes,63050,43413,2025-04-07,2025-04-07
+INV-1356,2025-04-09,Lakeview Clinic,Event catering,127020,76105,2025-05-09,2025-05-17
+INV-1357,2025-04-11,Metro Coaching Classes,Event catering,36600,22865,2025-05-11,2025-05-06
+INV-1358,2025-04-11,Metro Coaching Classes,Office lunch contracts,27090,18236,2025-05-11,2025-05-03
+INV-1359,2025-04-12,Zenith Software Park,Snack boxes,41080,28820,2025-05-12,2025-05-09
+INV-1360,2025-04-15,City Marriage Hall,Office lunch contracts,40500,25866,2025-04-30,2025-04-27
+INV-1361,2025-04-17,Tiffin subscribers,Snack boxes,36880,25605,2025-04-17,2025-04-17
+INV-1362,2025-04-18,Zenith Software Park,Office lunch contracts,42030,27051,2025-05-18,2025-06-02
+INV-1363,2025-04-19,Zenith Software Park,Office lunch contracts,54340,36981,2025-05-19,2025-05-13
+INV-1364,2025-04-20,City Marriage Hall,Event catering,32890,19609,2025-05-05,2025-05-04
+INV-1365,2025-04-21,Metro Coaching Classes,Office lunch contracts,16480,11209,2025-05-21,2025-05-20
+INV-1366,2025-04-21,City Marriage Hall,Office lunch contracts,19480,12407,2025-05-06,2025-05-03
+INV-1367,2025-04-23,City Marriage Hall,Office lunch contracts,21510,13743,2025-05-08,2025-05-05
+INV-1368,2025-04-23,Tiffin subscribers,Snack boxes,30720,21971,2025-04-23,2025-04-23
+INV-1369,2025-04-24,Tiffin subscribers,Tiffin service,39720,29235,2025-04-24,2025-04-24
+INV-1370,2025-04-25,Zenith Software Park,Tiffin service,38740,29446,2025-05-25,2025-05-22
+INV-1371,2025-04-25,City Marriage Hall,Tiffin service,33360,25099,2025-05-10,2025-05-18
+INV-1372,2025-04-26,City Marriage Hall,Tiffin service,25900,20220,2025-05-11,2025-05-11
+INV-1373,2025-04-28,Zenith Software Park,Tiffin service,61140,45126,2025-05-28,2025-06-14
+INV-1374,2025-04-29,Metro Coaching Classes,Tiffin service,16630,12917,2025-05-29,2025-05-23
+INV-1375,2025-05-04,Zenith Software Park,Tiffin service,39990,29799,2025-06-03,2025-06-14
+INV-1376,2025-05-06,City Marriage Hall,Tiffin service,78880,57654,2025-05-21,2025-06-01
+INV-1377,2025-05-06,Tiffin subscribers,Event catering,27270,17635,2025-05-06,2025-05-06
+INV-1378,2025-05-07,Lakeview Clinic,Event catering,44050,26521,2025-06-06,2025-05-31
+INV-1379,2025-05-08,Metro Coaching Classes,Tiffin service,13480,10119,2025-06-07,2025-06-29
+INV-1380,2025-05-10,Lakeview Clinic,Office lunch contracts,22700,14874,2025-06-09,2025-06-05
+INV-1381,2025-05-13,Metro Coaching Classes,Office lunch contracts,19390,13241,2025-06-12,2025-06-10
+INV-1382,2025-05-13,City Marriage Hall,Office lunch contracts,85540,58086,2025-05-28,2025-06-07
+INV-1383,2025-05-14,Zenith Software Park,Event catering,74910,47465,2025-06-13,2025-06-12
+INV-1384,2025-05-14,Lakeview Clinic,Event catering,49710,31295,2025-06-13,2025-06-13
+INV-1385,2025-05-14,Tiffin subscribers,Event catering,30090,18951,2025-05-14,2025-05-14
+INV-1386,2025-05-15,Metro Coaching Classes,Office lunch contracts,19840,13212,2025-06-14,2025-06-13
+INV-1387,2025-05-16,Metro Coaching Classes,Snack boxes,18330,13139,2025-06-15,2025-07-13
+INV-1388,2025-05-16,City Marriage Hall,Office lunch contracts,59790,38822,2025-05-31,2025-05-24
+INV-1389,2025-05-17,Metro Coaching Classes,Tiffin service,10600,8025,2025-06-16,2025-06-17
+INV-1390,2025-05-25,Tiffin subscribers,Event catering,47820,29430,2025-05-25,2025-05-25
+INV-1391,2025-05-28,Metro Coaching Classes,Event catering,21480,13530,2025-06-27,2025-06-24
+INV-1392,2025-05-29,Zenith Software Park,Office lunch contracts,39390,25903,2025-06-28,2025-06-25
+INV-1393,2025-05-29,Tiffin subscribers,Office lunch contracts,42940,27925,2025-05-29,2025-05-29
+INV-1394,2025-05-30,Zenith Software Park,Event catering,51590,31474,2025-06-29,2025-07-07
+INV-1395,2025-05-30,Tiffin subscribers,Event catering,31140,19613,2025-05-30,2025-05-30
+INV-1396,2025-05-31,Zenith Software Park,Event catering,68300,43738,2025-06-30,2025-07-10
+INV-1397,2025-06-01,Zenith Software Park,Event catering,74770,45025,2025-07-01,2025-07-09
+INV-1398,2025-06-02,City Marriage Hall,Office lunch contracts,32300,20969,2025-06-17,2025-06-15
+INV-1399,2025-06-02,Tiffin subscribers,Event catering,43380,28142,2025-06-02,2025-06-02
+INV-1400,2025-06-04,Lakeview Clinic,Snack boxes,22120,15989,2025-07-04,2025-06-29
+INV-1401,2025-06-04,Metro Coaching Classes,Event catering,48690,30278,2025-07-04,2025-06-30
+INV-1402,2025-06-05,Tiffin subscribers,Office lunch contracts,34010,22769,2025-06-05,2025-06-05
+INV-1403,2025-06-05,Tiffin subscribers,Office lunch contracts,43930,28785,2025-06-05,2025-06-05
+INV-1404,2025-06-05,Lakeview Clinic,Office lunch contracts,16950,10936,2025-07-05,2025-07-03
+INV-1405,2025-06-07,Metro Coaching Classes,Event catering,42040,25282,2025-07-07,2025-07-25
+INV-1406,2025-06-08,Tiffin subscribers,Snack boxes,21020,14542,2025-06-08,2025-06-08
+INV-1407,2025-06-08,Lakeview Clinic,Tiffin service,11560,8800,2025-07-08,2025-07-05
+INV-1408,2025-06-09,Lakeview Clinic,Event catering,18110,11349,2025-07-09,2025-07-14
+INV-1409,2025-06-09,Tiffin subscribers,Event catering,36440,23677,2025-06-09,2025-06-09
+INV-1410,2025-06-10,Lakeview Clinic,Event catering,22880,13805,2025-07-10,2025-07-07
+INV-1411,2025-06-10,Zenith Software Park,Snack boxes,122420,85381,2025-07-10,2025-07-13
+INV-1412,2025-06-15,City Marriage Hall,Office lunch contracts,37930,25785,2025-06-30,2025-07-13
+INV-1413,2025-06-19,City Marriage Hall,Event catering,25150,16002,2025-07-04,2025-07-16
+INV-1414,2025-06-22,City Marriage Hall,Office lunch contracts,18220,12034,2025-07-07,2025-07-13
+INV-1415,2025-06-22,City Marriage Hall,Office lunch contracts,22530,14689,2025-07-07,2025-07-04
+INV-1416,2025-06-23,Zenith Software Park,Event catering,109470,66559,2025-07-23,2025-07-23
+INV-1417,2025-06-25,City Marriage Hall,Office lunch contracts,24310,15930,2025-07-10,2025-07-08
+INV-1418,2025-06-26,Lakeview Clinic,Tiffin service,22410,17089,2025-07-26,2025-07-24
+INV-1419,2025-07-02,Zenith Software Park,Office lunch contracts,42300,27859,2025-08-01,2025-07-29
+INV-1420,2025-07-08,City Marriage Hall,Snack boxes,30000,21310,2025-07-23,2025-07-22
+INV-1421,2025-07-10,Tiffin subscribers,Snack boxes,53090,38804,2025-07-10,2025-07-10
+INV-1422,2025-07-12,Lakeview Clinic,Tiffin service,22810,17012,2025-08-11,2025-08-11
+INV-1423,2025-07-13,Metro Coaching Classes,Event catering,15230,9363,2025-08-12,2025-08-26
+INV-1424,2025-07-15,City Marriage Hall,Snack boxes,19410,13575,2025-07-30,2025-07-25
+INV-1425,2025-07-15,Metro Coaching Classes,Event catering,31940,19334,2025-08-14,2025-09-01
+INV-1426,2025-07-16,Metro Coaching Classes,Event catering,31800,20664,2025-08-15,2025-09-06
+INV-1427,2025-07-16,Tiffin subscribers,Office lunch contracts,28880,19273,2025-07-16,2025-07-16
+INV-1428,2025-07-16,Zenith Software Park,Tiffin service,73220,57057,2025-08-15,2025-08-07
+INV-1429,2025-07-17,Lakeview Clinic,Snack boxes,50280,35689,2025-08-16,2025-08-11
+INV-1430,2025-07-18,Tiffin subscribers,Event catering,50370,31109,2025-07-18,2025-07-18
+INV-1431,2025-07-19,Zenith Software Park,Tiffin service,50650,37519,2025-08-18,2025-08-16
+INV-1432,2025-07-20,Lakeview Clinic,Event catering,48100,31010,2025-08-19,2025-08-17
+INV-1433,2025-07-22,City Marriage Hall,Tiffin service,29520,22514,2025-08-06,2025-08-05
+INV-1434,2025-07-26,Metro Coaching Classes,Office lunch contracts,14500,10155,2025-08-25,2025-09-15
+INV-1435,2025-07-28,City Marriage Hall,Snack boxes,41960,30117,2025-08-12,2025-08-22
+INV-1436,2025-07-29,City Marriage Hall,Office lunch contracts,36610,24465,2025-08-13,2025-08-31
+INV-1437,2025-07-30,Zenith Software Park,Office lunch contracts,37740,24521,2025-08-29,2025-08-21
+INV-1438,2025-07-30,Tiffin subscribers,Office lunch contracts,30150,20670,2025-07-30,2025-07-30
+INV-1439,2025-07-31,Zenith Software Park,Office lunch contracts,77910,50808,2025-08-30,2025-09-10
+INV-1440,2025-07-31,City Marriage Hall,Office lunch contracts,28450,18543,2025-08-15,2025-08-13
+INV-1441,2025-08-01,Zenith Software Park,Office lunch contracts,43430,28362,2025-08-31,2025-09-11
+INV-1442,2025-08-06,City Marriage Hall,Office lunch contracts,28660,19124,2025-08-21,2025-08-27
+INV-1443,2025-08-10,Tiffin subscribers,Event catering,52450,32377,2025-08-10,2025-08-10
+INV-1444,2025-08-11,Lakeview Clinic,Office lunch contracts,53090,36971,2025-09-10,2025-09-17
+INV-1445,2025-08-12,Metro Coaching Classes,Tiffin service,17310,13478,2025-09-11,2025-10-07
+INV-1446,2025-08-12,Metro Coaching Classes,Snack boxes,25140,17233,2025-09-11,2025-10-12
+INV-1447,2025-08-12,Zenith Software Park,Office lunch contracts,37180,24760,2025-09-11,2025-09-06
+INV-1448,2025-08-16,Zenith Software Park,Tiffin service,45680,34107,2025-09-15,2025-09-29
+INV-1449,2025-08-18,Tiffin subscribers,Office lunch contracts,42250,29073,2025-08-18,2025-08-18
+INV-1450,2025-08-19,Zenith Software Park,Tiffin service,42320,33380,2025-09-18,2025-09-15
+INV-1451,2025-08-19,City Marriage Hall,Tiffin service,39820,31062,2025-09-03,2025-09-16
+INV-1452,2025-08-21,Lakeview Clinic,Tiffin service,31500,23719,2025-09-20,2025-09-15
+INV-1453,2025-08-21,Tiffin subscribers,Office lunch contracts,63530,42840,2025-08-21,2025-08-21
+INV-1454,2025-08-22,City Marriage Hall,Event catering,44640,28178,2025-09-06,2025-09-01
+INV-1455,2025-08-23,City Marriage Hall,Office lunch contracts,49000,33778,2025-09-07,2025-09-18
+INV-1456,2025-08-24,Metro Coaching Classes,Event catering,18150,11948,2025-09-23,2025-10-15
+INV-1457,2025-08-25,City Marriage Hall,Office lunch contracts,28490,18624,2025-09-09,2025-09-08
+INV-1458,2025-08-25,Metro Coaching Classes,Event catering,24740,15896,2025-09-24,2025-09-17
+INV-1459,2025-08-25,Zenith Software Park,Snack boxes,39800,28088,2025-09-24,2025-09-28
+INV-1460,2025-08-28,Zenith Software Park,Event catering,62380,41058,2025-09-27,2025-10-06
+INV-1461,2025-08-28,Zenith Software Park,Office lunch contracts,48530,32572,2025-09-27,2025-09-22
+INV-1462,2025-08-31,Lakeview Clinic,Office lunch contracts,29920,20986,2025-09-30,2025-09-29
+INV-1463,2025-09-01,Zenith Software Park,Event catering,50390,31106,2025-10-01,2025-10-02
+INV-1464,2025-09-04,City Marriage Hall,Event catering,52210,33196,2025-09-19,2025-09-16
+INV-1465,2025-09-04,Tiffin subscribers,Office lunch contracts,33940,23186,2025-09-04,2025-09-04
+INV-1466,2025-09-05,Lakeview Clinic,Office lunch contracts,16060,10801,2025-10-05,2025-10-02
+INV-1467,2025-09-06,Metro Coaching Classes,Event catering,92700,59651,2025-10-06,2025-10-06
+INV-1468,2025-09-08,City Marriage Hall,Tiffin service,33130,25613,2025-09-23,2025-09-20
+INV-1469,2025-09-10,Lakeview Clinic,Tiffin service,14490,10772,2025-10-10,2025-10-03
+INV-1470,2025-09-11,Tiffin subscribers,Office lunch contracts,42590,28890,2025-09-11,2025-09-11
+INV-1471,2025-09-12,Lakeview Clinic,Office lunch contracts,20040,13292,2025-10-12,2025-10-09
+INV-1472,2025-09-12,City Marriage Hall,Office lunch contracts,54300,35770,2025-09-27,2025-10-06
+INV-1473,2025-09-14,City Marriage Hall,Tiffin service,44030,34782,2025-09-29,2025-10-11
+INV-1474,2025-09-17,Tiffin subscribers,Office lunch contracts,47080,32826,2025-09-17,2025-09-17
+INV-1475,2025-09-17,Lakeview Clinic,Office lunch contracts,16020,11073,2025-10-17,2025-10-10
+INV-1476,2025-09-18,Lakeview Clinic,Tiffin service,20600,15400,2025-10-18,2025-10-11
+INV-1477,2025-09-18,Zenith Software Park,Office lunch contracts,85230,58691,2025-10-18,2025-11-03
+INV-1478,2025-09-18,Tiffin subscribers,Event catering,31880,19823,2025-09-18,2025-09-18
+INV-1479,2025-09-19,Tiffin subscribers,Tiffin service,46590,35553,2025-09-19,2025-09-19
+INV-1480,2025-09-21,Zenith Software Park,Event catering,60140,38689,2025-10-21,2025-11-01
+INV-1481,2025-09-23,Lakeview Clinic,Tiffin service,16880,12622,2025-10-23,2025-10-22
+INV-1482,2025-09-23,Lakeview Clinic,Office lunch contracts,17300,11810,2025-10-23,2025-10-23
+INV-1483,2025-09-24,Zenith Software Park,Office lunch contracts,70650,49769,2025-10-24,2025-10-20
+INV-1484,2025-09-25,City Marriage Hall,Event catering,29860,19014,2025-10-10,2025-10-08
+INV-1485,2025-10-01,Zenith Software Park,Event catering,60720,40061,2025-10-31,2025-11-11
+INV-1486,2025-10-01,City Marriage Hall,Tiffin service,24440,19551,2025-10-16,2025-10-11
+INV-1487,2025-10-04,Tiffin subscribers,Office lunch contracts,32310,21528,2025-10-04,2025-10-04
+INV-1488,2025-10-05,Lakeview Clinic,Snack boxes,41280,30156,2025-11-04,2025-10-29
+INV-1489,2025-10-06,Metro Coaching Classes,Event catering,76800,50511,2025-11-05,2025-10-29
+INV-1490,2025-10-07,City Marriage Hall,Tiffin service,43090,33991,2025-10-22,2025-10-15
+INV-1491,2025-10-07,Zenith Software Park,Office lunch contracts,36280,25475,2025-11-06,2025-11-11
+INV-1492,2025-10-08,Tiffin subscribers,Office lunch contracts,42540,28863,2025-10-08,2025-10-08
+INV-1493,2025-10-08,Lakeview Clinic,Office lunch contracts,36400,24686,2025-11-07,2025-11-12
+INV-1494,2025-10-10,Zenith Software Park,Event catering,49350,32009,2025-11-09,2025-11-08
+INV-1495,2025-10-12,Zenith Software Park,Snack boxes,55590,38887,2025-11-11,2025-12-02
+INV-1496,2025-10-12,Tiffin subscribers,Event catering,25280,15655,2025-10-12,2025-10-12
+INV-1497,2025-10-13,Lakeview Clinic,Snack boxes,31460,22777,2025-11-12,2025-11-09
+INV-1498,2025-10-16,Zenith Software Park,Event catering,59090,38930,2025-11-15,2025-11-28
+INV-1499,2025-10-17,Zenith Software Park,Tiffin service,53870,42960,2025-11-16,2025-11-15
+INV-1500,2025-10-19,Zenith Software Park,Tiffin service,47220,38223,2025-11-18,2025-11-13
+INV-1501,2025-10-21,City Marriage Hall,Event catering,37520,23730,2025-11-05,2025-11-03
+INV-1502,2025-10-21,Tiffin subscribers,Event catering,27250,18103,2025-10-21,2025-10-21
+INV-1503,2025-10-23,Lakeview Clinic,Office lunch contracts,18810,13430,2025-11-22,2025-11-17
+INV-1504,2025-10-25,Tiffin subscribers,Office lunch contracts,31500,22133,2025-10-25,2025-10-25
+INV-1505,2025-10-27,City Marriage Hall,Event catering,38410,24465,2025-11-11,2025-11-11
+INV-1506,2025-10-28,City Marriage Hall,Event catering,52470,32856,2025-11-12,2025-11-05
+INV-1507,2025-11-01,Zenith Software Park,Event catering,70530,46264,2025-12-01,2025-12-16
+INV-1508,2025-11-04,City Marriage Hall,Event catering,40550,26804,2025-11-19,2025-11-25
+INV-1509,2025-11-04,Tiffin subscribers,Snack boxes,28360,19981,2025-11-04,2025-11-04
+INV-1510,2025-11-07,Lakeview Clinic,Snack boxes,75910,55148,2025-12-07,2025-12-12
+INV-1511,2025-11-07,Metro Coaching Classes,Event catering,23090,14376,2025-12-07,2025-11-30
+INV-1512,2025-11-10,City Marriage Hall,Event catering,30690,19368,2025-11-25,2025-11-19
+INV-1513,2025-11-15,Zenith Software Park,Event catering,49780,32484,2025-12-15,2026-01-06
+INV-1514,2025-11-16,Tiffin subscribers,Office lunch contracts,21320,14197,2025-11-16,2025-11-16
+INV-1515,2025-11-18,City Marriage Hall,Event catering,51440,32542,2025-12-03,2025-12-03
+INV-1516,2025-11-18,Tiffin subscribers,Office lunch contracts,36540,24733,2025-11-18,2025-11-18
+INV-1517,2025-11-19,Zenith Software Park,Tiffin service,76250,59239,2025-12-19,2026-01-01
+INV-1518,2025-11-20,Tiffin subscribers,Office lunch contracts,34480,24143,2025-11-20,2025-11-20
+INV-1519,2025-11-20,Zenith Software Park,Event catering,71920,44584,2025-12-20,2025-12-12
+INV-1520,2025-11-21,Metro Coaching Classes,Tiffin service,29080,22747,2025-12-21,2026-01-14
+INV-1521,2025-11-25,Lakeview Clinic,Office lunch contracts,62320,44528,2025-12-25,2025-12-20
+INV-1522,2025-11-26,Tiffin subscribers,Snack boxes,27640,19833,2025-11-26,2025-11-26
+INV-1523,2025-11-28,City Marriage Hall,Snack boxes,38620,27495,2025-12-13,2025-12-23
+INV-1524,2025-11-28,Tiffin subscribers,Tiffin service,35030,26590,2025-11-28,2025-11-28
+INV-1525,2025-11-29,Metro Coaching Classes,Office lunch contracts,20200,14436,2025-12-29,2025-12-23
+INV-1526,2025-11-29,Metro Coaching Classes,Tiffin service,28990,22041,2025-12-29,2026-01-23
+INV-1527,2025-11-29,Zenith Software Park,Event catering,76720,49508,2025-12-29,2026-01-09
+INV-1528,2025-11-30,City Marriage Hall,Office lunch contracts,38010,26871,2025-12-15,2025-12-14
+INV-1529,2025-12-01,Zenith Software Park,Snack boxes,44360,32045,2025-12-31,2025-12-28
+INV-1530,2025-12-03,City Marriage Hall,Event catering,59060,38075,2025-12-18,2025-12-13
+INV-1531,2025-12-05,Tiffin subscribers,Tiffin service,44750,34236,2025-12-05,2025-12-05
+INV-1532,2025-12-05,Lakeview Clinic,Office lunch contracts,33380,22906,2026-01-04,2026-01-03
+INV-1533,2025-12-06,Metro Coaching Classes,Snack boxes,44080,33416,2026-01-05,2026-01-27
+INV-1534,2025-12-06,Metro Coaching Classes,Tiffin service,27390,22405,2026-01-05,2025-12-30
+INV-1535,2025-12-06,City Marriage Hall,Office lunch contracts,72250,51144,2025-12-21,2026-01-01
+INV-1536,2025-12-08,Lakeview Clinic,Tiffin service,29670,23942,2026-01-07,2026-01-07
+INV-1537,2025-12-09,Tiffin subscribers,Event catering,45560,29482,2025-12-09,2025-12-09
+INV-1538,2025-12-09,Zenith Software Park,Event catering,46200,30690,2026-01-08,2026-01-02
+INV-1539,2025-12-11,Zenith Software Park,Snack boxes,55850,41223,2026-01-10,2026-01-03
+INV-1540,2025-12-14,Metro Coaching Classes,Snack boxes,40660,29555,2026-01-13,2026-01-13
+INV-1541,2025-12-16,City Marriage Hall,Office lunch contracts,53940,37611,2025-12-31,2026-01-06
+INV-1542,2025-12-17,Zenith Software Park,Event catering,57930,36497,2026-01-16,2026-01-15
+INV-1543,2025-12-20,Zenith Software Park,Office lunch contracts,63700,43788,2026-01-19,2026-02-08
+INV-1544,2025-12-24,Zenith Software Park,Snack boxes,40150,28329,2026-01-23,2026-01-22
+INV-1545,2025-12-24,Tiffin subscribers,Office lunch contracts,52370,37732,2025-12-24,2025-12-24
+INV-1546,2025-12-25,City Marriage Hall,Event catering,64300,43173,2026-01-09,2026-01-19
+INV-1547,2025-12-27,Zenith Software Park,Office lunch contracts,36440,24773,2026-01-26,2026-02-07
+INV-1548,2025-12-27,Lakeview Clinic,Tiffin service,42140,34209,2026-01-26,2026-01-31
+INV-1549,2025-12-27,Lakeview Clinic,Tiffin service,24140,19491,2026-01-26,2026-01-23
+INV-1550,2025-12-31,Tiffin subscribers,Office lunch contracts,33210,23220,2025-12-31,2025-12-31
+INV-1551,2026-01-01,Zenith Software Park,Office lunch contracts,33220,23629,2026-01-31,2026-02-11
+INV-1552,2026-01-02,City Marriage Hall,Office lunch contracts,31970,22356,2026-01-17,2026-01-29
+INV-1553,2026-01-05,Tiffin subscribers,Office lunch contracts,58830,40242,2026-01-05,2026-01-05
+INV-1554,2026-01-05,Lakeview Clinic,Office lunch contracts,33020,23834,2026-02-04,2026-02-04
+INV-1555,2026-01-05,Metro Coaching Classes,Event catering,18960,12033,2026-02-04,2026-01-28
+INV-1556,2026-01-07,City Marriage Hall,Event catering,28570,18135,2026-01-22,2026-01-16
+INV-1557,2026-01-08,Zenith Software Park,Event catering,28440,19172,2026-02-07,2026-02-01
+INV-1558,2026-01-11,Metro Coaching Classes,Event catering,32950,22261,2026-02-10,2026-02-23
+INV-1559,2026-01-11,Zenith Software Park,Tiffin service,37400,30603,2026-02-10,2026-02-03
+INV-1560,2026-01-12,Tiffin subscribers,Tiffin service,58080,44496,2026-01-12,2026-01-12
+INV-1561,2026-01-15,Zenith Software Park,Office lunch contracts,50870,34241,2026-02-14,2026-02-28
+INV-1562,2026-01-16,Tiffin subscribers,Event catering,45010,28484,2026-01-16,2026-01-16
+INV-1563,2026-01-18,Metro Coaching Classes,Event catering,35820,23178,2026-02-17,2026-02-26
+INV-1564,2026-01-21,Lakeview Clinic,Event catering,38240,24683,2026-02-20,2026-02-26
+INV-1565,2026-01-23,City Marriage Hall,Office lunch contracts,60800,42722,2026-02-07,2026-02-03
+INV-1566,2026-01-24,Zenith Software Park,Event catering,52130,32982,2026-02-23,2026-02-17
+INV-1567,2026-01-24,Zenith Software Park,Event catering,45800,31046,2026-02-23,2026-03-06
+INV-1568,2026-01-26,City Marriage Hall,Office lunch contracts,64080,46267,2026-02-10,2026-02-22
+INV-1569,2026-01-28,Lakeview Clinic,Office lunch contracts,25460,17329,2026-02-27,2026-02-22
+INV-1570,2026-01-28,Lakeview Clinic,Office lunch contracts,29660,20807,2026-02-27,2026-03-05
+INV-1571,2026-01-29,Tiffin subscribers,Office lunch contracts,54780,37864,2026-01-29,2026-01-29
+INV-1572,2026-01-31,Zenith Software Park,Office lunch contracts,54290,37209,2026-03-02,2026-02-27
+INV-1573,2026-02-01,Zenith Software Park,Tiffin service,36510,28531,2026-03-03,2026-02-27
+INV-1574,2026-02-02,City Marriage Hall,Office lunch contracts,22890,16039,2026-02-17,2026-02-27
+INV-1575,2026-02-02,Tiffin subscribers,Office lunch contracts,89640,64552,2026-02-02,2026-02-02
+INV-1576,2026-02-04,Lakeview Clinic,Office lunch contracts,98190,66866,2026-03-06,2026-02-27
+INV-1577,2026-02-05,Metro Coaching Classes,Office lunch contracts,32790,23906,2026-03-07,2026-03-25
+INV-1578,2026-02-06,City Marriage Hall,Tiffin service,22550,17340,2026-02-21,2026-02-21
+INV-1579,2026-02-08,Zenith Software Park,Tiffin service,39130,31899,2026-03-10,2026-03-20
+INV-1580,2026-02-09,Tiffin subscribers,Tiffin service,90800,70464,2026-02-09,2026-02-09
+INV-1581,2026-02-12,Zenith Software Park,Office lunch contracts,27410,19314,2026-03-14,2026-03-06
+INV-1582,2026-02-13,Metro Coaching Classes,Event catering,25710,17120,2026-03-15,2026-03-09
+INV-1583,2026-02-13,City Marriage Hall,Office lunch contracts,49320,34612,2026-02-28,2026-02-24
+INV-1584,2026-02-14,Zenith Software Park,Event catering,44320,30169,2026-03-16,2026-03-12
+INV-1585,2026-02-15,Tiffin subscribers,Office lunch contracts,72730,51013,2026-02-15,2026-02-15
+INV-1586,2026-02-17,Metro Coaching Classes,Event catering,19760,12749,2026-03-19,2026-03-18
+INV-1587,2026-02-20,City Marriage Hall,Snack boxes,23330,17045,2026-03-07,2026-03-07
+INV-1588,2026-02-20,Zenith Software Park,Office lunch contracts,42610,29105,2026-03-22,2026-03-22
+INV-1589,2026-02-24,City Marriage Hall,Snack boxes,44460,31876,2026-03-11,2026-03-20
+INV-1590,2026-02-26,Zenith Software Park,Office lunch contracts,28270,20014,2026-03-28,2026-04-07
+INV-1591,2026-02-26,Zenith Software Park,Office lunch contracts,43430,29973,2026-03-28,2026-03-21
+INV-1592,2026-02-27,Metro Coaching Classes,Event catering,32510,22092,2026-03-29,2026-03-26
+INV-1593,2026-02-27,City Marriage Hall,Event catering,30670,19729,2026-03-14,2026-03-13
+INV-1594,2026-02-27,Zenith Software Park,Tiffin service,33730,26856,2026-03-29,2026-03-24
+INV-1595,2026-03-01,Zenith Software Park,Event catering,49850,33382,2026-03-31,2026-03-29
+INV-1596,2026-03-01,City Marriage Hall,Tiffin service,32360,26962,2026-03-16,2026-03-11
+INV-1597,2026-03-02,Tiffin subscribers,Event catering,37560,23982,2026-03-02,2026-03-02
+INV-1598,2026-03-03,Lakeview Clinic,Event catering,118460,80290,2026-04-02,2026-04-01
+INV-1599,2026-03-03,Metro Coaching Classes,Office lunch contracts,25010,17990,2026-04-02,2026-03-28
+INV-1600,2026-03-04,Zenith Software Park,Office lunch contracts,31840,22551,2026-04-03,2026-04-18
+INV-1601,2026-03-04,Zenith Software Park,Snack boxes,37800,27572,2026-04-03,2026-03-28
+INV-1602,2026-03-05,Zenith Software Park,Event catering,29180,19148,2026-04-04,2026-04-04
+INV-1603,2026-03-06,Metro Coaching Classes,Event catering,39300,26924,2026-04-05,2026-04-22
+INV-1604,2026-03-07,City Marriage Hall,Event catering,20890,13923,2026-03-22,2026-03-14
+INV-1605,2026-03-09,Zenith Software Park,Event catering,43690,29830,2026-04-08,2026-04-18
+INV-1606,2026-03-13,City Marriage Hall,Snack boxes,43700,33390,2026-03-28,2026-04-18
+INV-1607,2026-03-16,Zenith Software Park,Snack boxes,36050,27661,2026-04-15,2026-04-13
+INV-1608,2026-03-20,Zenith Software Park,Office lunch contracts,29560,21663,2026-04-19,2026-05-01
+INV-1609,2026-03-20,Tiffin subscribers,Office lunch contracts,56800,39029,2026-03-20,2026-03-20
+INV-1610,2026-03-23,Metro Coaching Classes,Snack boxes,37470,26779,2026-04-22,2026-05-07
+INV-1611,2026-03-23,Tiffin subscribers,Office lunch contracts,58030,41032,2026-03-23,2026-03-23
+INV-1612,2026-03-24,City Marriage Hall,Event catering,25430,16532,2026-04-08,2026-04-24
+INV-1613,2026-03-25,Tiffin subscribers,Office lunch contracts,47910,33345,2026-03-25,2026-03-25
+INV-1614,2026-03-28,City Marriage Hall,Event catering,35070,23855,2026-04-12,2026-04-11
+INV-1615,2026-03-28,City Marriage Hall,Event catering,21890,13951,2026-04-12,2026-04-12
+INV-1616,2026-03-31,Zenith Software Park,Office lunch contracts,24960,17439,2026-04-30,2026-04-22
+INV-1617,2026-04-03,Zenith Software Park,Office lunch contracts,33510,23403,2026-05-03,2026-05-16
+INV-1618,2026-04-04,City Marriage Hall,Tiffin service,41560,34105,2026-04-19,2026-04-18
+INV-1619,2026-04-04,Tiffin subscribers,Snack boxes,24680,18991,2026-04-04,2026-04-04
+INV-1620,2026-04-05,Lakeview Clinic,Office lunch contracts,59440,41204,2026-05-05,2026-04-28
+INV-1621,2026-04-05,Metro Coaching Classes,Event catering,66090,44189,2026-05-05,2026-05-22
+INV-1622,2026-04-05,Zenith Software Park,Snack boxes,49180,36124,2026-05-05,2026-05-03
+INV-1623,2026-04-08,Zenith Software Park,Office lunch contracts,28390,20470,2026-05-08,2026-05-02
+INV-1624,2026-04-08,City Marriage Hall,Office lunch contracts,34400,24233,2026-04-23,2026-04-23
+INV-1625,2026-04-08,Metro Coaching Classes,Office lunch contracts,45200,31331,2026-05-08,2026-05-06
+INV-1626,2026-04-11,Tiffin subscribers,Office lunch contracts,44570,31540,2026-04-11,2026-04-11
+INV-1627,2026-04-12,Tiffin subscribers,Event catering,30270,20055,2026-04-12,2026-04-12
+INV-1628,2026-04-14,Tiffin subscribers,Event catering,48710,32629,2026-04-14,2026-04-14
+INV-1629,2026-04-15,Zenith Software Park,Office lunch contracts,32380,23228,2026-05-15,2026-05-25
+INV-1630,2026-04-17,City Marriage Hall,Tiffin service,35150,28783,2026-05-02,2026-04-26
+INV-1631,2026-04-18,Zenith Software Park,Office lunch contracts,46340,34275,2026-05-18,2026-05-13
+INV-1632,2026-04-19,Zenith Software Park,Event catering,53230,36733,2026-05-19,2026-05-29
+INV-1633,2026-04-20,Lakeview Clinic,Tiffin service,42730,33834,2026-05-20,2026-05-13
+INV-1634,2026-04-20,Tiffin subscribers,Office lunch contracts,25640,17688,2026-04-20,2026-04-20
+INV-1635,2026-04-22,City Marriage Hall,Event catering,44010,28276,2026-05-07,2026-05-22
+INV-1636,2026-04-24,Zenith Software Park,Tiffin service,52340,43794,2026-05-24,2026-06-04
+INV-1637,2026-04-26,City Marriage Hall,Office lunch contracts,20760,15279,2026-05-11,2026-05-21
+INV-1638,2026-04-27,City Marriage Hall,Snack boxes,24290,18357,2026-05-12,2026-05-11
+INV-1639,2026-05-01,Zenith Software Park,Event catering,38420,26656,2026-05-31,2026-05-27
+INV-1640,2026-05-02,City Marriage Hall,Event catering,39590,26429,2026-05-17,2026-05-12
+INV-1641,2026-05-02,Tiffin subscribers,Event catering,93780,63491,2026-05-02,2026-05-02
+INV-1642,2026-05-03,Lakeview Clinic,Office lunch contracts,42020,29562,2026-06-02,2026-06-09
+INV-1643,2026-05-06,Metro Coaching Classes,Snack boxes,15970,12499,2026-06-05,2026-06-27
+INV-1644,2026-05-06,Lakeview Clinic,Event catering,37410,25939,2026-06-05,2026-06-03
+INV-1645,2026-05-07,Zenith Software Park,Snack boxes,33420,24829,2026-06-06,2026-06-06
+INV-1646,2026-05-07,City Marriage Hall,Event catering,53470,36795,2026-05-22,2026-05-18
+INV-1647,2026-05-08,Lakeview Clinic,Office lunch contracts,23320,16360,2026-06-07,2026-06-07
+INV-1648,2026-05-08,Zenith Software Park,Office lunch contracts,61580,42718,2026-06-07,2026-06-25
+INV-1649,2026-05-09,Tiffin subscribers,Tiffin service,75140,59365,2026-05-09,2026-05-09
+INV-1650,2026-05-14,City Marriage Hall,Event catering,67130,46196,2026-05-29,2026-06-05
+INV-1651,2026-05-15,Zenith Software Park,Snack boxes,50970,39025,2026-06-14,2026-06-09
+INV-1652,2026-05-16,Zenith Software Park,Office lunch contracts,50730,35321,2026-06-15,2026-06-24
+INV-1653,2026-05-20,Metro Coaching Classes,Snack boxes,16930,13190,2026-06-19,2026-06-20
+INV-1654,2026-05-20,Zenith Software Park,Office lunch contracts,37770,28113,2026-06-19,2026-06-19
+INV-1655,2026-05-22,Metro Coaching Classes,Office lunch contracts,21910,15100,2026-06-21,2026-07-13
+INV-1656,2026-05-22,Metro Coaching Classes,Event catering,22750,15446,2026-06-21,2026-07-13
+INV-1657,2026-05-23,Zenith Software Park,Snack boxes,48760,36634,2026-06-22,2026-06-14
+INV-1658,2026-05-27,City Marriage Hall,Office lunch contracts,47280,34206,2026-06-11,2026-06-22
+INV-1659,2026-05-27,Metro Coaching Classes,Office lunch contracts,28840,20662,2026-06-26,2026-07-06
+INV-1660,2026-05-30,Lakeview Clinic,Office lunch contracts,22930,16243,2026-06-29,2026-06-28
+INV-1661,2026-06-01,Zenith Software Park,Event catering,63150,43035,2026-07-01,2026-07-18
+INV-1662,2026-06-01,City Marriage Hall,Office lunch contracts,35800,25693,2026-06-16,2026-06-25
+INV-1663,2026-06-01,Tiffin subscribers,Office lunch contracts,82770,60709,2026-06-01,2026-06-01
+INV-1664,2026-06-02,Lakeview Clinic,Office lunch contracts,17470,12841,2026-07-02,2026-06-29
+INV-1665,2026-06-03,Metro Coaching Classes,Snack boxes,39130,30706,2026-07-03,2026-07-16
+INV-1666,2026-06-08,City Marriage Hall,Tiffin service,16410,13025,2026-06-23,2026-06-23
+INV-1667,2026-06-09,Metro Coaching Classes,Snack boxes,40790,32091,2026-07-09,2026-07-05
+INV-1668,2026-06-11,Zenith Software Park,Event catering,28740,19258,2026-07-11,2026-07-08
+INV-1669,2026-06-12,Zenith Software Park,Tiffin service,58420,46327,2026-07-12,2026-07-05
+INV-1670,2026-06-15,City Marriage Hall,Office lunch contracts,21640,15293,2026-06-30,2026-06-22
+INV-1671,2026-06-17,City Marriage Hall,Office lunch contracts,19270,13509,2026-07-02,2026-06-28
+INV-1672,2026-06-18,Lakeview Clinic,Office lunch contracts,34450,25183,2026-07-18,2026-07-17
+INV-1673,2026-06-18,Zenith Software Park,Office lunch contracts,30190,22349,2026-07-18,2026-07-28
+INV-1674,2026-06-19,Lakeview Clinic,Tiffin service,27020,21888,2026-07-19,2026-07-26
+INV-1675,2026-06-20,Zenith Software Park,Office lunch contracts,57890,41604,2026-07-20,2026-07-15
+INV-1676,2026-06-24,Tiffin subscribers,Office lunch contracts,87750,62397,2026-06-24,2026-06-24
+INV-1677,2026-06-24,Metro Coaching Classes,Tiffin service,27170,22220,2026-07-24,2026-07-23
+INV-1678,2026-06-26,Lakeview Clinic,Tiffin service,20250,16101,2026-07-26,2026-07-20
+INV-1679,2026-06-28,City Marriage Hall,Event catering,18270,11939,2026-07-13,2026-07-07
+INV-1680,2026-06-28,City Marriage Hall,Snack boxes,30140,23210,2026-07-13,2026-07-25
+INV-1681,2026-06-29,Zenith Software Park,Tiffin service,32600,26262,2026-07-29,2026-07-25
+INV-1682,2026-06-30,City Marriage Hall,Snack boxes,16800,12701,2026-07-15,2026-07-07
+INV-1683,2026-07-02,Zenith Software Park,Snack boxes,43040,32275,2026-08-01,2026-07-30
+INV-1684,2026-07-02,City Marriage Hall,Tiffin service,79080,64951,2026-07-17,2026-07-16
+INV-1685,2026-07-02,Tiffin subscribers,Office lunch contracts,16620,12512,2026-07-02,2026-07-02
+INV-1686,2026-07-05,Lakeview Clinic,Tiffin service,25730,20948,2026-08-04,2026-08-01
+INV-1687,2026-07-07,Metro Coaching Classes,Event catering,32600,21637,2026-08-06,2026-08-19
+INV-1688,2026-07-09,Tiffin subscribers,Snack boxes,27300,20999,2026-07-09,2026-07-09
+INV-1689,2026-07-10,Tiffin subscribers,Office lunch contracts,18110,13514,2026-07-10,2026-07-10
+INV-1690,2026-07-10,Zenith Software Park,Office lunch contracts,74760,53797,2026-08-09,2026-08-22
+INV-1691,2026-07-11,Tiffin subscribers,Event catering,28220,18939,2026-07-11,2026-07-11
+INV-1692,2026-07-15,Lakeview Clinic,Tiffin service,24240,19266,2026-08-14,2026-08-07
+INV-1693,2026-07-16,Zenith Software Park,Tiffin service,68360,55057,2026-08-15,2026-08-07
+INV-1694,2026-07-16,Metro Coaching Classes,Snack boxes,18970,14307,2026-08-15,2026-09-02
+INV-1695,2026-07-26,Lakeview Clinic,Event catering,37370,24634,2026-08-25,2026-08-17
+INV-1696,2026-07-26,City Marriage Hall,Snack boxes,76190,59016,2026-08-10,2026-08-03
+INV-1697,2026-07-27,Zenith Software Park,Event catering,46500,30287,2026-08-26,2026-09-07
+INV-1698,2026-07-27,Tiffin subscribers,Event catering,14360,9682,2026-07-27,2026-07-27
+INV-1699,2026-07-27,Tiffin subscribers,Office lunch contracts,29510,21441,2026-07-27,2026-07-27
+INV-1700,2026-07-28,Tiffin subscribers,Snack boxes,29110,21855,2026-07-28,2026-07-28
+INV-1701,2026-07-28,Tiffin subscribers,Tiffin service,24260,19461,2026-07-28,2026-07-28
+INV-1702,2026-07-30,Metro Coaching Classes,Office lunch contracts,28190,19669,2026-08-29,2026-08-26
+INV-1703,2026-07-31,Metro Coaching Classes,Snack boxes,15170,11893,2026-08-30,2026-09-24
+INV-1704,2026-07-31,Zenith Software Park,Event catering,67110,44229,2026-08-30,2026-08-26
+INV-1705,2026-08-01,Zenith Software Park,Tiffin service,34470,27617,2026-08-31,2026-09-16
+INV-1706,2026-08-05,City Marriage Hall,Event catering,32510,21405,2026-08-20,2026-09-02
+INV-1707,2026-08-06,Tiffin subscribers,Event catering,46230,32788,2026-08-06,2026-08-06
+INV-1708,2026-08-12,Lakeview Clinic,Tiffin service,32420,27382,2026-09-11,2026-09-08
+INV-1709,2026-08-12,Metro Coaching Classes,Event catering,62620,41506,2026-09-11,2026-09-07
+INV-1710,2026-08-13,Zenith Software Park,Event catering,19900,13249,2026-09-12,2026-09-11
+INV-1711,2026-08-14,Tiffin subscribers,Snack boxes,59800,45770,2026-08-14,2026-08-14
+INV-1712,2026-08-15,Zenith Software Park,Tiffin service,36840,29315,2026-09-14,2026-09-28
+INV-1713,2026-08-16,City Marriage Hall,Event catering,65550,43512,2026-08-31,2026-08-26
+INV-1714,2026-08-16,Tiffin subscribers,Event catering,73770,51648,2026-08-16,2026-08-16
+INV-1715,2026-08-16,Zenith Software Park,Office lunch contracts,22100,15829,2026-09-15,2026-09-09
+INV-1716,2026-08-16,Metro Coaching Classes,Office lunch contracts,29050,21676,2026-09-15,2026-10-01
+INV-1717,2026-08-18,Zenith Software Park,Office lunch contracts,24270,17947,2026-09-17,2026-09-13
+INV-1718,2026-08-18,Zenith Software Park,Event catering,18300,12436,2026-09-17,2026-09-20
+INV-1719,2026-08-19,Zenith Software Park,Snack boxes,18900,14439,2026-09-18,2026-09-14
+INV-1720,2026-08-19,Zenith Software Park,Tiffin service,17990,15438,2026-09-18,2026-09-15
+INV-1721,2026-08-21,Lakeview Clinic,Event catering,42830,29209,2026-09-20,2026-09-28
+INV-1722,2026-08-21,Lakeview Clinic,Office lunch contracts,35230,25967,2026-09-20,2026-09-13
+INV-1723,2026-08-22,Zenith Software Park,Office lunch contracts,36640,27298,2026-09-21,2026-10-04
+INV-1724,2026-08-25,City Marriage Hall,Tiffin service,56530,46719,2026-09-09,2026-09-21
+INV-1725,2026-08-27,Zenith Software Park,Office lunch contracts,23810,17729,2026-09-26,2026-10-09
+INV-1726,2026-08-28,City Marriage Hall,Event catering,63680,43218,2026-09-12,2026-09-11
+INV-1727,2026-09-01,Zenith Software Park,Tiffin service,45540,39188,2026-10-01,2026-09-24
+INV-1728,2026-09-03,City Marriage Hall,Snack boxes,46700,37130,2026-09-18,2026-09-14
+INV-1729,2026-09-03,Tiffin subscribers,Snack boxes,39300,30935,2026-09-03,2026-09-03
+INV-1730,2026-09-04,Lakeview Clinic,Office lunch contracts,42270,30105,2026-10-04,2026-10-04
+INV-1731,2026-09-04,Metro Coaching Classes,Event catering,117160,79471,2026-10-04,2026-10-24
+INV-1732,2026-09-05,Tiffin subscribers,Office lunch contracts,35500,26743,2026-09-05,2026-09-05
+INV-1733,2026-09-06,Zenith Software Park,Tiffin service,34830,28913,2026-10-06,2026-10-18
+INV-1734,2026-09-06,Tiffin subscribers,Office lunch contracts,27850,20903,2026-09-06,2026-09-06
+INV-1735,2026-09-07,Tiffin subscribers,Tiffin service,32990,27614,2026-09-07,2026-09-07
+INV-1736,2026-09-08,Tiffin subscribers,Office lunch contracts,39950,28774,2026-09-08,2026-09-08
+INV-1737,2026-09-12,City Marriage Hall,Event catering,44710,31739,2026-09-27,2026-10-07
+INV-1738,2026-09-12,Zenith Software Park,Office lunch contracts,42050,30786,2026-10-12,2026-10-26
+INV-1739,2026-09-12,Zenith Software Park,Tiffin service,42050,36048,2026-10-12,2026-10-05
+INV-1740,2026-09-12,City Marriage Hall,Event catering,26380,17711,2026-09-27,2026-10-04
+INV-1741,2026-09-14,City Marriage Hall,Event catering,37380,25455,2026-09-29,2026-10-10
+INV-1742,2026-09-15,Zenith Software Park,Snack boxes,31180,24491,2026-10-15,2026-10-08
+INV-1743,2026-09-16,Zenith Software Park,Event catering,34540,24053,2026-10-16,2026-10-30
+INV-1744,2026-09-21,Lakeview Clinic,Event catering,45850,30443,2026-10-21,2026-10-21
+INV-1745,2026-09-25,City Marriage Hall,Office lunch contracts,26940,19763,2026-10-10,2026-10-10
+INV-1746,2026-09-25,Zenith Software Park,Event catering,40100,27441,2026-10-25,2026-11-12
+INV-1747,2026-09-26,Zenith Software Park,Office lunch contracts,44520,31708,2026-10-26,2026-10-26
+INV-1748,2026-09-28,Lakeview Clinic,Event catering,23720,16705,2026-10-28,2026-10-23
+INV-1749,2026-10-01,Zenith Software Park,Event catering,50960,34740,2026-10-31,2026-10-30
+INV-1750,2026-10-01,City Marriage Hall,Snack boxes,62560,48024,2026-10-16,2026-10-09
+INV-1751,2026-10-03,Tiffin subscribers,Office lunch contracts,40930,30654,2026-10-03,2026-10-03
+INV-1752,2026-10-04,Lakeview Clinic,Event catering,33060,23618,2026-11-03,2026-11-08
+INV-1753,2026-10-05,Metro Coaching Classes,Snack boxes,23360,17964,2026-11-04,2026-11-16
+INV-1754,2026-10-08,Zenith Software Park,Tiffin service,31240,25597,2026-11-07,2026-11-15
+INV-1755,2026-10-08,City Marriage Hall,Office lunch contracts,63270,45448,2026-10-23,2026-11-05
+INV-1756,2026-10-08,Tiffin subscribers,Event catering,25120,17298,2026-10-08,2026-10-08
+INV-1757,2026-10-11,Zenith Software Park,Event catering,47340,31861,2026-11-10,2026-11-07
+INV-1758,2026-10-13,Zenith Software Park,Office lunch contracts,50170,38569,2026-11-12,2026-11-22
+INV-1759,2026-10-17,Zenith Software Park,Tiffin service,48290,39631,2026-11-16,2026-11-14
+INV-1760,2026-10-19,City Marriage Hall,Event catering,68020,45204,2026-11-03,2026-11-17
+INV-1761,2026-10-21,Zenith Software Park,Office lunch contracts,54740,41858,2026-11-20,2026-11-17
+INV-1762,2026-10-21,Metro Coaching Classes,Office lunch contracts,30760,23134,2026-11-20,2026-11-18
+INV-1763,2026-10-22,Lakeview Clinic,Event catering,32490,21860,2026-11-21,2026-11-25
+INV-1764,2026-10-22,Tiffin subscribers,Event catering,26270,18456,2026-10-22,2026-10-22
+INV-1765,2026-10-23,Zenith Software Park,Snack boxes,43110,33965,2026-11-22,2026-11-18
+INV-1766,2026-10-24,Metro Coaching Classes,Tiffin service,22670,18909,2026-11-23,2026-11-22
+INV-1767,2026-10-26,Tiffin subscribers,Office lunch contracts,30290,22766,2026-10-26,2026-10-26
+INV-1768,2026-10-28,Zenith Software Park,Tiffin service,39410,32280,2026-11-27,2026-11-20
+INV-1769,2026-10-29,Lakeview Clinic,Tiffin service,52800,43110,2026-11-28,2026-11-27
+INV-1770,2026-10-29,Tiffin subscribers,Event catering,51640,34832,2026-10-29,2026-10-29
+INV-1771,2026-11-02,Zenith Software Park,Snack boxes,42890,34124,2026-12-02,
+INV-1772,2026-11-02,City Marriage Hall,Tiffin service,34050,28916,2026-11-17,2026-11-30
+INV-1773,2026-11-04,Tiffin subscribers,Event catering,18870,13119,2026-11-04,2026-11-04
+INV-1774,2026-11-04,Lakeview Clinic,Tiffin service,27920,24470,2026-12-04,2026-11-27
+INV-1775,2026-11-05,Metro Coaching Classes,Event catering,57280,41312,2026-12-05,
+INV-1776,2026-11-09,Zenith Software Park,Event catering,50690,36496,2026-12-09,
+INV-1777,2026-11-11,City Marriage Hall,Event catering,58750,40400,2026-11-26,
+INV-1778,2026-11-12,City Marriage Hall,Office lunch contracts,61240,46065,2026-11-27,
+INV-1779,2026-11-13,Zenith Software Park,Office lunch contracts,69560,49760,2026-12-13,
+INV-1780,2026-11-15,Tiffin subscribers,Event catering,37290,25142,2026-11-15,2026-11-15
+INV-1781,2026-11-15,Lakeview Clinic,Office lunch contracts,40670,29601,2026-12-15,
+INV-1782,2026-11-17,Zenith Software Park,Office lunch contracts,67820,50634,2026-12-17,
+INV-1783,2026-11-19,Lakeview Clinic,Office lunch contracts,21410,16126,2026-12-19,
+INV-1784,2026-11-19,City Marriage Hall,Event catering,41020,27861,2026-12-04,
+INV-1785,2026-11-20,Tiffin subscribers,Office lunch contracts,30750,22788,2026-11-20,2026-11-20
+INV-1786,2026-11-22,Lakeview Clinic,Tiffin service,36730,31963,2026-12-22,
+INV-1787,2026-11-23,Tiffin subscribers,Office lunch contracts,21390,16000,2026-11-23,2026-11-23
+INV-1788,2026-11-25,Zenith Software Park,Office lunch contracts,71200,54508,2026-12-25,
+INV-1789,2026-11-26,Tiffin subscribers,Tiffin service,24270,20101,2026-11-26,2026-11-26
+INV-1790,2026-11-27,Tiffin subscribers,Office lunch contracts,37810,28177,2026-11-27,2026-11-27
+INV-1791,2026-11-29,Zenith Software Park,Tiffin service,65380,57238,2026-12-29,
+INV-1792,2026-11-29,Metro Coaching Classes,Tiffin service,61920,52924,2026-12-29,

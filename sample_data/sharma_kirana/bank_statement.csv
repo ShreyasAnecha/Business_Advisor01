@@ -1,0 +1,1118 @@
+date,description,vendor,category,transaction_id,withdrawal,deposit,balance
+2023-12-01,Receipt INV-1001,Counter sales,Customer receipt,TXN1100000,,34510,554510
+2023-12-01,Staff salaries,Staff salaries,Salaries,TXN1100001,41158,,513352
+2023-12-05,Shop rent,Shop rent,Rent,TXN1100002,32414,,480938
+2023-12-07,Receipt INV-1006,Counter sales,Customer receipt,TXN1100003,,36350,517288
+2023-12-09,Receipt INV-1008,Counter sales,Customer receipt,TXN1100004,,21840,539128
+2023-12-10,Material purchase,Bharat Supplies,Materials,TXN1100005,276147,,262981
+2023-12-12,Electricity,Electricity,Utilities,TXN1100006,9422,,253559
+2023-12-13,Receipt INV-1002,Gokul Caterers,Customer receipt,TXN1100007,,21380,274939
+2023-12-13,Receipt INV-1009,Counter sales,Customer receipt,TXN1100008,,37780,312719
+2023-12-15,Receipt INV-1013,Counter sales,Customer receipt,TXN1100009,,18730,331449
+2023-12-16,Receipt INV-1005,Sunrise School Canteen,Customer receipt,TXN1100010,,21160,352609
+2023-12-16,Receipt INV-1014,Counter sales,Customer receipt,TXN1100011,,31390,383999
+2023-12-17,Receipt INV-1015,Counter sales,Customer receipt,TXN1100012,,34780,418779
+2023-12-18,Delivery and packing,Delivery and packing,Logistics,TXN1100013,6909,,411870
+2023-12-18,Receipt INV-1016,Counter sales,Customer receipt,TXN1100014,,23210,435080
+2023-12-19,Receipt INV-1003,Shanti Hostel,Customer receipt,TXN1100015,,50870,485950
+2023-12-19,Receipt INV-1007,Gokul Caterers,Customer receipt,TXN1100016,,13950,499900
+2023-12-19,Receipt INV-1017,Counter sales,Customer receipt,TXN1100017,,19050,518950
+2023-12-21,Receipt INV-1018,Counter sales,Customer receipt,TXN1100018,,24640,543590
+2023-12-22,Receipt INV-1004,Rao Tea Stall,Customer receipt,TXN1100019,,42240,585830
+2023-12-22,Receipt INV-1019,Counter sales,Customer receipt,TXN1100020,,39010,624840
+2023-12-24,Receipt INV-1020,Counter sales,Customer receipt,TXN1100021,,34320,659160
+2023-12-25,Material purchase,Bharat Supplies,Materials,TXN1100022,225939,,433221
+2023-12-26,Receipt INV-1023,Counter sales,Customer receipt,TXN1100023,,19370,452591
+2023-12-27,Receipt INV-1011,Sunrise School Canteen,Customer receipt,TXN1100024,,21440,474031
+2023-12-28,Owner drawings and tax,Proprietor,Drawings,TXN1100025,55300,,418731
+2023-12-28,Receipt INV-1024,Counter sales,Customer receipt,TXN1100026,,18430,437161
+2024-01-01,Receipt INV-1025,Counter sales,Customer receipt,TXN1100027,,36860,474021
+2024-01-01,Staff salaries,Staff salaries,Salaries,TXN1100028,41181,,432840
+2024-01-03,Receipt INV-1010,Gokul Caterers,Customer receipt,TXN1100029,,22670,455510
+2024-01-05,Shop rent,Shop rent,Rent,TXN1100030,31594,,423916
+2024-01-06,Receipt INV-1012,Gokul Caterers,Customer receipt,TXN1100031,,21320,445236
+2024-01-06,Receipt INV-1022,Shanti Hostel,Customer receipt,TXN1100032,,31740,476976
+2024-01-07,Receipt INV-1030,Counter sales,Customer receipt,TXN1100033,,41440,518416
+2024-01-08,Receipt INV-1021,Sunrise School Canteen,Customer receipt,TXN1100034,,10750,529166
+2024-01-08,Receipt INV-1031,Counter sales,Customer receipt,TXN1100035,,33970,563136
+2024-01-09,Receipt INV-1026,Gokul Caterers,Customer receipt,TXN1100036,,19790,582926
+2024-01-09,Receipt INV-1032,Counter sales,Customer receipt,TXN1100037,,35310,618236
+2024-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100038,266970,,351266
+2024-01-10,Receipt INV-1033,Counter sales,Customer receipt,TXN1100039,,29080,380346
+2024-01-12,Electricity,Electricity,Utilities,TXN1100040,9582,,370764
+2024-01-12,Receipt INV-1034,Counter sales,Customer receipt,TXN1100041,,34230,404994
+2024-01-16,Receipt INV-1028,Rao Tea Stall,Customer receipt,TXN1100042,,6990,411984
+2024-01-16,Receipt INV-1035,Counter sales,Customer receipt,TXN1100043,,34900,446884
+2024-01-17,Receipt INV-1029,Sunrise School Canteen,Customer receipt,TXN1100044,,15390,462274
+2024-01-17,Receipt INV-1038,Counter sales,Customer receipt,TXN1100045,,44770,507044
+2024-01-18,Delivery and packing,Delivery and packing,Logistics,TXN1100046,6984,,500060
+2024-01-19,Receipt INV-1036,Rao Tea Stall,Customer receipt,TXN1100047,,4980,505040
+2024-01-20,Receipt INV-1039,Counter sales,Customer receipt,TXN1100048,,41860,546900
+2024-01-25,Material purchase,Bharat Supplies,Materials,TXN1100049,218430,,328470
+2024-01-25,Receipt INV-1045,Counter sales,Customer receipt,TXN1100050,,40800,369270
+2024-01-28,Owner drawings and tax,Proprietor,Drawings,TXN1100051,52200,,317070
+2024-01-28,Receipt INV-1041,Sunrise School Canteen,Customer receipt,TXN1100052,,11370,328440
+2024-01-30,Receipt INV-1046,Rao Tea Stall,Customer receipt,TXN1100053,,5000,333440
+2024-01-31,Receipt INV-1027,Shanti Hostel,Customer receipt,TXN1100054,,83270,416710
+2024-02-01,Receipt INV-1040,Rao Tea Stall,Customer receipt,TXN1100055,,8860,425570
+2024-02-01,Staff salaries,Staff salaries,Salaries,TXN1100056,40624,,384946
+2024-02-02,Receipt INV-1042,Gokul Caterers,Customer receipt,TXN1100057,,17800,402746
+2024-02-03,Receipt INV-1037,Gokul Caterers,Customer receipt,TXN1100058,,16650,419396
+2024-02-03,Receipt INV-1044,Sunrise School Canteen,Customer receipt,TXN1100059,,11890,431286
+2024-02-05,Shop rent,Shop rent,Rent,TXN1100060,32490,,398796
+2024-02-06,Receipt INV-1049,Counter sales,Customer receipt,TXN1100061,,26810,425606
+2024-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100062,240788,,184818
+2024-02-10,Receipt INV-1054,Counter sales,Customer receipt,TXN1100063,,21390,206208
+2024-02-12,Electricity,Electricity,Utilities,TXN1100064,9561,,196647
+2024-02-12,Receipt INV-1043,Gokul Caterers,Customer receipt,TXN1100065,,15950,212597
+2024-02-13,Receipt INV-1055,Counter sales,Customer receipt,TXN1100066,,18720,231317
+2024-02-14,Receipt INV-1048,Rao Tea Stall,Customer receipt,TXN1100067,,4670,235987
+2024-02-15,Receipt INV-1056,Counter sales,Customer receipt,TXN1100068,,30480,266467
+2024-02-17,Receipt INV-1057,Counter sales,Customer receipt,TXN1100069,,17680,284147
+2024-02-17,Receipt INV-1058,Counter sales,Customer receipt,TXN1100070,,29530,313677
+2024-02-18,Delivery and packing,Delivery and packing,Logistics,TXN1100071,6972,,306705
+2024-02-18,Receipt INV-1050,Gokul Caterers,Customer receipt,TXN1100072,,16310,323015
+2024-02-18,Receipt INV-1060,Counter sales,Customer receipt,TXN1100073,,14330,337345
+2024-02-18,Receipt INV-1061,Counter sales,Customer receipt,TXN1100074,,23430,360775
+2024-02-18,Receipt INV-1062,Counter sales,Customer receipt,TXN1100075,,26230,387005
+2024-02-19,Receipt INV-1053,Sunrise School Canteen,Customer receipt,TXN1100076,,17440,404445
+2024-02-20,Receipt INV-1063,Counter sales,Customer receipt,TXN1100077,,30420,434865
+2024-02-21,Receipt INV-1047,Gokul Caterers,Customer receipt,TXN1100078,,17980,452845
+2024-02-24,Receipt INV-1052,Rao Tea Stall,Customer receipt,TXN1100079,,25150,477995
+2024-02-24,Receipt INV-1066,Counter sales,Customer receipt,TXN1100080,,30130,508125
+2024-02-25,Material purchase,Bharat Supplies,Materials,TXN1100081,197009,,311116
+2024-02-25,Receipt INV-1067,Counter sales,Customer receipt,TXN1100082,,23150,334266
+2024-02-26,Receipt INV-1059,Gokul Caterers,Customer receipt,TXN1100083,,25110,359376
+2024-02-27,Receipt INV-1069,Counter sales,Customer receipt,TXN1100084,,21730,381106
+2024-02-28,Owner drawings and tax,Proprietor,Drawings,TXN1100085,49500,,331606
+2024-02-28,Receipt INV-1051,Shanti Hostel,Customer receipt,TXN1100086,,22910,354516
+2024-02-28,Receipt INV-1070,Counter sales,Customer receipt,TXN1100087,,29760,384276
+2024-02-28,Receipt INV-1071,Counter sales,Customer receipt,TXN1100088,,24260,408536
+2024-02-29,Receipt INV-1064,Gokul Caterers,Customer receipt,TXN1100089,,26000,434536
+2024-03-01,Receipt INV-1073,Counter sales,Customer receipt,TXN1100090,,40000,474536
+2024-03-01,Staff salaries,Staff salaries,Salaries,TXN1100091,40999,,433537
+2024-03-05,Shop rent,Shop rent,Rent,TXN1100092,31977,,401560
+2024-03-06,Receipt INV-1078,Counter sales,Customer receipt,TXN1100093,,36270,437830
+2024-03-07,Receipt INV-1080,Counter sales,Customer receipt,TXN1100094,,36750,474580
+2024-03-08,Receipt INV-1072,Sunrise School Canteen,Customer receipt,TXN1100095,,22990,497570
+2024-03-09,Receipt INV-1076,Rao Tea Stall,Customer receipt,TXN1100096,,10210,507780
+2024-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100097,261878,,245902
+2024-03-10,Receipt INV-1074,Gokul Caterers,Customer receipt,TXN1100098,,13430,259332
+2024-03-11,Receipt INV-1082,Counter sales,Customer receipt,TXN1100099,,26040,285372
+2024-03-12,Electricity,Electricity,Utilities,TXN1100100,9525,,275847
+2024-03-12,Receipt INV-1084,Counter sales,Customer receipt,TXN1100101,,44310,320157
+2024-03-13,Receipt INV-1077,Sunrise School Canteen,Customer receipt,TXN1100102,,14080,334237
+2024-03-15,Receipt INV-1065,Shanti Hostel,Customer receipt,TXN1100103,,31950,366187
+2024-03-15,Receipt INV-1087,Counter sales,Customer receipt,TXN1100104,,23550,389737
+2024-03-16,Receipt INV-1079,Gokul Caterers,Customer receipt,TXN1100105,,18090,407827
+2024-03-18,Delivery and packing,Delivery and packing,Logistics,TXN1100106,7075,,400752
+2024-03-20,Receipt INV-1081,Gokul Caterers,Customer receipt,TXN1100107,,12820,413572
+2024-03-20,Receipt INV-1085,Rao Tea Stall,Customer receipt,TXN1100108,,20740,434312
+2024-03-20,Receipt INV-1089,Counter sales,Customer receipt,TXN1100109,,47410,481722
+2024-03-21,Receipt INV-1068,Shanti Hostel,Customer receipt,TXN1100110,,26070,507792
+2024-03-21,Receipt INV-1090,Counter sales,Customer receipt,TXN1100111,,33770,541562
+2024-03-23,Receipt INV-1075,Shanti Hostel,Customer receipt,TXN1100112,,16770,558332
+2024-03-23,Receipt INV-1091,Counter sales,Customer receipt,TXN1100113,,42210,600542
+2024-03-24,Receipt INV-1088,Gokul Caterers,Customer receipt,TXN1100114,,11610,612152
+2024-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100115,214264,,397888
+2024-03-25,Receipt INV-1086,Sunrise School Canteen,Customer receipt,TXN1100116,,29980,427868
+2024-03-26,Receipt INV-1093,Counter sales,Customer receipt,TXN1100117,,33910,461778
+2024-03-27,Receipt INV-1083,Shanti Hostel,Customer receipt,TXN1100118,,19490,481268
+2024-03-28,Owner drawings and tax,Proprietor,Drawings,TXN1100119,52900,,428368
+2024-03-29,Receipt INV-1095,Counter sales,Customer receipt,TXN1100120,,32880,461248
+2024-04-01,Staff salaries,Staff salaries,Salaries,TXN1100121,40680,,420568
+2024-04-04,Receipt INV-1097,Counter sales,Customer receipt,TXN1100122,,20580,441148
+2024-04-05,Shop rent,Shop rent,Rent,TXN1100123,32805,,408343
+2024-04-08,Receipt INV-1096,Shanti Hostel,Customer receipt,TXN1100124,,27600,435943
+2024-04-09,Receipt INV-1102,Counter sales,Customer receipt,TXN1100125,,44250,480193
+2024-04-10,Material purchase,Bharat Supplies,Materials,TXN1100126,268747,,211446
+2024-04-12,Electricity,Electricity,Utilities,TXN1100127,9541,,201905
+2024-04-12,Receipt INV-1098,Gokul Caterers,Customer receipt,TXN1100128,,20490,222395
+2024-04-13,Receipt INV-1092,Gokul Caterers,Customer receipt,TXN1100129,,15400,237795
+2024-04-15,Receipt INV-1094,Rao Tea Stall,Customer receipt,TXN1100130,,15080,252875
+2024-04-16,Receipt INV-1106,Counter sales,Customer receipt,TXN1100131,,30200,283075
+2024-04-17,Receipt INV-1107,Counter sales,Customer receipt,TXN1100132,,22460,305535
+2024-04-17,Receipt INV-1108,Counter sales,Customer receipt,TXN1100133,,41690,347225
+2024-04-18,Delivery and packing,Delivery and packing,Logistics,TXN1100134,7201,,340024
+2024-04-19,Receipt INV-1109,Counter sales,Customer receipt,TXN1100135,,28640,368664
+2024-04-19,Receipt INV-1110,Counter sales,Customer receipt,TXN1100136,,23410,392074
+2024-04-20,Receipt INV-1104,Sunrise School Canteen,Customer receipt,TXN1100137,,13190,405264
+2024-04-22,Receipt INV-1099,Shanti Hostel,Customer receipt,TXN1100138,,32300,437564
+2024-04-22,Receipt INV-1105,Sunrise School Canteen,Customer receipt,TXN1100139,,7250,444814
+2024-04-23,Receipt INV-1103,Sunrise School Canteen,Customer receipt,TXN1100140,,9010,453824
+2024-04-24,Receipt INV-1111,Rao Tea Stall,Customer receipt,TXN1100141,,20170,473994
+2024-04-24,Receipt INV-1116,Counter sales,Customer receipt,TXN1100142,,37060,511054
+2024-04-24,Receipt INV-1117,Counter sales,Customer receipt,TXN1100143,,28830,539884
+2024-04-25,Material purchase,Bharat Supplies,Materials,TXN1100144,219884,,320000
+2024-04-25,Receipt INV-1100,Rao Tea Stall,Customer receipt,TXN1100145,,30060,350060
+2024-04-26,Receipt INV-1118,Counter sales,Customer receipt,TXN1100146,,38660,388720
+2024-04-28,Owner drawings and tax,Proprietor,Drawings,TXN1100147,53400,,335320
+2024-04-28,Receipt INV-1119,Counter sales,Customer receipt,TXN1100148,,40500,375820
+2024-04-29,Receipt INV-1112,Shanti Hostel,Customer receipt,TXN1100149,,18420,394240
+2024-04-29,Receipt INV-1120,Counter sales,Customer receipt,TXN1100150,,22950,417190
+2024-04-30,Receipt INV-1101,Sunrise School Canteen,Customer receipt,TXN1100151,,8100,425290
+2024-05-01,Receipt INV-1113,Shanti Hostel,Customer receipt,TXN1100152,,24160,449450
+2024-05-01,Receipt INV-1121,Counter sales,Customer receipt,TXN1100153,,37790,487240
+2024-05-01,Staff salaries,Staff salaries,Salaries,TXN1100154,42308,,444932
+2024-05-04,Receipt INV-1124,Rao Tea Stall,Customer receipt,TXN1100155,,40930,485862
+2024-05-05,Receipt INV-1114,Gokul Caterers,Customer receipt,TXN1100156,,32630,518492
+2024-05-05,Shop rent,Shop rent,Rent,TXN1100157,32986,,485506
+2024-05-07,Receipt INV-1115,Gokul Caterers,Customer receipt,TXN1100158,,33560,519066
+2024-05-10,Material purchase,Bharat Supplies,Materials,TXN1100159,272871,,246195
+2024-05-10,Receipt INV-1122,Gokul Caterers,Customer receipt,TXN1100160,,30310,276505
+2024-05-12,Electricity,Electricity,Utilities,TXN1100161,9582,,266923
+2024-05-12,Receipt INV-1125,Sunrise School Canteen,Customer receipt,TXN1100162,,25120,292043
+2024-05-12,Receipt INV-1126,Counter sales,Customer receipt,TXN1100163,,25750,317793
+2024-05-13,Receipt INV-1127,Counter sales,Customer receipt,TXN1100164,,24300,342093
+2024-05-14,Receipt INV-1123,Shanti Hostel,Customer receipt,TXN1100165,,22130,364223
+2024-05-14,Receipt INV-1128,Counter sales,Customer receipt,TXN1100166,,20310,384533
+2024-05-15,Receipt INV-1129,Counter sales,Customer receipt,TXN1100167,,25250,409783
+2024-05-18,Delivery and packing,Delivery and packing,Logistics,TXN1100168,7119,,402664
+2024-05-20,Receipt INV-1131,Counter sales,Customer receipt,TXN1100169,,33320,435984
+2024-05-21,Receipt INV-1132,Counter sales,Customer receipt,TXN1100170,,20120,456104
+2024-05-23,Receipt INV-1134,Counter sales,Customer receipt,TXN1100171,,27820,483924
+2024-05-25,Material purchase,Bharat Supplies,Materials,TXN1100172,223258,,260666
+2024-05-26,Receipt INV-1138,Counter sales,Customer receipt,TXN1100173,,25830,286496
+2024-05-27,Receipt INV-1139,Counter sales,Customer receipt,TXN1100174,,28700,315196
+2024-05-27,Receipt INV-1140,Counter sales,Customer receipt,TXN1100175,,26120,341316
+2024-05-28,Owner drawings and tax,Proprietor,Drawings,TXN1100176,55500,,285816
+2024-05-28,Receipt INV-1141,Counter sales,Customer receipt,TXN1100177,,36970,322786
+2024-05-30,Receipt INV-1143,Counter sales,Customer receipt,TXN1100178,,21050,343836
+2024-05-31,Receipt INV-1144,Counter sales,Customer receipt,TXN1100179,,29390,373226
+2024-06-01,Receipt INV-1145,Counter sales,Customer receipt,TXN1100180,,25230,398456
+2024-06-01,Staff salaries,Staff salaries,Salaries,TXN1100181,41480,,356976
+2024-06-02,Receipt INV-1137,Shanti Hostel,Customer receipt,TXN1100182,,27550,384526
+2024-06-05,Receipt INV-1142,Shanti Hostel,Customer receipt,TXN1100183,,18000,402526
+2024-06-05,Shop rent,Shop rent,Rent,TXN1100184,32360,,370166
+2024-06-06,Receipt INV-1136,Gokul Caterers,Customer receipt,TXN1100185,,32030,402196
+2024-06-08,Receipt INV-1130,Gokul Caterers,Customer receipt,TXN1100186,,20060,422256
+2024-06-08,Receipt INV-1150,Counter sales,Customer receipt,TXN1100187,,37750,460006
+2024-06-09,Receipt INV-1133,Sunrise School Canteen,Customer receipt,TXN1100188,,30370,490376
+2024-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100189,274190,,216186
+2024-06-10,Receipt INV-1151,Counter sales,Customer receipt,TXN1100190,,22950,239136
+2024-06-11,Receipt INV-1146,Gokul Caterers,Customer receipt,TXN1100191,,55910,295046
+2024-06-12,Electricity,Electricity,Utilities,TXN1100192,9731,,285315
+2024-06-13,Receipt INV-1153,Counter sales,Customer receipt,TXN1100193,,30550,315865
+2024-06-15,Receipt INV-1154,Counter sales,Customer receipt,TXN1100194,,21740,337605
+2024-06-17,Receipt INV-1135,Shanti Hostel,Customer receipt,TXN1100195,,24300,361905
+2024-06-17,Receipt INV-1149,Sunrise School Canteen,Customer receipt,TXN1100196,,10180,372085
+2024-06-18,Delivery and packing,Delivery and packing,Logistics,TXN1100197,7015,,365070
+2024-06-18,Receipt INV-1147,Shanti Hostel,Customer receipt,TXN1100198,,14530,379600
+2024-06-19,Receipt INV-1157,Counter sales,Customer receipt,TXN1100199,,25400,405000
+2024-06-20,Receipt INV-1158,Counter sales,Customer receipt,TXN1100200,,19780,424780
+2024-06-21,Receipt INV-1148,Rao Tea Stall,Customer receipt,TXN1100201,,60540,485320
+2024-06-21,Receipt INV-1159,Counter sales,Customer receipt,TXN1100202,,25280,510600
+2024-06-23,Receipt INV-1152,Sunrise School Canteen,Customer receipt,TXN1100203,,15660,526260
+2024-06-23,Receipt INV-1155,Shanti Hostel,Customer receipt,TXN1100204,,19700,545960
+2024-06-23,Receipt INV-1161,Counter sales,Customer receipt,TXN1100205,,35090,581050
+2024-06-25,Material purchase,Bharat Supplies,Materials,TXN1100206,224337,,356713
+2024-06-28,Owner drawings and tax,Proprietor,Drawings,TXN1100207,55400,,301313
+2024-06-28,Receipt INV-1165,Counter sales,Customer receipt,TXN1100208,,27400,328713
+2024-06-28,Receipt INV-1166,Counter sales,Customer receipt,TXN1100209,,29020,357733
+2024-06-28,Receipt INV-1167,Counter sales,Customer receipt,TXN1100210,,41120,398853
+2024-06-29,Receipt INV-1168,Counter sales,Customer receipt,TXN1100211,,37830,436683
+2024-07-01,Staff salaries,Staff salaries,Salaries,TXN1100212,42251,,394432
+2024-07-02,Receipt INV-1169,Counter sales,Customer receipt,TXN1100213,,58000,452432
+2024-07-03,Receipt INV-1162,Shanti Hostel,Customer receipt,TXN1100214,,13820,466252
+2024-07-05,Receipt INV-1156,Gokul Caterers,Customer receipt,TXN1100215,,38550,504802
+2024-07-05,Shop rent,Shop rent,Rent,TXN1100216,32412,,472390
+2024-07-06,Receipt INV-1164,Shanti Hostel,Customer receipt,TXN1100217,,10660,483050
+2024-07-06,Receipt INV-1172,Rao Tea Stall,Customer receipt,TXN1100218,,19480,502530
+2024-07-08,Receipt INV-1175,Counter sales,Customer receipt,TXN1100219,,29100,531630
+2024-07-09,Receipt INV-1176,Counter sales,Customer receipt,TXN1100220,,27540,559170
+2024-07-10,Material purchase,Bharat Supplies,Materials,TXN1100221,278340,,280830
+2024-07-10,Receipt INV-1163,Shanti Hostel,Customer receipt,TXN1100222,,17900,298730
+2024-07-11,Receipt INV-1170,Gokul Caterers,Customer receipt,TXN1100223,,18320,317050
+2024-07-11,Receipt INV-1178,Counter sales,Customer receipt,TXN1100224,,61170,378220
+2024-07-12,Electricity,Electricity,Utilities,TXN1100225,9517,,368703
+2024-07-12,Receipt INV-1171,Shanti Hostel,Customer receipt,TXN1100226,,20970,389673
+2024-07-13,Receipt INV-1174,Shanti Hostel,Customer receipt,TXN1100227,,20570,410243
+2024-07-15,Receipt INV-1160,Sunrise School Canteen,Customer receipt,TXN1100228,,14740,424983
+2024-07-16,Receipt INV-1181,Counter sales,Customer receipt,TXN1100229,,37240,462223
+2024-07-16,Receipt INV-1182,Counter sales,Customer receipt,TXN1100230,,50050,512273
+2024-07-18,Delivery and packing,Delivery and packing,Logistics,TXN1100231,7055,,505218
+2024-07-19,Receipt INV-1173,Sunrise School Canteen,Customer receipt,TXN1100232,,8650,513868
+2024-07-20,Receipt INV-1185,Counter sales,Customer receipt,TXN1100233,,47250,561118
+2024-07-22,Receipt INV-1177,Gokul Caterers,Customer receipt,TXN1100234,,17190,578308
+2024-07-22,Receipt INV-1179,Shanti Hostel,Customer receipt,TXN1100235,,26770,605078
+2024-07-24,Receipt INV-1187,Rao Tea Stall,Customer receipt,TXN1100236,,9450,614528
+2024-07-24,Receipt INV-1188,Counter sales,Customer receipt,TXN1100237,,33440,647968
+2024-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100238,227733,,420235
+2024-07-26,Receipt INV-1189,Counter sales,Customer receipt,TXN1100239,,42890,463125
+2024-07-27,Receipt INV-1180,Sunrise School Canteen,Customer receipt,TXN1100240,,13020,476145
+2024-07-28,Owner drawings and tax,Proprietor,Drawings,TXN1100241,55000,,421145
+2024-08-01,Receipt INV-1183,Gokul Caterers,Customer receipt,TXN1100242,,27500,448645
+2024-08-01,Receipt INV-1193,Counter sales,Customer receipt,TXN1100243,,26400,475045
+2024-08-01,Staff salaries,Staff salaries,Salaries,TXN1100244,41869,,433176
+2024-08-02,Receipt INV-1184,Rao Tea Stall,Customer receipt,TXN1100245,,13950,447126
+2024-08-02,Receipt INV-1186,Sunrise School Canteen,Customer receipt,TXN1100246,,14360,461486
+2024-08-04,Receipt INV-1190,Sunrise School Canteen,Customer receipt,TXN1100247,,8250,469736
+2024-08-05,Shop rent,Shop rent,Rent,TXN1100248,32191,,437545
+2024-08-06,Receipt INV-1198,Counter sales,Customer receipt,TXN1100249,,40250,477795
+2024-08-06,Receipt INV-1199,Counter sales,Customer receipt,TXN1100250,,33020,510815
+2024-08-07,Receipt INV-1200,Counter sales,Customer receipt,TXN1100251,,22430,533245
+2024-08-09,Receipt INV-1202,Counter sales,Customer receipt,TXN1100252,,44740,577985
+2024-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100253,287559,,290426
+2024-08-12,Electricity,Electricity,Utilities,TXN1100254,9807,,280619
+2024-08-12,Receipt INV-1196,Rao Tea Stall,Customer receipt,TXN1100255,,20540,301159
+2024-08-13,Receipt INV-1191,Gokul Caterers,Customer receipt,TXN1100256,,21010,322169
+2024-08-13,Receipt INV-1195,Shanti Hostel,Customer receipt,TXN1100257,,28100,350269
+2024-08-13,Receipt INV-1197,Sunrise School Canteen,Customer receipt,TXN1100258,,13400,363669
+2024-08-13,Receipt INV-1204,Counter sales,Customer receipt,TXN1100259,,24110,387779
+2024-08-15,Receipt INV-1205,Rao Tea Stall,Customer receipt,TXN1100260,,19170,406949
+2024-08-18,Delivery and packing,Delivery and packing,Logistics,TXN1100261,7261,,399688
+2024-08-19,Receipt INV-1207,Counter sales,Customer receipt,TXN1100262,,36730,436418
+2024-08-19,Receipt INV-1208,Counter sales,Customer receipt,TXN1100263,,31420,467838
+2024-08-21,Receipt INV-1194,Gokul Caterers,Customer receipt,TXN1100264,,38510,506348
+2024-08-22,Receipt INV-1203,Gokul Caterers,Customer receipt,TXN1100265,,43100,549448
+2024-08-24,Receipt INV-1210,Counter sales,Customer receipt,TXN1100266,,43190,592638
+2024-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100267,235275,,357363
+2024-08-25,Receipt INV-1212,Counter sales,Customer receipt,TXN1100268,,42940,400303
+2024-08-26,Receipt INV-1192,Shanti Hostel,Customer receipt,TXN1100269,,20910,421213
+2024-08-26,Receipt INV-1213,Counter sales,Customer receipt,TXN1100270,,19610,440823
+2024-08-27,Receipt INV-1201,Shanti Hostel,Customer receipt,TXN1100271,,28420,469243
+2024-08-28,Owner drawings and tax,Proprietor,Drawings,TXN1100272,59000,,410243
+2024-08-29,Receipt INV-1215,Counter sales,Customer receipt,TXN1100273,,33350,443593
+2024-08-30,Receipt INV-1216,Counter sales,Customer receipt,TXN1100274,,30400,473993
+2024-09-01,Receipt INV-1217,Counter sales,Customer receipt,TXN1100275,,41840,515833
+2024-09-01,Staff salaries,Staff salaries,Salaries,TXN1100276,41319,,474514
+2024-09-02,Receipt INV-1206,Gokul Caterers,Customer receipt,TXN1100277,,23120,497634
+2024-09-04,Receipt INV-1209,Sunrise School Canteen,Customer receipt,TXN1100278,,10820,508454
+2024-09-05,Receipt INV-1211,Sunrise School Canteen,Customer receipt,TXN1100279,,10790,519244
+2024-09-05,Shop rent,Shop rent,Rent,TXN1100280,32270,,486974
+2024-09-07,Receipt INV-1222,Counter sales,Customer receipt,TXN1100281,,37200,524174
+2024-09-09,Receipt INV-1223,Counter sales,Customer receipt,TXN1100282,,32950,557124
+2024-09-09,Receipt INV-1224,Counter sales,Customer receipt,TXN1100283,,41560,598684
+2024-09-09,Receipt INV-1225,Counter sales,Customer receipt,TXN1100284,,40870,639554
+2024-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100285,295407,,344147
+2024-09-11,Receipt INV-1220,Rao Tea Stall,Customer receipt,TXN1100286,,50640,394787
+2024-09-12,Electricity,Electricity,Utilities,TXN1100287,9811,,384976
+2024-09-14,Receipt INV-1218,Gokul Caterers,Customer receipt,TXN1100288,,24480,409456
+2024-09-15,Receipt INV-1229,Counter sales,Customer receipt,TXN1100289,,42150,451606
+2024-09-16,Receipt INV-1219,Shanti Hostel,Customer receipt,TXN1100290,,19730,471336
+2024-09-16,Receipt INV-1230,Counter sales,Customer receipt,TXN1100291,,24090,495426
+2024-09-16,Receipt INV-1231,Counter sales,Customer receipt,TXN1100292,,28230,523656
+2024-09-16,Receipt INV-1232,Counter sales,Customer receipt,TXN1100293,,19990,543646
+2024-09-17,Receipt INV-1233,Counter sales,Customer receipt,TXN1100294,,29220,572866
+2024-09-18,Delivery and packing,Delivery and packing,Logistics,TXN1100295,7210,,565656
+2024-09-19,Receipt INV-1226,Gokul Caterers,Customer receipt,TXN1100296,,42330,607986
+2024-09-20,Receipt INV-1221,Sunrise School Canteen,Customer receipt,TXN1100297,,16540,624526
+2024-09-22,Receipt INV-1237,Counter sales,Customer receipt,TXN1100298,,30760,655286
+2024-09-23,Receipt INV-1214,Shanti Hostel,Customer receipt,TXN1100299,,30010,685296
+2024-09-24,Receipt INV-1239,Counter sales,Customer receipt,TXN1100300,,33610,718906
+2024-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100301,241696,,477210
+2024-09-25,Receipt INV-1227,Sunrise School Canteen,Customer receipt,TXN1100302,,8790,486000
+2024-09-26,Receipt INV-1234,Sunrise School Canteen,Customer receipt,TXN1100303,,9450,495450
+2024-09-28,Owner drawings and tax,Proprietor,Drawings,TXN1100304,61700,,433750
+2024-09-28,Receipt INV-1240,Counter sales,Customer receipt,TXN1100305,,37750,471500
+2024-09-29,Receipt INV-1236,Sunrise School Canteen,Customer receipt,TXN1100306,,14740,486240
+2024-10-01,Receipt INV-1241,Counter sales,Customer receipt,TXN1100307,,23810,510050
+2024-10-01,Staff salaries,Staff salaries,Salaries,TXN1100308,41831,,468219
+2024-10-05,Receipt INV-1238,Shanti Hostel,Customer receipt,TXN1100309,,24930,493149
+2024-10-05,Shop rent,Shop rent,Rent,TXN1100310,32384,,460765
+2024-10-06,Receipt INV-1228,Shanti Hostel,Customer receipt,TXN1100311,,34890,495655
+2024-10-08,Receipt INV-1242,Gokul Caterers,Customer receipt,TXN1100312,,24270,519925
+2024-10-08,Receipt INV-1248,Counter sales,Customer receipt,TXN1100313,,22210,542135
+2024-10-08,Receipt INV-1249,Counter sales,Customer receipt,TXN1100314,,28930,571065
+2024-10-09,Receipt INV-1250,Counter sales,Customer receipt,TXN1100315,,32390,603455
+2024-10-09,Receipt INV-1251,Counter sales,Customer receipt,TXN1100316,,40440,643895
+2024-10-09,Receipt INV-1252,Counter sales,Customer receipt,TXN1100317,,26400,670295
+2024-10-10,Material purchase,Bharat Supplies,Materials,TXN1100318,361845,,308450
+2024-10-10,Receipt INV-1253,Counter sales,Customer receipt,TXN1100319,,31460,339910
+2024-10-11,Receipt INV-1235,Gokul Caterers,Customer receipt,TXN1100320,,39020,378930
+2024-10-12,Electricity,Electricity,Utilities,TXN1100321,9792,,369138
+2024-10-12,Receipt INV-1243,Shanti Hostel,Customer receipt,TXN1100322,,88500,457638
+2024-10-12,Receipt INV-1254,Counter sales,Customer receipt,TXN1100323,,40150,497788
+2024-10-16,Receipt INV-1256,Counter sales,Customer receipt,TXN1100324,,32680,530468
+2024-10-17,Receipt INV-1257,Counter sales,Customer receipt,TXN1100325,,32520,562988
+2024-10-17,Receipt INV-1258,Counter sales,Customer receipt,TXN1100326,,27540,590528
+2024-10-18,Delivery and packing,Delivery and packing,Logistics,TXN1100327,7298,,583230
+2024-10-18,Receipt INV-1245,Sunrise School Canteen,Customer receipt,TXN1100328,,30960,614190
+2024-10-18,Receipt INV-1259,Counter sales,Customer receipt,TXN1100329,,27650,641840
+2024-10-19,Receipt INV-1247,Sunrise School Canteen,Customer receipt,TXN1100330,,33360,675200
+2024-10-20,Receipt INV-1246,Gokul Caterers,Customer receipt,TXN1100331,,31740,706940
+2024-10-20,Receipt INV-1260,Counter sales,Customer receipt,TXN1100332,,24350,731290
+2024-10-22,Receipt INV-1261,Counter sales,Customer receipt,TXN1100333,,37480,768770
+2024-10-22,Receipt INV-1262,Counter sales,Customer receipt,TXN1100334,,38670,807440
+2024-10-25,Material purchase,Bharat Supplies,Materials,TXN1100335,296055,,511385
+2024-10-26,Receipt INV-1244,Rao Tea Stall,Customer receipt,TXN1100336,,77250,588635
+2024-10-26,Receipt INV-1263,Counter sales,Customer receipt,TXN1100337,,26850,615485
+2024-10-28,Owner drawings and tax,Proprietor,Drawings,TXN1100338,73700,,541785
+2024-10-29,Receipt INV-1255,Gokul Caterers,Customer receipt,TXN1100339,,47730,589515
+2024-10-30,Receipt INV-1264,Counter sales,Customer receipt,TXN1100340,,39370,628885
+2024-11-01,Receipt INV-1265,Counter sales,Customer receipt,TXN1100341,,35910,664795
+2024-11-01,Staff salaries,Staff salaries,Salaries,TXN1100342,42754,,622041
+2024-11-05,Receipt INV-1272,Counter sales,Customer receipt,TXN1100343,,58680,680721
+2024-11-05,Shop rent,Shop rent,Rent,TXN1100344,32839,,647882
+2024-11-07,Receipt INV-1268,Rao Tea Stall,Customer receipt,TXN1100345,,49060,696942
+2024-11-08,Receipt INV-1275,Counter sales,Customer receipt,TXN1100346,,43930,740872
+2024-11-09,Receipt INV-1266,Gokul Caterers,Customer receipt,TXN1100347,,36790,777662
+2024-11-09,Receipt INV-1276,Counter sales,Customer receipt,TXN1100348,,52550,830212
+2024-11-09,Receipt INV-1277,Counter sales,Customer receipt,TXN1100349,,30400,860612
+2024-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100350,339197,,521415
+2024-11-11,Receipt INV-1279,Counter sales,Customer receipt,TXN1100351,,29060,550475
+2024-11-11,Receipt INV-1280,Counter sales,Customer receipt,TXN1100352,,57070,607545
+2024-11-12,Electricity,Electricity,Utilities,TXN1100353,9821,,597724
+2024-11-12,Receipt INV-1281,Counter sales,Customer receipt,TXN1100354,,33950,631674
+2024-11-14,Receipt INV-1269,Sunrise School Canteen,Customer receipt,TXN1100355,,18060,649734
+2024-11-15,Receipt INV-1270,Shanti Hostel,Customer receipt,TXN1100356,,27820,677554
+2024-11-17,Receipt INV-1278,Sunrise School Canteen,Customer receipt,TXN1100357,,14630,692184
+2024-11-18,Delivery and packing,Delivery and packing,Logistics,TXN1100358,7170,,685014
+2024-11-18,Receipt INV-1274,Shanti Hostel,Customer receipt,TXN1100359,,29370,714384
+2024-11-18,Receipt INV-1284,Counter sales,Customer receipt,TXN1100360,,36400,750784
+2024-11-20,Receipt INV-1271,Shanti Hostel,Customer receipt,TXN1100361,,30820,781604
+2024-11-22,Receipt INV-1286,Counter sales,Customer receipt,TXN1100362,,44610,826214
+2024-11-23,Receipt INV-1282,Sunrise School Canteen,Customer receipt,TXN1100363,,19590,845804
+2024-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100364,277525,,568279
+2024-11-25,Receipt INV-1287,Counter sales,Customer receipt,TXN1100365,,30290,598569
+2024-11-26,Receipt INV-1267,Shanti Hostel,Customer receipt,TXN1100366,,32310,630879
+2024-11-27,Receipt INV-1285,Gokul Caterers,Customer receipt,TXN1100367,,18250,649129
+2024-11-28,Owner drawings and tax,Proprietor,Drawings,TXN1100368,70000,,579129
+2024-11-28,Receipt INV-1273,Gokul Caterers,Customer receipt,TXN1100369,,27040,606169
+2024-11-29,Receipt INV-1288,Counter sales,Customer receipt,TXN1100370,,46620,652789
+2024-11-30,Receipt INV-1283,Gokul Caterers,Customer receipt,TXN1100371,,20650,673439
+2024-12-01,Staff salaries,Staff salaries,Salaries,TXN1100372,42754,,630685
+2024-12-02,Receipt INV-1289,Counter sales,Customer receipt,TXN1100373,,34870,665555
+2024-12-05,Shop rent,Shop rent,Rent,TXN1100374,32625,,632930
+2024-12-07,Receipt INV-1294,Counter sales,Customer receipt,TXN1100375,,25780,658710
+2024-12-08,Receipt INV-1292,Rao Tea Stall,Customer receipt,TXN1100376,,15490,674200
+2024-12-09,Receipt INV-1295,Counter sales,Customer receipt,TXN1100377,,28020,702220
+2024-12-10,Material purchase,Bharat Supplies,Materials,TXN1100378,320629,,381591
+2024-12-10,Receipt INV-1296,Counter sales,Customer receipt,TXN1100379,,34500,416091
+2024-12-11,Receipt INV-1297,Counter sales,Customer receipt,TXN1100380,,27660,443751
+2024-12-11,Receipt INV-1298,Counter sales,Customer receipt,TXN1100381,,40500,484251
+2024-12-11,Receipt INV-1299,Counter sales,Customer receipt,TXN1100382,,39450,523701
+2024-12-12,Electricity,Electricity,Utilities,TXN1100383,9860,,513841
+2024-12-13,Receipt INV-1300,Counter sales,Customer receipt,TXN1100384,,20530,534371
+2024-12-15,Receipt INV-1291,Shanti Hostel,Customer receipt,TXN1100385,,27390,561761
+2024-12-15,Receipt INV-1301,Counter sales,Customer receipt,TXN1100386,,35070,596831
+2024-12-18,Delivery and packing,Delivery and packing,Logistics,TXN1100387,7203,,589628
+2024-12-18,Receipt INV-1304,Counter sales,Customer receipt,TXN1100388,,28670,618298
+2024-12-19,Receipt INV-1305,Counter sales,Customer receipt,TXN1100389,,37380,655678
+2024-12-20,Receipt INV-1306,Counter sales,Customer receipt,TXN1100390,,29480,685158
+2024-12-24,Receipt INV-1290,Gokul Caterers,Customer receipt,TXN1100391,,108690,793848
+2024-12-24,Receipt INV-1302,Sunrise School Canteen,Customer receipt,TXN1100392,,19160,813008
+2024-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100393,262332,,550676
+2024-12-27,Receipt INV-1293,Sunrise School Canteen,Customer receipt,TXN1100394,,17530,568206
+2024-12-28,Owner drawings and tax,Proprietor,Drawings,TXN1100395,62100,,506106
+2024-12-28,Receipt INV-1310,Counter sales,Customer receipt,TXN1100396,,39340,545446
+2024-12-31,Receipt INV-1312,Counter sales,Customer receipt,TXN1100397,,28310,573756
+2025-01-01,Receipt INV-1313,Counter sales,Customer receipt,TXN1100398,,34510,608266
+2025-01-01,Staff salaries,Staff salaries,Salaries,TXN1100399,42641,,565625
+2025-01-04,Receipt INV-1316,Rao Tea Stall,Customer receipt,TXN1100400,,38240,603865
+2025-01-05,Receipt INV-1309,Shanti Hostel,Customer receipt,TXN1100401,,13070,616935
+2025-01-05,Shop rent,Shop rent,Rent,TXN1100402,33007,,583928
+2025-01-07,Receipt INV-1303,Shanti Hostel,Customer receipt,TXN1100403,,19560,603488
+2025-01-09,Receipt INV-1314,Gokul Caterers,Customer receipt,TXN1100404,,26220,629708
+2025-01-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100405,285740,,343968
+2025-01-11,Receipt INV-1311,Rao Tea Stall,Customer receipt,TXN1100406,,24590,368558
+2025-01-11,Receipt INV-1317,Sunrise School Canteen,Customer receipt,TXN1100407,,15640,384198
+2025-01-12,Electricity,Electricity,Utilities,TXN1100408,9729,,374469
+2025-01-12,Receipt INV-1307,Sunrise School Canteen,Customer receipt,TXN1100409,,14430,388899
+2025-01-12,Receipt INV-1320,Counter sales,Customer receipt,TXN1100410,,27570,416469
+2025-01-12,Receipt INV-1322,Counter sales,Customer receipt,TXN1100411,,32930,449399
+2025-01-14,Receipt INV-1308,Shanti Hostel,Customer receipt,TXN1100412,,21290,470689
+2025-01-15,Receipt INV-1323,Counter sales,Customer receipt,TXN1100413,,34760,505449
+2025-01-16,Receipt INV-1315,Shanti Hostel,Customer receipt,TXN1100414,,28270,533719
+2025-01-18,Delivery and packing,Delivery and packing,Logistics,TXN1100415,7298,,526421
+2025-01-18,Receipt INV-1318,Gokul Caterers,Customer receipt,TXN1100416,,26080,552501
+2025-01-18,Receipt INV-1324,Counter sales,Customer receipt,TXN1100417,,25120,577621
+2025-01-19,Receipt INV-1319,Sunrise School Canteen,Customer receipt,TXN1100418,,18670,596291
+2025-01-19,Receipt INV-1325,Counter sales,Customer receipt,TXN1100419,,34840,631131
+2025-01-22,Receipt INV-1326,Counter sales,Customer receipt,TXN1100420,,18820,649951
+2025-01-23,Receipt INV-1329,Counter sales,Customer receipt,TXN1100421,,27760,677711
+2025-01-24,Receipt INV-1330,Counter sales,Customer receipt,TXN1100422,,33150,710861
+2025-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100423,233788,,477073
+2025-01-25,Receipt INV-1321,Shanti Hostel,Customer receipt,TXN1100424,,24950,502023
+2025-01-26,Receipt INV-1331,Counter sales,Customer receipt,TXN1100425,,39890,541913
+2025-01-27,Receipt INV-1332,Counter sales,Customer receipt,TXN1100426,,28090,570003
+2025-01-28,Owner drawings and tax,Proprietor,Drawings,TXN1100427,57500,,512503
+2025-01-28,Receipt INV-1333,Counter sales,Customer receipt,TXN1100428,,25380,537883
+2025-01-29,Receipt INV-1334,Counter sales,Customer receipt,TXN1100429,,21030,558913
+2025-01-29,Receipt INV-1335,Counter sales,Customer receipt,TXN1100430,,40230,599143
+2025-01-30,Receipt INV-1328,Shanti Hostel,Customer receipt,TXN1100431,,17620,616763
+2025-02-01,Receipt INV-1337,Counter sales,Customer receipt,TXN1100432,,31170,647933
+2025-02-01,Staff salaries,Staff salaries,Salaries,TXN1100433,42654,,605279
+2025-02-02,Receipt INV-1327,Gokul Caterers,Customer receipt,TXN1100434,,36560,641839
+2025-02-05,Shop rent,Shop rent,Rent,TXN1100435,33746,,608093
+2025-02-07,Receipt INV-1336,Sunrise School Canteen,Customer receipt,TXN1100436,,20410,628503
+2025-02-08,Receipt INV-1342,Counter sales,Customer receipt,TXN1100437,,36710,665213
+2025-02-09,Receipt INV-1339,Shanti Hostel,Customer receipt,TXN1100438,,35150,700363
+2025-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100439,272832,,427531
+2025-02-11,Receipt INV-1343,Counter sales,Customer receipt,TXN1100440,,25410,452941
+2025-02-12,Electricity,Electricity,Utilities,TXN1100441,10007,,442934
+2025-02-12,Receipt INV-1344,Counter sales,Customer receipt,TXN1100442,,23290,466224
+2025-02-12,Receipt INV-1348,Counter sales,Customer receipt,TXN1100443,,26180,492404
+2025-02-16,Receipt INV-1338,Gokul Caterers,Customer receipt,TXN1100444,,39560,531964
+2025-02-16,Receipt INV-1350,Counter sales,Customer receipt,TXN1100445,,24610,556574
+2025-02-16,Receipt INV-1351,Counter sales,Customer receipt,TXN1100446,,26210,582784
+2025-02-17,Receipt INV-1353,Counter sales,Customer receipt,TXN1100447,,17750,600534
+2025-02-18,Delivery and packing,Delivery and packing,Logistics,TXN1100448,7264,,593270
+2025-02-19,Receipt INV-1341,Sunrise School Canteen,Customer receipt,TXN1100449,,22680,615950
+2025-02-19,Receipt INV-1354,Counter sales,Customer receipt,TXN1100450,,35200,651150
+2025-02-19,Receipt INV-1355,Counter sales,Customer receipt,TXN1100451,,18020,669170
+2025-02-23,Receipt INV-1346,Shanti Hostel,Customer receipt,TXN1100452,,20890,690060
+2025-02-23,Receipt INV-1357,Counter sales,Customer receipt,TXN1100453,,28800,718860
+2025-02-23,Receipt INV-1358,Counter sales,Customer receipt,TXN1100454,,25520,744380
+2025-02-24,Receipt INV-1340,Rao Tea Stall,Customer receipt,TXN1100455,,23890,768270
+2025-02-24,Receipt INV-1359,Counter sales,Customer receipt,TXN1100456,,21590,789860
+2025-02-24,Receipt INV-1360,Counter sales,Customer receipt,TXN1100457,,18850,808710
+2025-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100458,223227,,585483
+2025-02-25,Receipt INV-1347,Sunrise School Canteen,Customer receipt,TXN1100459,,20270,605753
+2025-02-27,Receipt INV-1352,Gokul Caterers,Customer receipt,TXN1100460,,29030,634783
+2025-02-28,Owner drawings and tax,Proprietor,Drawings,TXN1100461,54000,,580783
+2025-03-01,Receipt INV-1349,Rao Tea Stall,Customer receipt,TXN1100462,,22240,603023
+2025-03-01,Staff salaries,Staff salaries,Salaries,TXN1100463,43286,,559737
+2025-03-02,Receipt INV-1361,Counter sales,Customer receipt,TXN1100464,,27830,587567
+2025-03-05,Shop rent,Shop rent,Rent,TXN1100465,33529,,554038
+2025-03-06,Receipt INV-1345,Shanti Hostel,Customer receipt,TXN1100466,,30860,584898
+2025-03-07,Receipt INV-1356,Gokul Caterers,Customer receipt,TXN1100467,,30890,615788
+2025-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100468,295800,,319988
+2025-03-10,Receipt INV-1364,Rao Tea Stall,Customer receipt,TXN1100469,,45160,365148
+2025-03-10,Receipt INV-1366,Counter sales,Customer receipt,TXN1100470,,18840,383988
+2025-03-11,Receipt INV-1368,Counter sales,Customer receipt,TXN1100471,,17190,401178
+2025-03-12,Electricity,Electricity,Utilities,TXN1100472,9950,,391228
+2025-03-12,Receipt INV-1369,Counter sales,Customer receipt,TXN1100473,,17670,408898
+2025-03-12,Receipt INV-1370,Counter sales,Customer receipt,TXN1100474,,25870,434768
+2025-03-15,Receipt INV-1363,Shanti Hostel,Customer receipt,TXN1100475,,83920,518688
+2025-03-15,Receipt INV-1371,Counter sales,Customer receipt,TXN1100476,,23160,541848
+2025-03-16,Receipt INV-1362,Gokul Caterers,Customer receipt,TXN1100477,,27120,568968
+2025-03-16,Receipt INV-1365,Sunrise School Canteen,Customer receipt,TXN1100478,,63520,632488
+2025-03-16,Receipt INV-1372,Counter sales,Customer receipt,TXN1100479,,17600,650088
+2025-03-16,Receipt INV-1373,Counter sales,Customer receipt,TXN1100480,,14230,664318
+2025-03-17,Receipt INV-1374,Counter sales,Customer receipt,TXN1100481,,27520,691838
+2025-03-18,Delivery and packing,Delivery and packing,Logistics,TXN1100482,7369,,684469
+2025-03-18,Receipt INV-1375,Counter sales,Customer receipt,TXN1100483,,19710,704179
+2025-03-20,Receipt INV-1377,Counter sales,Customer receipt,TXN1100484,,20670,724849
+2025-03-21,Receipt INV-1367,Gokul Caterers,Customer receipt,TXN1100485,,35420,760269
+2025-03-22,Receipt INV-1378,Counter sales,Customer receipt,TXN1100486,,23900,784169
+2025-03-23,Receipt INV-1379,Counter sales,Customer receipt,TXN1100487,,22890,807059
+2025-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100488,242019,,565040
+2025-03-25,Receipt INV-1380,Counter sales,Customer receipt,TXN1100489,,30160,595200
+2025-03-25,Receipt INV-1381,Counter sales,Customer receipt,TXN1100490,,29010,624210
+2025-03-26,Receipt INV-1382,Counter sales,Customer receipt,TXN1100491,,21070,645280
+2025-03-28,Owner drawings and tax,Proprietor,Drawings,TXN1100492,58400,,586880
+2025-03-28,Receipt INV-1383,Counter sales,Customer receipt,TXN1100493,,21620,608500
+2025-03-30,Receipt INV-1376,Gokul Caterers,Customer receipt,TXN1100494,,35880,644380
+2025-03-31,Receipt INV-1384,Counter sales,Customer receipt,TXN1100495,,17150,661530
+2025-04-01,Receipt INV-1385,Counter sales,Customer receipt,TXN1100496,,21210,682740
+2025-04-01,Staff salaries,Staff salaries,Salaries,TXN1100497,42230,,640510
+2025-04-05,Receipt INV-1388,Rao Tea Stall,Customer receipt,TXN1100498,,45190,685700
+2025-04-05,Receipt INV-1391,Counter sales,Customer receipt,TXN1100499,,29270,714970
+2025-04-05,Shop rent,Shop rent,Rent,TXN1100500,33493,,681477
+2025-04-06,Receipt INV-1393,Counter sales,Customer receipt,TXN1100501,,29360,710837
+2025-04-06,Receipt INV-1394,Counter sales,Customer receipt,TXN1100502,,19810,730647
+2025-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100503,298950,,431697
+2025-04-11,Receipt INV-1390,Shanti Hostel,Customer receipt,TXN1100504,,25840,457537
+2025-04-11,Receipt INV-1397,Counter sales,Customer receipt,TXN1100505,,32510,490047
+2025-04-12,Electricity,Electricity,Utilities,TXN1100506,9989,,480058
+2025-04-14,Receipt INV-1398,Counter sales,Customer receipt,TXN1100507,,37810,517868
+2025-04-16,Receipt INV-1386,Gokul Caterers,Customer receipt,TXN1100508,,35470,553338
+2025-04-16,Receipt INV-1389,Sunrise School Canteen,Customer receipt,TXN1100509,,10100,563438
+2025-04-17,Receipt INV-1399,Counter sales,Customer receipt,TXN1100510,,38640,602078
+2025-04-17,Receipt INV-1400,Counter sales,Customer receipt,TXN1100511,,38050,640128
+2025-04-18,Delivery and packing,Delivery and packing,Logistics,TXN1100512,7237,,632891
+2025-04-18,Receipt INV-1392,Gokul Caterers,Customer receipt,TXN1100513,,41990,674881
+2025-04-18,Receipt INV-1395,Sunrise School Canteen,Customer receipt,TXN1100514,,12800,687681
+2025-04-20,Receipt INV-1396,Sunrise School Canteen,Customer receipt,TXN1100515,,13230,700911
+2025-04-20,Receipt INV-1401,Counter sales,Customer receipt,TXN1100516,,37500,738411
+2025-04-20,Receipt INV-1402,Counter sales,Customer receipt,TXN1100517,,36010,774421
+2025-04-23,Receipt INV-1403,Counter sales,Customer receipt,TXN1100518,,37720,812141
+2025-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100519,244595,,567546
+2025-04-27,Receipt INV-1387,Shanti Hostel,Customer receipt,TXN1100520,,24390,591936
+2025-04-28,Owner drawings and tax,Proprietor,Drawings,TXN1100521,59900,,532036
+2025-04-28,Receipt INV-1406,Counter sales,Customer receipt,TXN1100522,,30010,562046
+2025-04-30,Receipt INV-1407,Counter sales,Customer receipt,TXN1100523,,32140,594186
+2025-04-30,Receipt INV-1408,Counter sales,Customer receipt,TXN1100524,,30510,624696
+2025-05-01,Receipt INV-1409,Counter sales,Customer receipt,TXN1100525,,58490,683186
+2025-05-01,Staff salaries,Staff salaries,Salaries,TXN1100526,43043,,640143
+2025-05-05,Shop rent,Shop rent,Rent,TXN1100527,33376,,606767
+2025-05-08,Receipt INV-1416,Rao Tea Stall,Customer receipt,TXN1100528,,22820,629587
+2025-05-09,Receipt INV-1405,Shanti Hostel,Customer receipt,TXN1100529,,25900,655487
+2025-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100530,306871,,348616
+2025-05-11,Receipt INV-1404,Gokul Caterers,Customer receipt,TXN1100531,,18770,367386
+2025-05-12,Electricity,Electricity,Utilities,TXN1100532,9830,,357556
+2025-05-12,Receipt INV-1413,Sunrise School Canteen,Customer receipt,TXN1100533,,6530,364086
+2025-05-13,Receipt INV-1419,Counter sales,Customer receipt,TXN1100534,,34530,398616
+2025-05-15,Receipt INV-1421,Counter sales,Customer receipt,TXN1100535,,31430,430046
+2025-05-15,Receipt INV-1422,Counter sales,Customer receipt,TXN1100536,,68540,498586
+2025-05-16,Receipt INV-1414,Gokul Caterers,Customer receipt,TXN1100537,,19470,518056
+2025-05-16,Receipt INV-1423,Counter sales,Customer receipt,TXN1100538,,70750,588806
+2025-05-16,Receipt INV-1424,Counter sales,Customer receipt,TXN1100539,,69060,657866
+2025-05-18,Delivery and packing,Delivery and packing,Logistics,TXN1100540,7454,,650412
+2025-05-18,Receipt INV-1410,Gokul Caterers,Customer receipt,TXN1100541,,13370,663782
+2025-05-19,Receipt INV-1426,Counter sales,Customer receipt,TXN1100542,,38380,702162
+2025-05-20,Receipt INV-1417,Sunrise School Canteen,Customer receipt,TXN1100543,,9910,712072
+2025-05-22,Receipt INV-1412,Rao Tea Stall,Customer receipt,TXN1100544,,25500,737572
+2025-05-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100545,251076,,486496
+2025-05-25,Receipt INV-1418,Sunrise School Canteen,Customer receipt,TXN1100546,,6450,492946
+2025-05-26,Receipt INV-1420,Sunrise School Canteen,Customer receipt,TXN1100547,,8950,501896
+2025-05-28,Owner drawings and tax,Proprietor,Drawings,TXN1100548,60600,,441296
+2025-05-28,Receipt INV-1411,Shanti Hostel,Customer receipt,TXN1100549,,23430,464726
+2025-05-28,Receipt INV-1431,Counter sales,Customer receipt,TXN1100550,,67380,532106
+2025-05-30,Receipt INV-1415,Sunrise School Canteen,Customer receipt,TXN1100551,,9990,542096
+2025-05-31,Receipt INV-1428,Shanti Hostel,Customer receipt,TXN1100552,,30360,572456
+2025-06-01,Receipt INV-1433,Counter sales,Customer receipt,TXN1100553,,41320,613776
+2025-06-01,Staff salaries,Staff salaries,Salaries,TXN1100554,42843,,570933
+2025-06-02,Receipt INV-1429,Gokul Caterers,Customer receipt,TXN1100555,,13090,584023
+2025-06-02,Receipt INV-1430,Gokul Caterers,Customer receipt,TXN1100556,,18880,602903
+2025-06-05,Receipt INV-1438,Counter sales,Customer receipt,TXN1100557,,53490,656393
+2025-06-05,Shop rent,Shop rent,Rent,TXN1100558,33359,,623034
+2025-06-08,Receipt INV-1425,Shanti Hostel,Customer receipt,TXN1100559,,31210,654244
+2025-06-08,Receipt INV-1427,Gokul Caterers,Customer receipt,TXN1100560,,26260,680504
+2025-06-09,Receipt INV-1434,Gokul Caterers,Customer receipt,TXN1100561,,22690,703194
+2025-06-09,Receipt INV-1440,Counter sales,Customer receipt,TXN1100562,,57540,760734
+2025-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100563,285004,,475730
+2025-06-10,Receipt INV-1442,Counter sales,Customer receipt,TXN1100564,,63030,538760
+2025-06-11,Receipt INV-1443,Counter sales,Customer receipt,TXN1100565,,59170,597930
+2025-06-12,Electricity,Electricity,Utilities,TXN1100566,10189,,587741
+2025-06-12,Receipt INV-1437,Sunrise School Canteen,Customer receipt,TXN1100567,,21030,608771
+2025-06-15,Receipt INV-1432,Sunrise School Canteen,Customer receipt,TXN1100568,,8600,617371
+2025-06-16,Receipt INV-1439,Sunrise School Canteen,Customer receipt,TXN1100569,,10610,627981
+2025-06-17,Receipt INV-1445,Rao Tea Stall,Customer receipt,TXN1100570,,14760,642741
+2025-06-17,Receipt INV-1448,Counter sales,Customer receipt,TXN1100571,,54120,696861
+2025-06-18,Delivery and packing,Delivery and packing,Logistics,TXN1100572,7403,,689458
+2025-06-20,Receipt INV-1444,Shanti Hostel,Customer receipt,TXN1100573,,15950,705408
+2025-06-21,Receipt INV-1449,Counter sales,Customer receipt,TXN1100574,,48390,753798
+2025-06-22,Receipt INV-1447,Shanti Hostel,Customer receipt,TXN1100575,,17590,771388
+2025-06-23,Receipt INV-1446,Shanti Hostel,Customer receipt,TXN1100576,,13710,785098
+2025-06-23,Receipt INV-1451,Counter sales,Customer receipt,TXN1100577,,42990,828088
+2025-06-24,Receipt INV-1435,Shanti Hostel,Customer receipt,TXN1100578,,15010,843098
+2025-06-24,Receipt INV-1436,Rao Tea Stall,Customer receipt,TXN1100579,,13710,856808
+2025-06-25,Material purchase,Bharat Supplies,Materials,TXN1100580,233185,,623623
+2025-06-28,Owner drawings and tax,Proprietor,Drawings,TXN1100581,57700,,565923
+2025-06-28,Receipt INV-1450,Rao Tea Stall,Customer receipt,TXN1100582,,10310,576233
+2025-06-28,Receipt INV-1453,Rao Tea Stall,Customer receipt,TXN1100583,,8280,584513
+2025-07-01,Receipt INV-1457,Counter sales,Customer receipt,TXN1100584,,25420,609933
+2025-07-01,Staff salaries,Staff salaries,Salaries,TXN1100585,43073,,566860
+2025-07-04,Receipt INV-1441,Shanti Hostel,Customer receipt,TXN1100586,,8400,575260
+2025-07-05,Receipt INV-1454,Gokul Caterers,Customer receipt,TXN1100587,,37470,612730
+2025-07-05,Shop rent,Shop rent,Rent,TXN1100588,33398,,579332
+2025-07-09,Receipt INV-1456,Sunrise School Canteen,Customer receipt,TXN1100589,,17010,596342
+2025-07-10,Material purchase,Bharat Supplies,Materials,TXN1100590,292921,,303421
+2025-07-11,Receipt INV-1460,Rao Tea Stall,Customer receipt,TXN1100591,,8040,311461
+2025-07-12,Electricity,Electricity,Utilities,TXN1100592,10206,,301255
+2025-07-13,Receipt INV-1465,Counter sales,Customer receipt,TXN1100593,,46930,348185
+2025-07-13,Receipt INV-1466,Counter sales,Customer receipt,TXN1100594,,41230,389415
+2025-07-13,Receipt INV-1467,Counter sales,Customer receipt,TXN1100595,,50960,440375
+2025-07-15,Receipt INV-1455,Gokul Caterers,Customer receipt,TXN1100596,,23730,464105
+2025-07-17,Receipt INV-1452,Shanti Hostel,Customer receipt,TXN1100597,,8030,472135
+2025-07-17,Receipt INV-1459,Shanti Hostel,Customer receipt,TXN1100598,,18040,490175
+2025-07-18,Delivery and packing,Delivery and packing,Logistics,TXN1100599,7538,,482637
+2025-07-18,Receipt INV-1461,Sunrise School Canteen,Customer receipt,TXN1100600,,28470,511107
+2025-07-18,Receipt INV-1463,Shanti Hostel,Customer receipt,TXN1100601,,17090,528197
+2025-07-19,Receipt INV-1470,Counter sales,Customer receipt,TXN1100602,,27110,555307
+2025-07-22,Receipt INV-1468,Shanti Hostel,Customer receipt,TXN1100603,,22090,577397
+2025-07-23,Receipt INV-1462,Shanti Hostel,Customer receipt,TXN1100604,,18080,595477
+2025-07-23,Receipt INV-1473,Counter sales,Customer receipt,TXN1100605,,44500,639977
+2025-07-24,Receipt INV-1475,Counter sales,Customer receipt,TXN1100606,,57400,697377
+2025-07-25,Material purchase,Bharat Supplies,Materials,TXN1100607,239662,,457715
+2025-07-25,Receipt INV-1458,Gokul Caterers,Customer receipt,TXN1100608,,41470,499185
+2025-07-26,Receipt INV-1471,Sunrise School Canteen,Customer receipt,TXN1100609,,18730,517915
+2025-07-27,Receipt INV-1472,Rao Tea Stall,Customer receipt,TXN1100610,,9380,527295
+2025-07-27,Receipt INV-1477,Counter sales,Customer receipt,TXN1100611,,31640,558935
+2025-07-28,Owner drawings and tax,Proprietor,Drawings,TXN1100612,58400,,500535
+2025-07-28,Receipt INV-1478,Counter sales,Customer receipt,TXN1100613,,34460,534995
+2025-07-31,Receipt INV-1480,Counter sales,Customer receipt,TXN1100614,,27450,562445
+2025-08-01,Receipt INV-1464,Rao Tea Stall,Customer receipt,TXN1100615,,13510,575955
+2025-08-01,Receipt INV-1481,Counter sales,Customer receipt,TXN1100616,,31010,606965
+2025-08-01,Staff salaries,Staff salaries,Salaries,TXN1100617,44296,,562669
+2025-08-02,Receipt INV-1484,Rao Tea Stall,Customer receipt,TXN1100618,,16030,578699
+2025-08-05,Receipt INV-1469,Gokul Caterers,Customer receipt,TXN1100619,,41820,620519
+2025-08-05,Shop rent,Shop rent,Rent,TXN1100620,34061,,586458
+2025-08-06,Receipt INV-1486,Counter sales,Customer receipt,TXN1100621,,50410,636868
+2025-08-07,Receipt INV-1474,Shanti Hostel,Customer receipt,TXN1100622,,17720,654588
+2025-08-07,Receipt INV-1476,Rao Tea Stall,Customer receipt,TXN1100623,,11550,666138
+2025-08-08,Receipt INV-1489,Counter sales,Customer receipt,TXN1100624,,26780,692918
+2025-08-08,Receipt INV-1491,Rao Tea Stall,Customer receipt,TXN1100625,,12230,705148
+2025-08-09,Receipt INV-1483,Shanti Hostel,Customer receipt,TXN1100626,,30300,735448
+2025-08-09,Receipt INV-1492,Counter sales,Customer receipt,TXN1100627,,54960,790408
+2025-08-09,Receipt INV-1493,Counter sales,Customer receipt,TXN1100628,,42770,833178
+2025-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100629,315145,,518033
+2025-08-10,Receipt INV-1494,Counter sales,Customer receipt,TXN1100630,,51080,569113
+2025-08-10,Receipt INV-1496,Counter sales,Customer receipt,TXN1100631,,26990,596103
+2025-08-10,Receipt INV-1497,Counter sales,Customer receipt,TXN1100632,,24420,620523
+2025-08-12,Electricity,Electricity,Utilities,TXN1100633,10061,,610462
+2025-08-12,Receipt INV-1482,Gokul Caterers,Customer receipt,TXN1100634,,32570,643032
+2025-08-12,Receipt INV-1498,Counter sales,Customer receipt,TXN1100635,,45840,688872
+2025-08-12,Receipt INV-1499,Counter sales,Customer receipt,TXN1100636,,29350,718222
+2025-08-14,Receipt INV-1501,Counter sales,Customer receipt,TXN1100637,,44890,763112
+2025-08-15,Receipt INV-1485,Sunrise School Canteen,Customer receipt,TXN1100638,,18020,781132
+2025-08-15,Receipt INV-1500,Rao Tea Stall,Customer receipt,TXN1100639,,11340,792472
+2025-08-18,Delivery and packing,Delivery and packing,Logistics,TXN1100640,7510,,784962
+2025-08-18,Receipt INV-1479,Gokul Caterers,Customer receipt,TXN1100641,,34530,819492
+2025-08-18,Receipt INV-1487,Gokul Caterers,Customer receipt,TXN1100642,,28680,848172
+2025-08-22,Receipt INV-1495,Sunrise School Canteen,Customer receipt,TXN1100643,,18020,866192
+2025-08-25,Material purchase,Bharat Supplies,Materials,TXN1100644,257846,,608346
+2025-08-27,Receipt INV-1488,Shanti Hostel,Customer receipt,TXN1100645,,50680,659026
+2025-08-27,Receipt INV-1490,Gokul Caterers,Customer receipt,TXN1100646,,17610,676636
+2025-08-28,Owner drawings and tax,Proprietor,Drawings,TXN1100647,63500,,613136
+2025-08-30,Receipt INV-1504,Counter sales,Customer receipt,TXN1100648,,38570,651706
+2025-09-01,Receipt INV-1505,Counter sales,Customer receipt,TXN1100649,,36960,688666
+2025-09-01,Staff salaries,Staff salaries,Salaries,TXN1100650,43326,,645340
+2025-09-05,Receipt INV-1510,Counter sales,Customer receipt,TXN1100651,,26320,671660
+2025-09-05,Shop rent,Shop rent,Rent,TXN1100652,33404,,638256
+2025-09-06,Receipt INV-1503,Rao Tea Stall,Customer receipt,TXN1100653,,11890,650146
+2025-09-06,Receipt INV-1511,Counter sales,Customer receipt,TXN1100654,,35040,685186
+2025-09-07,Receipt INV-1512,Counter sales,Customer receipt,TXN1100655,,48360,733546
+2025-09-09,Receipt INV-1502,Gokul Caterers,Customer receipt,TXN1100656,,32060,765606
+2025-09-09,Receipt INV-1513,Counter sales,Customer receipt,TXN1100657,,27860,793466
+2025-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100658,322731,,470735
+2025-09-11,Receipt INV-1508,Rao Tea Stall,Customer receipt,TXN1100659,,42780,513515
+2025-09-12,Electricity,Electricity,Utilities,TXN1100660,10314,,503201
+2025-09-12,Receipt INV-1515,Counter sales,Customer receipt,TXN1100661,,46930,550131
+2025-09-12,Receipt INV-1516,Counter sales,Customer receipt,TXN1100662,,40090,590221
+2025-09-13,Receipt INV-1517,Counter sales,Customer receipt,TXN1100663,,22960,613181
+2025-09-14,Receipt INV-1506,Gokul Caterers,Customer receipt,TXN1100664,,24180,637361
+2025-09-16,Receipt INV-1509,Sunrise School Canteen,Customer receipt,TXN1100665,,31270,668631
+2025-09-17,Receipt INV-1507,Shanti Hostel,Customer receipt,TXN1100666,,28790,697421
+2025-09-17,Receipt INV-1521,Counter sales,Customer receipt,TXN1100667,,44880,742301
+2025-09-18,Delivery and packing,Delivery and packing,Logistics,TXN1100668,7314,,734987
+2025-09-18,Receipt INV-1522,Counter sales,Customer receipt,TXN1100669,,40820,775807
+2025-09-19,Receipt INV-1523,Counter sales,Customer receipt,TXN1100670,,48680,824487
+2025-09-19,Receipt INV-1524,Counter sales,Customer receipt,TXN1100671,,39960,864447
+2025-09-20,Receipt INV-1525,Counter sales,Customer receipt,TXN1100672,,38780,903227
+2025-09-25,Material purchase,Bharat Supplies,Materials,TXN1100673,264052,,639175
+2025-09-28,Owner drawings and tax,Proprietor,Drawings,TXN1100674,66500,,572675
+2025-09-30,Receipt INV-1527,Gokul Caterers,Customer receipt,TXN1100675,,31320,603995
+2025-10-01,Receipt INV-1520,Shanti Hostel,Customer receipt,TXN1100676,,19020,623015
+2025-10-01,Staff salaries,Staff salaries,Salaries,TXN1100677,44410,,578605
+2025-10-04,Receipt INV-1514,Gokul Caterers,Customer receipt,TXN1100678,,21960,600565
+2025-10-04,Receipt INV-1526,Shanti Hostel,Customer receipt,TXN1100679,,20730,621295
+2025-10-05,Receipt INV-1518,Gokul Caterers,Customer receipt,TXN1100680,,19990,641285
+2025-10-05,Receipt INV-1519,Shanti Hostel,Customer receipt,TXN1100681,,18060,659345
+2025-10-05,Shop rent,Shop rent,Rent,TXN1100682,34100,,625245
+2025-10-06,Receipt INV-1529,Counter sales,Customer receipt,TXN1100683,,43550,668795
+2025-10-07,Receipt INV-1528,Sunrise School Canteen,Customer receipt,TXN1100684,,26540,695335
+2025-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100685,391794,,303541
+2025-10-11,Receipt INV-1534,Counter sales,Customer receipt,TXN1100686,,37430,340971
+2025-10-12,Electricity,Electricity,Utilities,TXN1100687,10140,,330831
+2025-10-13,Receipt INV-1532,Rao Tea Stall,Customer receipt,TXN1100688,,23780,354611
+2025-10-13,Receipt INV-1535,Counter sales,Customer receipt,TXN1100689,,52140,406751
+2025-10-14,Receipt INV-1537,Counter sales,Customer receipt,TXN1100690,,28690,435441
+2025-10-15,Receipt INV-1538,Counter sales,Customer receipt,TXN1100691,,34460,469901
+2025-10-15,Receipt INV-1539,Counter sales,Customer receipt,TXN1100692,,46190,516091
+2025-10-16,Receipt INV-1540,Counter sales,Customer receipt,TXN1100693,,49850,565941
+2025-10-17,Receipt INV-1536,Rao Tea Stall,Customer receipt,TXN1100694,,22480,588421
+2025-10-18,Delivery and packing,Delivery and packing,Logistics,TXN1100695,7599,,580822
+2025-10-20,Receipt INV-1530,Gokul Caterers,Customer receipt,TXN1100696,,37060,617882
+2025-10-22,Receipt INV-1543,Counter sales,Customer receipt,TXN1100697,,41570,659452
+2025-10-23,Receipt INV-1531,Shanti Hostel,Customer receipt,TXN1100698,,45820,705272
+2025-10-23,Receipt INV-1544,Counter sales,Customer receipt,TXN1100699,,49930,755202
+2025-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100700,320559,,434643
+2025-10-26,Receipt INV-1533,Sunrise School Canteen,Customer receipt,TXN1100701,,63550,498193
+2025-10-26,Receipt INV-1548,Counter sales,Customer receipt,TXN1100702,,50650,548843
+2025-10-26,Receipt INV-1549,Counter sales,Customer receipt,TXN1100703,,51170,600013
+2025-10-28,Owner drawings and tax,Proprietor,Drawings,TXN1100704,80100,,519913
+2025-10-28,Receipt INV-1547,Rao Tea Stall,Customer receipt,TXN1100705,,20050,539963
+2025-10-28,Receipt INV-1550,Counter sales,Customer receipt,TXN1100706,,44830,584793
+2025-10-29,Receipt INV-1542,Rao Tea Stall,Customer receipt,TXN1100707,,14120,598913
+2025-10-30,Receipt INV-1551,Counter sales,Customer receipt,TXN1100708,,46230,645143
+2025-10-31,Receipt INV-1541,Gokul Caterers,Customer receipt,TXN1100709,,36040,681183
+2025-11-01,Staff salaries,Staff salaries,Salaries,TXN1100710,43906,,637277
+2025-11-02,Receipt INV-1553,Counter sales,Customer receipt,TXN1100711,,59150,696427
+2025-11-03,Receipt INV-1545,Gokul Caterers,Customer receipt,TXN1100712,,41370,737797
+2025-11-03,Receipt INV-1546,Gokul Caterers,Customer receipt,TXN1100713,,24130,761927
+2025-11-05,Shop rent,Shop rent,Rent,TXN1100714,34663,,727264
+2025-11-07,Receipt INV-1552,Shanti Hostel,Customer receipt,TXN1100715,,37150,764414
+2025-11-08,Receipt INV-1559,Counter sales,Customer receipt,TXN1100716,,44520,808934
+2025-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100717,377189,,431745
+2025-11-10,Receipt INV-1560,Counter sales,Customer receipt,TXN1100718,,58970,490715
+2025-11-11,Receipt INV-1554,Gokul Caterers,Customer receipt,TXN1100719,,32890,523605
+2025-11-12,Electricity,Electricity,Utilities,TXN1100720,10012,,513593
+2025-11-15,Receipt INV-1557,Sunrise School Canteen,Customer receipt,TXN1100721,,14050,527643
+2025-11-15,Receipt INV-1562,Rao Tea Stall,Customer receipt,TXN1100722,,18360,546003
+2025-11-17,Receipt INV-1555,Shanti Hostel,Customer receipt,TXN1100723,,32750,578753
+2025-11-17,Receipt INV-1564,Counter sales,Customer receipt,TXN1100724,,51720,630473
+2025-11-17,Receipt INV-1565,Counter sales,Customer receipt,TXN1100725,,53940,684413
+2025-11-18,Delivery and packing,Delivery and packing,Logistics,TXN1100726,7370,,677043
+2025-11-18,Receipt INV-1558,Sunrise School Canteen,Customer receipt,TXN1100727,,9870,686913
+2025-11-18,Receipt INV-1567,Counter sales,Customer receipt,TXN1100728,,31730,718643
+2025-11-18,Receipt INV-1568,Counter sales,Customer receipt,TXN1100729,,42540,761183
+2025-11-19,Receipt INV-1556,Rao Tea Stall,Customer receipt,TXN1100730,,23200,784383
+2025-11-23,Receipt INV-1561,Sunrise School Canteen,Customer receipt,TXN1100731,,12940,797323
+2025-11-25,Material purchase,Bharat Supplies,Materials,TXN1100732,308610,,488713
+2025-11-26,Receipt INV-1566,Sunrise School Canteen,Customer receipt,TXN1100733,,19870,508583
+2025-11-26,Receipt INV-1570,Counter sales,Customer receipt,TXN1100734,,39910,548493
+2025-11-27,Receipt INV-1563,Shanti Hostel,Customer receipt,TXN1100735,,68500,616993
+2025-11-28,Owner drawings and tax,Proprietor,Drawings,TXN1100736,75100,,541893
+2025-11-28,Receipt INV-1572,Counter sales,Customer receipt,TXN1100737,,58360,600253
+2025-11-28,Receipt INV-1573,Counter sales,Customer receipt,TXN1100738,,39950,640203
+2025-11-29,Receipt INV-1575,Counter sales,Customer receipt,TXN1100739,,41270,681473
+2025-11-30,Receipt INV-1576,Counter sales,Customer receipt,TXN1100740,,31800,713273
+2025-12-01,Staff salaries,Staff salaries,Salaries,TXN1100741,44102,,669171
+2025-12-03,Receipt INV-1577,Counter sales,Customer receipt,TXN1100742,,18940,688111
+2025-12-04,Receipt INV-1574,Rao Tea Stall,Customer receipt,TXN1100743,,14470,702581
+2025-12-05,Receipt INV-1569,Gokul Caterers,Customer receipt,TXN1100744,,33710,736291
+2025-12-05,Shop rent,Shop rent,Rent,TXN1100745,33909,,702382
+2025-12-09,Receipt INV-1582,Counter sales,Customer receipt,TXN1100746,,35850,738232
+2025-12-10,Material purchase,Bharat Supplies,Materials,TXN1100747,329328,,408904
+2025-12-10,Receipt INV-1578,Gokul Caterers,Customer receipt,TXN1100748,,25800,434704
+2025-12-11,Receipt INV-1583,Counter sales,Customer receipt,TXN1100749,,29580,464284
+2025-12-12,Electricity,Electricity,Utilities,TXN1100750,10234,,454050
+2025-12-12,Receipt INV-1584,Counter sales,Customer receipt,TXN1100751,,34230,488280
+2025-12-13,Receipt INV-1585,Counter sales,Customer receipt,TXN1100752,,33000,521280
+2025-12-14,Receipt INV-1580,Rao Tea Stall,Customer receipt,TXN1100753,,63270,584550
+2025-12-14,Receipt INV-1587,Counter sales,Customer receipt,TXN1100754,,34160,618710
+2025-12-15,Receipt INV-1588,Counter sales,Customer receipt,TXN1100755,,32580,651290
+2025-12-16,Receipt INV-1581,Sunrise School Canteen,Customer receipt,TXN1100756,,60790,712080
+2025-12-16,Receipt INV-1589,Counter sales,Customer receipt,TXN1100757,,35110,747190
+2025-12-17,Receipt INV-1590,Counter sales,Customer receipt,TXN1100758,,37300,784490
+2025-12-18,Delivery and packing,Delivery and packing,Logistics,TXN1100759,7651,,776839
+2025-12-18,Receipt INV-1571,Gokul Caterers,Customer receipt,TXN1100760,,48620,825459
+2025-12-21,Receipt INV-1593,Counter sales,Customer receipt,TXN1100761,,19390,844849
+2025-12-21,Receipt INV-1594,Counter sales,Customer receipt,TXN1100762,,20020,864869
+2025-12-22,Receipt INV-1586,Shanti Hostel,Customer receipt,TXN1100763,,41650,906519
+2025-12-22,Receipt INV-1595,Counter sales,Customer receipt,TXN1100764,,28850,935369
+2025-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100765,269451,,665918
+2025-12-25,Receipt INV-1597,Counter sales,Customer receipt,TXN1100766,,29620,695538
+2025-12-25,Receipt INV-1598,Counter sales,Customer receipt,TXN1100767,,18590,714128
+2025-12-28,Owner drawings and tax,Proprietor,Drawings,TXN1100768,66400,,647728
+2025-12-29,Receipt INV-1599,Counter sales,Customer receipt,TXN1100769,,23620,671348
+2025-12-29,Receipt INV-1600,Counter sales,Customer receipt,TXN1100770,,25460,696808
+2025-12-30,Receipt INV-1579,Shanti Hostel,Customer receipt,TXN1100771,,56510,753318
+2025-12-30,Receipt INV-1596,Gokul Caterers,Customer receipt,TXN1100772,,28030,781348
+2026-01-01,Receipt INV-1601,Counter sales,Customer receipt,TXN1100773,,32330,813678
+2026-01-01,Staff salaries,Staff salaries,Salaries,TXN1100774,44543,,769135
+2026-01-02,Receipt INV-1591,Gokul Caterers,Customer receipt,TXN1100775,,31070,800205
+2026-01-03,Receipt INV-1606,Counter sales,Customer receipt,TXN1100776,,31620,831825
+2026-01-05,Shop rent,Shop rent,Rent,TXN1100777,34611,,797214
+2026-01-08,Receipt INV-1592,Gokul Caterers,Customer receipt,TXN1100778,,17560,814774
+2026-01-08,Receipt INV-1604,Rao Tea Stall,Customer receipt,TXN1100779,,33020,847794
+2026-01-08,Receipt INV-1609,Counter sales,Customer receipt,TXN1100780,,34730,882524
+2026-01-09,Receipt INV-1605,Sunrise School Canteen,Customer receipt,TXN1100781,,16590,899114
+2026-01-09,Receipt INV-1610,Counter sales,Customer receipt,TXN1100782,,25010,924124
+2026-01-10,Material purchase,Bharat Supplies,Materials,TXN1100783,308552,,615572
+2026-01-11,Receipt INV-1613,Counter sales,Customer receipt,TXN1100784,,35130,650702
+2026-01-12,Electricity,Electricity,Utilities,TXN1100785,10066,,640636
+2026-01-13,Receipt INV-1608,Gokul Caterers,Customer receipt,TXN1100786,,65890,706526
+2026-01-13,Receipt INV-1614,Counter sales,Customer receipt,TXN1100787,,34890,741416
+2026-01-16,Receipt INV-1616,Counter sales,Customer receipt,TXN1100788,,35910,777326
+2026-01-16,Receipt INV-1617,Counter sales,Customer receipt,TXN1100789,,37790,815116
+2026-01-17,Receipt INV-1607,Shanti Hostel,Customer receipt,TXN1100790,,20110,835226
+2026-01-17,Receipt INV-1612,Shanti Hostel,Customer receipt,TXN1100791,,14100,849326
+2026-01-18,Delivery and packing,Delivery and packing,Logistics,TXN1100792,7527,,841799
+2026-01-20,Receipt INV-1619,Counter sales,Customer receipt,TXN1100793,,31970,873769
+2026-01-20,Receipt INV-1620,Counter sales,Customer receipt,TXN1100794,,30860,904629
+2026-01-22,Receipt INV-1603,Shanti Hostel,Customer receipt,TXN1100795,,14100,918729
+2026-01-23,Receipt INV-1602,Gokul Caterers,Customer receipt,TXN1100796,,35450,954179
+2026-01-24,Receipt INV-1615,Shanti Hostel,Customer receipt,TXN1100797,,16300,970479
+2026-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100798,252451,,718028
+2026-01-25,Receipt INV-1611,Shanti Hostel,Customer receipt,TXN1100799,,19430,737458
+2026-01-26,Receipt INV-1623,Counter sales,Customer receipt,TXN1100800,,38960,776418
+2026-01-26,Receipt INV-1624,Counter sales,Customer receipt,TXN1100801,,33840,810258
+2026-01-27,Receipt INV-1618,Sunrise School Canteen,Customer receipt,TXN1100802,,32280,842538
+2026-01-28,Owner drawings and tax,Proprietor,Drawings,TXN1100803,61100,,781438
+2026-01-28,Receipt INV-1622,Rao Tea Stall,Customer receipt,TXN1100804,,35460,816898
+2026-02-01,Receipt INV-1621,Shanti Hostel,Customer receipt,TXN1100805,,12600,829498
+2026-02-01,Staff salaries,Staff salaries,Salaries,TXN1100806,45061,,784437
+2026-02-02,Receipt INV-1625,Counter sales,Customer receipt,TXN1100807,,43730,828167
+2026-02-05,Shop rent,Shop rent,Rent,TXN1100808,34667,,793500
+2026-02-09,Receipt INV-1626,Gokul Caterers,Customer receipt,TXN1100809,,22340,815840
+2026-02-10,Material purchase,Bharat Supplies,Materials,TXN1100810,307426,,508414
+2026-02-11,Receipt INV-1628,Rao Tea Stall,Customer receipt,TXN1100811,,16640,525054
+2026-02-12,Electricity,Electricity,Utilities,TXN1100812,10089,,514965
+2026-02-12,Receipt INV-1630,Counter sales,Customer receipt,TXN1100813,,39330,554295
+2026-02-13,Receipt INV-1631,Counter sales,Customer receipt,TXN1100814,,23370,577665
+2026-02-13,Receipt INV-1632,Counter sales,Customer receipt,TXN1100815,,26560,604225
+2026-02-14,Receipt INV-1633,Counter sales,Customer receipt,TXN1100816,,44850,649075
+2026-02-15,Receipt INV-1634,Counter sales,Customer receipt,TXN1100817,,24360,673435
+2026-02-16,Receipt INV-1636,Counter sales,Customer receipt,TXN1100818,,22820,696255
+2026-02-18,Delivery and packing,Delivery and packing,Logistics,TXN1100819,7588,,688667
+2026-02-19,Receipt INV-1637,Counter sales,Customer receipt,TXN1100820,,20760,709427
+2026-02-21,Receipt INV-1638,Counter sales,Customer receipt,TXN1100821,,38270,747697
+2026-02-24,Receipt INV-1629,Sunrise School Canteen,Customer receipt,TXN1100822,,17850,765547
+2026-02-24,Receipt INV-1644,Counter sales,Customer receipt,TXN1100823,,44420,809967
+2026-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100824,251530,,558437
+2026-02-25,Receipt INV-1635,Gokul Caterers,Customer receipt,TXN1100825,,22060,580497
+2026-02-25,Receipt INV-1646,Counter sales,Customer receipt,TXN1100826,,21330,601827
+2026-02-27,Receipt INV-1627,Shanti Hostel,Customer receipt,TXN1100827,,107930,709757
+2026-02-28,Owner drawings and tax,Proprietor,Drawings,TXN1100828,59100,,650657
+2026-02-28,Receipt INV-1648,Counter sales,Customer receipt,TXN1100829,,33270,683927
+2026-03-01,Receipt INV-1649,Counter sales,Customer receipt,TXN1100830,,42790,726717
+2026-03-01,Staff salaries,Staff salaries,Salaries,TXN1100831,44648,,682069
+2026-03-02,Receipt INV-1641,Sunrise School Canteen,Customer receipt,TXN1100832,,13340,695409
+2026-03-05,Receipt INV-1643,Gokul Caterers,Customer receipt,TXN1100833,,24100,719509
+2026-03-05,Shop rent,Shop rent,Rent,TXN1100834,34043,,685466
+2026-03-07,Receipt INV-1652,Rao Tea Stall,Customer receipt,TXN1100835,,32040,717506
+2026-03-08,Receipt INV-1640,Gokul Caterers,Customer receipt,TXN1100836,,20750,738256
+2026-03-09,Receipt INV-1639,Gokul Caterers,Customer receipt,TXN1100837,,17130,755386
+2026-03-09,Receipt INV-1654,Counter sales,Customer receipt,TXN1100838,,19290,774676
+2026-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100839,304598,,470078
+2026-03-10,Receipt INV-1645,Rao Tea Stall,Customer receipt,TXN1100840,,18380,488458
+2026-03-11,Receipt INV-1650,Gokul Caterers,Customer receipt,TXN1100841,,22000,510458
+2026-03-12,Electricity,Electricity,Utilities,TXN1100842,10454,,500004
+2026-03-12,Receipt INV-1651,Shanti Hostel,Customer receipt,TXN1100843,,27730,527734
+2026-03-13,Receipt INV-1642,Sunrise School Canteen,Customer receipt,TXN1100844,,17600,545334
+2026-03-15,Receipt INV-1655,Counter sales,Customer receipt,TXN1100845,,21090,566424
+2026-03-16,Receipt INV-1653,Sunrise School Canteen,Customer receipt,TXN1100846,,30270,596694
+2026-03-16,Receipt INV-1657,Counter sales,Customer receipt,TXN1100847,,30050,626744
+2026-03-16,Receipt INV-1658,Counter sales,Customer receipt,TXN1100848,,29390,656134
+2026-03-17,Receipt INV-1659,Counter sales,Customer receipt,TXN1100849,,39870,696004
+2026-03-17,Receipt INV-1660,Counter sales,Customer receipt,TXN1100850,,43080,739084
+2026-03-18,Delivery and packing,Delivery and packing,Logistics,TXN1100851,7453,,731631
+2026-03-18,Receipt INV-1647,Rao Tea Stall,Customer receipt,TXN1100852,,14070,745701
+2026-03-21,Receipt INV-1662,Counter sales,Customer receipt,TXN1100853,,23940,769641
+2026-03-25,Material purchase,Bharat Supplies,Materials,TXN1100854,249216,,520425
+2026-03-25,Receipt INV-1666,Counter sales,Customer receipt,TXN1100855,,27650,548075
+2026-03-26,Cash withdrawal,Self,Miscellaneous,TXN1100856,57600,,490475
+2026-03-26,Receipt INV-1667,Counter sales,Customer receipt,TXN1100857,,33700,524175
+2026-03-27,Receipt INV-1661,Gokul Caterers,Customer receipt,TXN1100858,,35660,559835
+2026-03-27,Receipt INV-1668,Counter sales,Customer receipt,TXN1100859,,38940,598775
+2026-03-27,Receipt INV-1669,Counter sales,Customer receipt,TXN1100860,,30760,629535
+2026-03-28,Owner drawings and tax,Proprietor,Drawings,TXN1100861,63000,,566535
+2026-03-28,Receipt INV-1671,Counter sales,Customer receipt,TXN1100862,,35900,602435
+2026-03-29,Receipt INV-1672,Counter sales,Customer receipt,TXN1100863,,24300,626735
+2026-04-01,Receipt INV-1673,Counter sales,Customer receipt,TXN1100864,,25740,652475
+2026-04-01,Staff salaries,Staff salaries,Salaries,TXN1100865,43837,,608638
+2026-04-05,Receipt INV-1663,Rao Tea Stall,Customer receipt,TXN1100866,,30480,639118
+2026-04-05,Receipt INV-1678,Counter sales,Customer receipt,TXN1100867,,19960,659078
+2026-04-05,Shop rent,Shop rent,Rent,TXN1100868,34271,,624807
+2026-04-06,Receipt INV-1656,Gokul Caterers,Customer receipt,TXN1100869,,25020,649827
+2026-04-06,Receipt INV-1665,Sunrise School Canteen,Customer receipt,TXN1100870,,33670,683497
+2026-04-08,Receipt INV-1670,Shanti Hostel,Customer receipt,TXN1100871,,29410,712907
+2026-04-09,Receipt INV-1680,Counter sales,Customer receipt,TXN1100872,,42050,754957
+2026-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100873,316969,,437988
+2026-04-10,Receipt INV-1679,Rao Tea Stall,Customer receipt,TXN1100874,,19010,456998
+2026-04-10,Receipt INV-1681,Counter sales,Customer receipt,TXN1100875,,39900,496898
+2026-04-10,Receipt INV-1682,Counter sales,Customer receipt,TXN1100876,,40700,537598
+2026-04-12,Electricity,Electricity,Utilities,TXN1100877,10300,,527298
+2026-04-13,Receipt INV-1683,Counter sales,Customer receipt,TXN1100878,,28440,555738
+2026-04-14,Receipt INV-1664,Shanti Hostel,Customer receipt,TXN1100879,,34160,589898
+2026-04-14,Receipt INV-1674,Gokul Caterers,Customer receipt,TXN1100880,,28460,618358
+2026-04-15,Receipt INV-1684,Counter sales,Customer receipt,TXN1100881,,43280,661638
+2026-04-16,Receipt INV-1677,Sunrise School Canteen,Customer receipt,TXN1100882,,50950,712588
+2026-04-16,Receipt INV-1685,Counter sales,Customer receipt,TXN1100883,,22960,735548
+2026-04-17,Receipt INV-1675,Shanti Hostel,Customer receipt,TXN1100884,,31430,766978
+2026-04-17,Receipt INV-1686,Counter sales,Customer receipt,TXN1100885,,36830,803808
+2026-04-18,Delivery and packing,Delivery and packing,Logistics,TXN1100886,7502,,796306
+2026-04-18,Receipt INV-1676,Rao Tea Stall,Customer receipt,TXN1100887,,31530,827836
+2026-04-20,Receipt INV-1688,Counter sales,Customer receipt,TXN1100888,,23920,851756
+2026-04-20,Receipt INV-1689,Counter sales,Customer receipt,TXN1100889,,18820,870576
+2026-04-21,Receipt INV-1690,Counter sales,Customer receipt,TXN1100890,,21870,892446
+2026-04-21,Receipt INV-1691,Counter sales,Customer receipt,TXN1100891,,20800,913246
+2026-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN1100892,259339,,653907
+2026-04-26,Receipt INV-1693,Counter sales,Customer receipt,TXN1100893,,33840,687747
+2026-04-28,Owner drawings and tax,Proprietor,Drawings,TXN1100894,64300,,623447
+2026-04-29,Receipt INV-1696,Counter sales,Customer receipt,TXN1100895,,34750,658197
+2026-05-01,Receipt INV-1697,Counter sales,Customer receipt,TXN1100896,,38250,696447
+2026-05-01,Staff salaries,Staff salaries,Salaries,TXN1100897,44432,,652015
+2026-05-05,Shop rent,Shop rent,Rent,TXN1100898,34930,,617085
+2026-05-06,Receipt INV-1692,Shanti Hostel,Customer receipt,TXN1100899,,58150,675235
+2026-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100900,319203,,356032
+2026-05-10,Receipt INV-1704,Counter sales,Customer receipt,TXN1100901,,28480,384512
+2026-05-10,Receipt INV-1705,Counter sales,Customer receipt,TXN1100902,,24410,408922
+2026-05-11,Receipt INV-1687,Gokul Caterers,Customer receipt,TXN1100903,,36940,445862
+2026-05-12,Electricity,Electricity,Utilities,TXN1100904,10220,,435642
+2026-05-12,Receipt INV-1694,Gokul Caterers,Customer receipt,TXN1100905,,26780,462422
+2026-05-12,Receipt INV-1700,Rao Tea Stall,Customer receipt,TXN1100906,,15390,477812
+2026-05-13,Receipt INV-1707,Counter sales,Customer receipt,TXN1100907,,25610,503422
+2026-05-14,Receipt INV-1708,Counter sales,Customer receipt,TXN1100908,,43210,546632
+2026-05-16,Receipt INV-1695,Gokul Caterers,Customer receipt,TXN1100909,,18880,565512
+2026-05-16,Receipt INV-1699,Shanti Hostel,Customer receipt,TXN1100910,,52140,617652
+2026-05-17,Receipt INV-1701,Sunrise School Canteen,Customer receipt,TXN1100911,,12530,630182
+2026-05-18,Delivery and packing,Delivery and packing,Logistics,TXN1100912,7617,,622565
+2026-05-18,Receipt INV-1710,Counter sales,Customer receipt,TXN1100913,,31970,654535
+2026-05-19,Receipt INV-1711,Counter sales,Customer receipt,TXN1100914,,48310,702845
+2026-05-20,Receipt INV-1703,Gokul Caterers,Customer receipt,TXN1100915,,39490,742335
+2026-05-21,Receipt INV-1702,Shanti Hostel,Customer receipt,TXN1100916,,29480,771815
+2026-05-21,Receipt INV-1713,Counter sales,Customer receipt,TXN1100917,,45500,817315
+2026-05-22,Receipt INV-1698,Gokul Caterers,Customer receipt,TXN1100918,,29240,846555
+2026-05-22,Receipt INV-1714,Counter sales,Customer receipt,TXN1100919,,49680,896235
+2026-05-24,Receipt INV-1712,Rao Tea Stall,Customer receipt,TXN1100920,,22910,919145
+2026-05-25,Material purchase,Bharat Supplies,Materials,TXN1100921,261166,,657979
+2026-05-25,Receipt INV-1706,Sunrise School Canteen,Customer receipt,TXN1100922,,22160,680139
+2026-05-25,Receipt INV-1709,Sunrise School Canteen,Customer receipt,TXN1100923,,14850,694989
+2026-05-26,Receipt INV-1716,Counter sales,Customer receipt,TXN1100924,,48390,743379
+2026-05-28,Owner drawings and tax,Proprietor,Drawings,TXN1100925,66500,,676879
+2026-05-28,Receipt INV-1717,Counter sales,Customer receipt,TXN1100926,,39410,716289
+2026-05-28,Receipt INV-1718,Counter sales,Customer receipt,TXN1100927,,38250,754539
+2026-05-29,Receipt INV-1720,Counter sales,Customer receipt,TXN1100928,,32420,786959
+2026-06-01,Staff salaries,Staff salaries,Salaries,TXN1100929,44823,,742136
+2026-06-04,Receipt INV-1719,Gokul Caterers,Customer receipt,TXN1100930,,31180,773316
+2026-06-05,Receipt INV-1721,Counter sales,Customer receipt,TXN1100931,,22340,795656
+2026-06-05,Shop rent,Shop rent,Rent,TXN1100932,34646,,761010
+2026-06-08,Receipt INV-1715,Rao Tea Stall,Customer receipt,TXN1100933,,19650,780660
+2026-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100934,300752,,479908
+2026-06-12,Electricity,Electricity,Utilities,TXN1100935,10267,,469641
+2026-06-13,Receipt INV-1728,Counter sales,Customer receipt,TXN1100936,,37500,507141
+2026-06-13,Receipt INV-1729,Counter sales,Customer receipt,TXN1100937,,39720,546861
+2026-06-14,Receipt INV-1730,Counter sales,Customer receipt,TXN1100938,,49500,596361
+2026-06-14,Receipt INV-1731,Counter sales,Customer receipt,TXN1100939,,29290,625651
+2026-06-16,Receipt INV-1734,Counter sales,Customer receipt,TXN1100940,,35380,661031
+2026-06-18,Delivery and packing,Delivery and packing,Logistics,TXN1100941,7697,,653334
+2026-06-19,Receipt INV-1736,Counter sales,Customer receipt,TXN1100942,,29080,682414
+2026-06-20,Receipt INV-1726,Sunrise School Canteen,Customer receipt,TXN1100943,,14870,697284
+2026-06-20,Receipt INV-1737,Counter sales,Customer receipt,TXN1100944,,32620,729904
+2026-06-20,Receipt INV-1738,Counter sales,Customer receipt,TXN1100945,,48570,778474
+2026-06-22,Receipt INV-1722,Gokul Caterers,Customer receipt,TXN1100946,,54560,833034
+2026-06-22,Receipt INV-1739,Counter sales,Customer receipt,TXN1100947,,36060,869094
+2026-06-22,Receipt INV-1740,Counter sales,Customer receipt,TXN1100948,,41160,910254
+2026-06-23,Receipt INV-1742,Counter sales,Customer receipt,TXN1100949,,49910,960164
+2026-06-25,Material purchase,Bharat Supplies,Materials,TXN1100950,246069,,714095
+2026-06-25,Receipt INV-1733,Gokul Caterers,Customer receipt,TXN1100951,,51630,765725
+2026-06-27,Receipt INV-1735,Shanti Hostel,Customer receipt,TXN1100952,,13640,779365
+2026-06-28,Owner drawings and tax,Proprietor,Drawings,TXN1100953,62300,,717065
+2026-06-29,Receipt INV-1732,Shanti Hostel,Customer receipt,TXN1100954,,15580,732645
+2026-06-30,Receipt INV-1724,Rao Tea Stall,Customer receipt,TXN1100955,,38950,771595
+2026-07-01,Receipt INV-1745,Counter sales,Customer receipt,TXN1100956,,27900,799495
+2026-07-01,Staff salaries,Staff salaries,Salaries,TXN1100957,45018,,754477
+2026-07-02,Receipt INV-1725,Sunrise School Canteen,Customer receipt,TXN1100958,,18030,772507
+2026-07-05,Receipt INV-1750,Counter sales,Customer receipt,TXN1100959,,33690,806197
+2026-07-05,Shop rent,Shop rent,Rent,TXN1100960,35363,,770834
+2026-07-06,Receipt INV-1723,Shanti Hostel,Customer receipt,TXN1100961,,16720,787554
+2026-07-07,Receipt INV-1727,Shanti Hostel,Customer receipt,TXN1100962,,15530,803084
+2026-07-08,Receipt INV-1752,Counter sales,Customer receipt,TXN1100963,,19400,822484
+2026-07-09,Receipt INV-1744,Sunrise School Canteen,Customer receipt,TXN1100964,,14210,836694
+2026-07-10,Material purchase,Bharat Supplies,Materials,TXN1100965,308296,,528398
+2026-07-12,Electricity,Electricity,Utilities,TXN1100966,10334,,518064
+2026-07-12,Receipt INV-1743,Shanti Hostel,Customer receipt,TXN1100967,,13190,531254
+2026-07-12,Receipt INV-1754,Counter sales,Customer receipt,TXN1100968,,32110,563364
+2026-07-13,Receipt INV-1741,Sunrise School Canteen,Customer receipt,TXN1100969,,14380,577744
+2026-07-13,Receipt INV-1746,Gokul Caterers,Customer receipt,TXN1100970,,63610,641354
+2026-07-13,Receipt INV-1749,Sunrise School Canteen,Customer receipt,TXN1100971,,24940,666294
+2026-07-13,Receipt INV-1755,Counter sales,Customer receipt,TXN1100972,,37010,703304
+2026-07-14,Receipt INV-1751,Shanti Hostel,Customer receipt,TXN1100973,,28860,732164
+2026-07-14,Receipt INV-1753,Rao Tea Stall,Customer receipt,TXN1100974,,22070,754234
+2026-07-15,Receipt INV-1756,Counter sales,Customer receipt,TXN1100975,,32630,786864
+2026-07-16,Receipt INV-1757,Counter sales,Customer receipt,TXN1100976,,32100,818964
+2026-07-18,Delivery and packing,Delivery and packing,Logistics,TXN1100977,7592,,811372
+2026-07-18,Receipt INV-1748,Rao Tea Stall,Customer receipt,TXN1100978,,32590,843962
+2026-07-18,Receipt INV-1759,Counter sales,Customer receipt,TXN1100979,,37000,880962
+2026-07-22,Receipt INV-1760,Counter sales,Customer receipt,TXN1100980,,31390,912352
+2026-07-23,Receipt INV-1747,Shanti Hostel,Customer receipt,TXN1100981,,18570,930922
+2026-07-24,Receipt INV-1761,Counter sales,Customer receipt,TXN1100982,,34230,965152
+2026-07-24,Receipt INV-1763,Counter sales,Customer receipt,TXN1100983,,29800,994952
+2026-07-25,Material purchase,Bharat Supplies,Materials,TXN1100984,252243,,742709
+2026-07-25,Receipt INV-1765,Counter sales,Customer receipt,TXN1100985,,20940,763649
+2026-07-27,Urgent advance,Quick Deal Agency,Miscellaneous,TXN1100986,140800,,622849
+2026-07-28,Owner drawings and tax,Proprietor,Drawings,TXN1100987,64500,,558349
+2026-07-28,Receipt INV-1766,Counter sales,Customer receipt,TXN1100988,,27930,586279
+2026-07-30,Receipt INV-1767,Counter sales,Customer receipt,TXN1100989,,33440,619719
+2026-08-01,Receipt INV-1758,Shanti Hostel,Customer receipt,TXN1100990,,19790,639509
+2026-08-01,Staff salaries,Staff salaries,Salaries,TXN1100991,44475,,595034
+2026-08-03,Receipt INV-1762,Gokul Caterers,Customer receipt,TXN1100992,,62140,657174
+2026-08-03,Receipt INV-1769,Counter sales,Customer receipt,TXN1100993,,125300,782474
+2026-08-05,Shop rent,Shop rent,Rent,TXN1100994,34627,,747847
+2026-08-09,Receipt INV-1764,Sunrise School Canteen,Customer receipt,TXN1100995,,27770,775617
+2026-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN1100996,347577,,428040
+2026-08-12,Electricity,Electricity,Utilities,TXN1100997,10452,,417588
+2026-08-15,Receipt INV-1768,Shanti Hostel,Customer receipt,TXN1100998,,29250,446838
+2026-08-15,Receipt INV-1773,Sunrise School Canteen,Customer receipt,TXN1100999,,9870,456708
+2026-08-15,Receipt INV-1782,Rao Tea Stall,Customer receipt,TXN1101000,,17920,474628
+2026-08-16,Receipt INV-1771,Shanti Hostel,Customer receipt,TXN1101001,,24100,498728
+2026-08-16,Receipt INV-1774,Gokul Caterers,Customer receipt,TXN1101002,,11060,509788
+2026-08-17,Receipt INV-1770,Gokul Caterers,Customer receipt,TXN1101003,,12630,522418
+2026-08-18,Delivery and packing,Delivery and packing,Logistics,TXN1101004,7642,,514776
+2026-08-19,Receipt INV-1776,Sunrise School Canteen,Customer receipt,TXN1101005,,11460,526236
+2026-08-21,Receipt INV-1772,Rao Tea Stall,Customer receipt,TXN1101006,,39420,565656
+2026-08-21,Receipt INV-1781,Gokul Caterers,Customer receipt,TXN1101007,,11210,576866
+2026-08-22,Receipt INV-1784,Counter sales,Customer receipt,TXN1101008,,90520,667386
+2026-08-22,Receipt INV-1786,Counter sales,Customer receipt,TXN1101009,,72880,740266
+2026-08-24,Receipt INV-1775,Shanti Hostel,Customer receipt,TXN1101010,,31350,771616
+2026-08-24,Receipt INV-1789,Counter sales,Customer receipt,TXN1101011,,93310,864926
+2026-08-25,Material purchase,Bharat Supplies,Materials,TXN1101012,284381,,580545
+2026-08-25,Receipt INV-1779,Sunrise School Canteen,Customer receipt,TXN1101013,,9190,589735
+2026-08-25,Receipt INV-1780,Gokul Caterers,Customer receipt,TXN1101014,,15040,604775
+2026-08-28,Owner drawings and tax,Proprietor,Drawings,TXN1101015,69100,,535675
+2026-08-28,Receipt INV-1790,Counter sales,Customer receipt,TXN1101016,,112540,648215
+2026-08-30,Receipt INV-1777,Gokul Caterers,Customer receipt,TXN1101017,,10000,658215
+2026-08-31,Receipt INV-1778,Gokul Caterers,Customer receipt,TXN1101018,,15230,673445
+2026-09-01,Staff salaries,Staff salaries,Salaries,TXN1101019,45898,,627547
+2026-09-02,Receipt INV-1788,Gokul Caterers,Customer receipt,TXN1101020,,15700,643247
+2026-09-02,Receipt INV-1793,Counter sales,Customer receipt,TXN1101021,,35000,678247
+2026-09-05,Receipt INV-1785,Gokul Caterers,Customer receipt,TXN1101022,,16930,695177
+2026-09-05,Shop rent,Shop rent,Rent,TXN1101023,35202,,659975
+2026-09-06,Receipt INV-1787,Sunrise School Canteen,Customer receipt,TXN1101024,,10290,670265
+2026-09-07,Receipt INV-1783,Shanti Hostel,Customer receipt,TXN1101025,,25210,695475
+2026-09-09,Receipt INV-1798,Counter sales,Customer receipt,TXN1101026,,41450,736925
+2026-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN1101027,368647,,368278
+2026-09-10,Receipt INV-1796,Rao Tea Stall,Customer receipt,TXN1101028,,33800,402078
+2026-09-10,Receipt INV-1799,Counter sales,Customer receipt,TXN1101029,,28270,430348
+2026-09-12,Electricity,Electricity,Utilities,TXN1101030,10541,,419807
+2026-09-15,Receipt INV-1800,Counter sales,Customer receipt,TXN1101031,,36580,456387
+2026-09-15,Receipt INV-1801,Counter sales,Customer receipt,TXN1101032,,34760,491147
+2026-09-17,Receipt INV-1803,Counter sales,Customer receipt,TXN1101033,,23760,514907
+2026-09-18,Delivery and packing,Delivery and packing,Logistics,TXN1101034,7644,,507263
+2026-09-20,Receipt INV-1791,Sunrise School Canteen,Customer receipt,TXN1101035,,14200,521463
+2026-09-20,Receipt INV-1805,Counter sales,Customer receipt,TXN1101036,,43250,564713
+2026-09-20,Receipt INV-1806,Counter sales,Customer receipt,TXN1101037,,27030,591743
+2026-09-22,Receipt INV-1807,Counter sales,Customer receipt,TXN1101038,,36190,627933
+2026-09-23,Receipt INV-1808,Counter sales,Customer receipt,TXN1101039,,51480,679413
+2026-09-23,Receipt INV-1809,Counter sales,Customer receipt,TXN1101040,,40120,719533
+2026-09-24,Receipt INV-1792,Shanti Hostel,Customer receipt,TXN1101041,,17240,736773
+2026-09-25,Material purchase,Bharat Supplies,Materials,TXN1101042,301621,,435152
+2026-09-25,Receipt INV-1794,Gokul Caterers,Customer receipt,TXN1101043,,43730,478882
+2026-09-26,Receipt INV-1811,Counter sales,Customer receipt,TXN1101044,,44880,523762
+2026-09-26,Receipt INV-1812,Counter sales,Customer receipt,TXN1101045,,50700,574462
+2026-09-27,Receipt INV-1797,Sunrise School Canteen,Customer receipt,TXN1101046,,17560,592022
+2026-09-27,Receipt INV-1804,Gokul Caterers,Customer receipt,TXN1101047,,31890,623912
+2026-09-28,Owner drawings and tax,Proprietor,Drawings,TXN1101048,73100,,550812
+2026-09-28,Receipt INV-1813,Counter sales,Customer receipt,TXN1101049,,33570,584382
+2026-09-30,Receipt INV-1795,Shanti Hostel,Customer receipt,TXN1101050,,47880,632262
+2026-10-01,Receipt INV-1802,Sunrise School Canteen,Customer receipt,TXN1101051,,20500,652762
+2026-10-01,Staff salaries,Staff salaries,Salaries,TXN1101052,45201,,607561
+2026-10-03,Receipt INV-1817,Counter sales,Customer receipt,TXN1101053,,58640,666201
+2026-10-05,Shop rent,Shop rent,Rent,TXN1101054,35553,,630648
+2026-10-08,Receipt INV-1810,Shanti Hostel,Customer receipt,TXN1101055,,61300,691948
+2026-10-08,Receipt INV-1820,Rao Tea Stall,Customer receipt,TXN1101056,,19190,711138
+2026-10-09,Receipt INV-1822,Counter sales,Customer receipt,TXN1101057,,71040,782178
+2026-10-09,Receipt INV-1823,Counter sales,Customer receipt,TXN1101058,,94790,876968
+2026-10-10,Material purchase,Mahalaxmi Traders,Materials,TXN1101059,395038,,481930
+2026-10-10,Receipt INV-1824,Counter sales,Customer receipt,TXN1101060,,83130,565060
+2026-10-12,Electricity,Electricity,Utilities,TXN1101061,10476,,554584
+2026-10-14,Receipt INV-1814,Rao Tea Stall,Customer receipt,TXN1101062,,27610,582194
+2026-10-14,Receipt INV-1816,Gokul Caterers,Customer receipt,TXN1101063,,24920,607114
+2026-10-14,Receipt INV-1819,Shanti Hostel,Customer receipt,TXN1101064,,30350,637464
+2026-10-15,Receipt INV-1818,Gokul Caterers,Customer receipt,TXN1101065,,33770,671234
+2026-10-15,Receipt INV-1826,Counter sales,Customer receipt,TXN1101066,,51410,722644
+2026-10-16,Receipt INV-1829,Counter sales,Customer receipt,TXN1101067,,101280,823924
+2026-10-18,Delivery and packing,Delivery and packing,Logistics,TXN1101068,7819,,816105
+2026-10-18,Receipt INV-1833,Counter sales,Customer receipt,TXN1101069,,77420,893525
+2026-10-19,Receipt INV-1815,Sunrise School Canteen,Customer receipt,TXN1101070,,24180,917705
+2026-10-19,Receipt INV-1821,Sunrise School Canteen,Customer receipt,TXN1101071,,15270,932975
+2026-10-20,Receipt INV-1837,Counter sales,Customer receipt,TXN1101072,,48810,981785
+2026-10-21,Receipt INV-1825,Gokul Caterers,Customer receipt,TXN1101073,,25520,1007305
+2026-10-24,Receipt INV-1827,Shanti Hostel,Customer receipt,TXN1101074,,39260,1046565
+2026-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN1101075,323212,,723353
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN1101076,38400,,684953
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN1101077,38400,,646553
+2026-10-26,Receipt INV-1832,Sunrise School Canteen,Customer receipt,TXN1101078,,15360,661913
+2026-10-27,Receipt INV-1838,Gokul Caterers,Customer receipt,TXN1101079,,28630,690543
+2026-10-28,Owner drawings and tax,Proprietor,Drawings,TXN1101080,83400,,607143
+2026-10-28,Receipt INV-1830,Gokul Caterers,Customer receipt,TXN1101081,,36620,643763
+2026-10-29,Receipt INV-1831,Shanti Hostel,Customer receipt,TXN1101082,,20770,664533
+2026-10-30,Receipt INV-1828,Rao Tea Stall,Customer receipt,TXN1101083,,29870,694403
+2026-10-30,Receipt INV-1840,Gokul Caterers,Customer receipt,TXN1101084,,18560,712963
+2026-11-01,Receipt INV-1841,Counter sales,Customer receipt,TXN1101085,,28930,741893
+2026-11-01,Staff salaries,Staff salaries,Salaries,TXN1101086,45749,,696144
+2026-11-02,Receipt INV-1834,Shanti Hostel,Customer receipt,TXN1101087,,26740,722884
+2026-11-03,Receipt INV-1836,Rao Tea Stall,Customer receipt,TXN1101088,,18960,741844
+2026-11-03,Receipt INV-1839,Sunrise School Canteen,Customer receipt,TXN1101089,,11930,753774
+2026-11-05,Shop rent,Shop rent,Rent,TXN1101090,35123,,718651
+2026-11-06,Receipt INV-1846,Counter sales,Customer receipt,TXN1101091,,42850,761501
+2026-11-07,Receipt INV-1844,Rao Tea Stall,Customer receipt,TXN1101092,,45290,806791
+2026-11-08,Receipt INV-1847,Counter sales,Customer receipt,TXN1101093,,41110,847901
+2026-11-09,Receipt INV-1835,Sunrise School Canteen,Customer receipt,TXN1101094,,23450,871351
+2026-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN1101095,417502,,453849
+2026-11-10,Receipt INV-1850,Counter sales,Customer receipt,TXN1101096,,41860,495709
+2026-11-12,Electricity,Electricity,Utilities,TXN1101097,10506,,485203
+2026-11-12,Receipt INV-1851,Counter sales,Customer receipt,TXN1101098,,40130,525333
+2026-11-13,Receipt INV-1842,Gokul Caterers,Customer receipt,TXN1101099,,147960,673293
+2026-11-13,Receipt INV-1852,Counter sales,Customer receipt,TXN1101100,,27410,700703
+2026-11-14,Receipt INV-1853,Counter sales,Customer receipt,TXN1101101,,32650,733353
+2026-11-14,Receipt INV-1854,Counter sales,Customer receipt,TXN1101102,,45060,778413
+2026-11-15,Receipt INV-1843,Shanti Hostel,Customer receipt,TXN1101103,,38300,816713
+2026-11-15,Receipt INV-1855,Counter sales,Customer receipt,TXN1101104,,53530,870243
+2026-11-15,Receipt INV-1856,Counter sales,Customer receipt,TXN1101105,,47820,918063
+2026-11-17,Receipt INV-1857,Counter sales,Customer receipt,TXN1101106,,44430,962493
+2026-11-18,Delivery and packing,Delivery and packing,Logistics,TXN1101107,7830,,954663
+2026-11-18,Receipt INV-1849,Sunrise School Canteen,Customer receipt,TXN1101108,,17060,971723
+2026-11-19,Receipt INV-1845,Sunrise School Canteen,Customer receipt,TXN1101109,,18190,989913
+2026-11-20,Receipt INV-1860,Counter sales,Customer receipt,TXN1101110,,31560,1021473
+2026-11-21,Receipt INV-1861,Counter sales,Customer receipt,TXN1101111,,52580,1074053
+2026-11-25,Material purchase,Bharat Supplies,Materials,TXN1101112,341592,,732461
+2026-11-25,Receipt INV-1862,Counter sales,Customer receipt,TXN1101113,,35710,768171
+2026-11-26,Receipt INV-1858,Shanti Hostel,Customer receipt,TXN1101114,,40720,808891
+2026-11-27,Receipt INV-1863,Counter sales,Customer receipt,TXN1101115,,38360,847251
+2026-11-28,Owner drawings and tax,Proprietor,Drawings,TXN1101116,83900,,763351

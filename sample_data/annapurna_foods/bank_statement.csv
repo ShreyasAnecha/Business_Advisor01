@@ -1,0 +1,1035 @@
+date,description,vendor,category,transaction_id,withdrawal,deposit,balance
+2023-12-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100000,144397,,1505603
+2023-12-04,Receipt INV-1003,Tiffin subscribers,Customer receipt,TXN4100001,,21280,1526883
+2023-12-05,Kitchen rent,Kitchen rent,Rent,TXN4100002,58422,,1468461
+2023-12-10,Material purchase,Bharat Supplies,Materials,TXN4100003,345628,,1122833
+2023-12-11,Gas and electricity,Gas and electricity,Utilities,TXN4100004,41666,,1081167
+2023-12-17,Receipt INV-1007,Tiffin subscribers,Customer receipt,TXN4100005,,29530,1110697
+2023-12-18,Receipt INV-1002,City Marriage Hall,Customer receipt,TXN4100006,,96160,1206857
+2023-12-19,Delivery fuel,Delivery fuel,Logistics,TXN4100007,21831,,1185026
+2023-12-22,Receipt INV-1011,Tiffin subscribers,Customer receipt,TXN4100008,,28710,1213736
+2023-12-23,Receipt INV-1012,Tiffin subscribers,Customer receipt,TXN4100009,,35110,1248846
+2023-12-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100010,282786,,966060
+2023-12-27,Receipt INV-1016,Tiffin subscribers,Customer receipt,TXN4100011,,38730,1004790
+2023-12-28,Owner drawings and tax,Proprietor,Drawings,TXN4100012,20100,,984690
+2023-12-28,Receipt INV-1019,Tiffin subscribers,Customer receipt,TXN4100013,,21110,1005800
+2023-12-29,Receipt INV-1021,Tiffin subscribers,Customer receipt,TXN4100014,,18760,1024560
+2024-01-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100015,143363,,881197
+2024-01-03,Receipt INV-1025,Tiffin subscribers,Customer receipt,TXN4100016,,46120,927317
+2024-01-05,Kitchen rent,Kitchen rent,Rent,TXN4100017,58407,,868910
+2024-01-06,Receipt INV-1028,Tiffin subscribers,Customer receipt,TXN4100018,,28480,897390
+2024-01-08,Receipt INV-1006,City Marriage Hall,Customer receipt,TXN4100019,,129260,1026650
+2024-01-10,Material purchase,Bharat Supplies,Materials,TXN4100020,320861,,705789
+2024-01-11,Gas and electricity,Gas and electricity,Utilities,TXN4100021,40991,,664798
+2024-01-11,Receipt INV-1001,Zenith Software Park,Customer receipt,TXN4100022,,56410,721208
+2024-01-12,Receipt INV-1004,Lakeview Clinic,Customer receipt,TXN4100023,,38310,759518
+2024-01-12,Receipt INV-1031,Tiffin subscribers,Customer receipt,TXN4100024,,43780,803298
+2024-01-13,Receipt INV-1024,City Marriage Hall,Customer receipt,TXN4100025,,64730,868028
+2024-01-16,Receipt INV-1008,Lakeview Clinic,Customer receipt,TXN4100026,,30930,898958
+2024-01-16,Receipt INV-1009,Lakeview Clinic,Customer receipt,TXN4100027,,20850,919808
+2024-01-17,Receipt INV-1036,Tiffin subscribers,Customer receipt,TXN4100028,,28300,948108
+2024-01-19,Delivery fuel,Delivery fuel,Logistics,TXN4100029,21820,,926288
+2024-01-19,Receipt INV-1010,Zenith Software Park,Customer receipt,TXN4100030,,31270,957558
+2024-01-21,Receipt INV-1013,Zenith Software Park,Customer receipt,TXN4100031,,41540,999098
+2024-01-21,Receipt INV-1015,Lakeview Clinic,Customer receipt,TXN4100032,,34850,1033948
+2024-01-22,Receipt INV-1014,Zenith Software Park,Customer receipt,TXN4100033,,52810,1086758
+2024-01-23,Receipt INV-1017,Zenith Software Park,Customer receipt,TXN4100034,,49650,1136408
+2024-01-25,Material purchase,Bharat Supplies,Materials,TXN4100035,262522,,873886
+2024-01-26,Receipt INV-1020,Zenith Software Park,Customer receipt,TXN4100036,,28820,902706
+2024-01-28,Owner drawings and tax,Proprietor,Drawings,TXN4100037,18700,,884006
+2024-01-28,Receipt INV-1043,Tiffin subscribers,Customer receipt,TXN4100038,,26040,910046
+2024-01-30,Receipt INV-1022,Zenith Software Park,Customer receipt,TXN4100039,,56980,967026
+2024-01-31,Receipt INV-1018,Zenith Software Park,Customer receipt,TXN4100040,,37870,1004896
+2024-02-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100041,142273,,862623
+2024-02-01,Receipt INV-1023,Zenith Software Park,Customer receipt,TXN4100042,,24000,886623
+2024-02-03,Receipt INV-1042,City Marriage Hall,Customer receipt,TXN4100043,,122430,1009053
+2024-02-03,Receipt INV-1047,Tiffin subscribers,Customer receipt,TXN4100044,,26470,1035523
+2024-02-04,Receipt INV-1005,Metro Coaching Classes,Customer receipt,TXN4100045,,105830,1141353
+2024-02-04,Receipt INV-1027,Metro Coaching Classes,Customer receipt,TXN4100046,,47500,1188853
+2024-02-04,Receipt INV-1032,Zenith Software Park,Customer receipt,TXN4100047,,29130,1217983
+2024-02-05,Kitchen rent,Kitchen rent,Rent,TXN4100048,59431,,1158552
+2024-02-06,Receipt INV-1029,Lakeview Clinic,Customer receipt,TXN4100049,,63110,1221662
+2024-02-06,Receipt INV-1033,Zenith Software Park,Customer receipt,TXN4100050,,30970,1252632
+2024-02-06,Receipt INV-1054,Tiffin subscribers,Customer receipt,TXN4100051,,43820,1296452
+2024-02-06,Receipt INV-1055,Tiffin subscribers,Customer receipt,TXN4100052,,48970,1345422
+2024-02-07,Receipt INV-1030,Zenith Software Park,Customer receipt,TXN4100053,,31410,1376832
+2024-02-08,Receipt INV-1026,Lakeview Clinic,Customer receipt,TXN4100054,,73010,1449842
+2024-02-10,Material purchase,Bharat Supplies,Materials,TXN4100055,338410,,1111432
+2024-02-11,Gas and electricity,Gas and electricity,Utilities,TXN4100056,41596,,1069836
+2024-02-11,Receipt INV-1035,Zenith Software Park,Customer receipt,TXN4100057,,22090,1091926
+2024-02-12,Receipt INV-1057,Tiffin subscribers,Customer receipt,TXN4100058,,46990,1138916
+2024-02-14,Receipt INV-1050,City Marriage Hall,Customer receipt,TXN4100059,,31620,1170536
+2024-02-14,Receipt INV-1051,City Marriage Hall,Customer receipt,TXN4100060,,50190,1220726
+2024-02-17,Receipt INV-1037,Zenith Software Park,Customer receipt,TXN4100061,,29010,1249736
+2024-02-17,Receipt INV-1038,Zenith Software Park,Customer receipt,TXN4100062,,35350,1285086
+2024-02-18,Receipt INV-1039,Zenith Software Park,Customer receipt,TXN4100063,,36500,1321586
+2024-02-19,Delivery fuel,Delivery fuel,Logistics,TXN4100064,22480,,1299106
+2024-02-21,Receipt INV-1041,Zenith Software Park,Customer receipt,TXN4100065,,27940,1327046
+2024-02-23,Receipt INV-1063,Tiffin subscribers,Customer receipt,TXN4100066,,52110,1379156
+2024-02-25,Material purchase,Bharat Supplies,Materials,TXN4100067,276880,,1102276
+2024-02-25,Receipt INV-1044,Zenith Software Park,Customer receipt,TXN4100068,,26760,1129036
+2024-02-28,Owner drawings and tax,Proprietor,Drawings,TXN4100069,19700,,1109336
+2024-02-28,Receipt INV-1061,City Marriage Hall,Customer receipt,TXN4100070,,49100,1158436
+2024-02-29,Receipt INV-1034,Metro Coaching Classes,Customer receipt,TXN4100071,,61510,1219946
+2024-03-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100072,140520,,1079426
+2024-03-01,Receipt INV-1048,Lakeview Clinic,Customer receipt,TXN4100073,,40940,1120366
+2024-03-02,Receipt INV-1040,Zenith Software Park,Customer receipt,TXN4100074,,37680,1158046
+2024-03-02,Receipt INV-1069,Tiffin subscribers,Customer receipt,TXN4100075,,37890,1195936
+2024-03-03,Receipt INV-1046,City Marriage Hall,Customer receipt,TXN4100076,,46520,1242456
+2024-03-04,Receipt INV-1073,Tiffin subscribers,Customer receipt,TXN4100077,,71250,1313706
+2024-03-05,Kitchen rent,Kitchen rent,Rent,TXN4100078,58619,,1255087
+2024-03-05,Receipt INV-1052,Zenith Software Park,Customer receipt,TXN4100079,,42860,1297947
+2024-03-05,Receipt INV-1056,Lakeview Clinic,Customer receipt,TXN4100080,,31740,1329687
+2024-03-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100081,306280,,1023407
+2024-03-11,Gas and electricity,Gas and electricity,Utilities,TXN4100082,41972,,981435
+2024-03-11,Receipt INV-1060,Zenith Software Park,Customer receipt,TXN4100083,,34770,1016205
+2024-03-13,Receipt INV-1075,City Marriage Hall,Customer receipt,TXN4100084,,15260,1031465
+2024-03-14,Receipt INV-1045,Zenith Software Park,Customer receipt,TXN4100085,,66660,1098125
+2024-03-14,Receipt INV-1062,Zenith Software Park,Customer receipt,TXN4100086,,37530,1135655
+2024-03-14,Receipt INV-1076,City Marriage Hall,Customer receipt,TXN4100087,,29500,1165155
+2024-03-17,Receipt INV-1059,Zenith Software Park,Customer receipt,TXN4100088,,43620,1208775
+2024-03-19,Delivery fuel,Delivery fuel,Logistics,TXN4100089,22167,,1186608
+2024-03-19,Receipt INV-1058,Lakeview Clinic,Customer receipt,TXN4100090,,25560,1212168
+2024-03-20,Receipt INV-1053,Zenith Software Park,Customer receipt,TXN4100091,,75870,1288038
+2024-03-22,Receipt INV-1049,Metro Coaching Classes,Customer receipt,TXN4100092,,62860,1350898
+2024-03-23,Receipt INV-1066,City Marriage Hall,Customer receipt,TXN4100093,,34670,1385568
+2024-03-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100094,250592,,1134976
+2024-03-25,Receipt INV-1064,Lakeview Clinic,Customer receipt,TXN4100095,,43330,1178306
+2024-03-25,Receipt INV-1085,Tiffin subscribers,Customer receipt,TXN4100096,,43150,1221456
+2024-03-26,Receipt INV-1070,Lakeview Clinic,Customer receipt,TXN4100097,,37640,1259096
+2024-03-26,Receipt INV-1072,Zenith Software Park,Customer receipt,TXN4100098,,64890,1323986
+2024-03-27,Receipt INV-1067,Zenith Software Park,Customer receipt,TXN4100099,,34100,1358086
+2024-03-28,Owner drawings and tax,Proprietor,Drawings,TXN4100100,17800,,1340286
+2024-03-29,Receipt INV-1081,City Marriage Hall,Customer receipt,TXN4100101,,23130,1363416
+2024-03-30,Receipt INV-1068,City Marriage Hall,Customer receipt,TXN4100102,,26660,1390076
+2024-04-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100103,142525,,1247551
+2024-04-02,Receipt INV-1077,City Marriage Hall,Customer receipt,TXN4100104,,29750,1277301
+2024-04-05,Kitchen rent,Kitchen rent,Rent,TXN4100105,59564,,1217737
+2024-04-05,Receipt INV-1086,City Marriage Hall,Customer receipt,TXN4100106,,28650,1246387
+2024-04-05,Receipt INV-1091,Tiffin subscribers,Customer receipt,TXN4100107,,36270,1282657
+2024-04-08,Receipt INV-1078,Metro Coaching Classes,Customer receipt,TXN4100108,,56020,1338677
+2024-04-10,Material purchase,Bharat Supplies,Materials,TXN4100109,299242,,1039435
+2024-04-11,Gas and electricity,Gas and electricity,Utilities,TXN4100110,40702,,998733
+2024-04-11,Receipt INV-1088,City Marriage Hall,Customer receipt,TXN4100111,,28960,1027693
+2024-04-14,Receipt INV-1090,City Marriage Hall,Customer receipt,TXN4100112,,37050,1064743
+2024-04-15,Receipt INV-1079,City Marriage Hall,Customer receipt,TXN4100113,,35130,1099873
+2024-04-16,Receipt INV-1074,Zenith Software Park,Customer receipt,TXN4100114,,50260,1150133
+2024-04-17,Receipt INV-1084,Lakeview Clinic,Customer receipt,TXN4100115,,43780,1193913
+2024-04-18,Receipt INV-1080,Lakeview Clinic,Customer receipt,TXN4100116,,39490,1233403
+2024-04-18,Receipt INV-1099,Tiffin subscribers,Customer receipt,TXN4100117,,43960,1277363
+2024-04-19,Delivery fuel,Delivery fuel,Logistics,TXN4100118,22096,,1255267
+2024-04-19,Receipt INV-1065,Metro Coaching Classes,Customer receipt,TXN4100119,,46790,1302057
+2024-04-22,Receipt INV-1071,Metro Coaching Classes,Customer receipt,TXN4100120,,46490,1348547
+2024-04-22,Receipt INV-1082,Zenith Software Park,Customer receipt,TXN4100121,,53410,1401957
+2024-04-23,Receipt INV-1105,Tiffin subscribers,Customer receipt,TXN4100122,,74900,1476857
+2024-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100123,244835,,1232022
+2024-04-28,Owner drawings and tax,Proprietor,Drawings,TXN4100124,17600,,1214422
+2024-04-28,Receipt INV-1102,City Marriage Hall,Customer receipt,TXN4100125,,31170,1245592
+2024-05-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100126,142326,,1103266
+2024-05-03,Receipt INV-1095,Metro Coaching Classes,Customer receipt,TXN4100127,,32760,1136026
+2024-05-04,Receipt INV-1093,Metro Coaching Classes,Customer receipt,TXN4100128,,19540,1155566
+2024-05-04,Receipt INV-1113,Tiffin subscribers,Customer receipt,TXN4100129,,113030,1268596
+2024-05-05,Kitchen rent,Kitchen rent,Rent,TXN4100130,59209,,1209387
+2024-05-05,Receipt INV-1094,Zenith Software Park,Customer receipt,TXN4100131,,53310,1262697
+2024-05-06,Receipt INV-1104,City Marriage Hall,Customer receipt,TXN4100132,,21680,1284377
+2024-05-07,Receipt INV-1097,Zenith Software Park,Customer receipt,TXN4100133,,36380,1320757
+2024-05-08,Receipt INV-1106,City Marriage Hall,Customer receipt,TXN4100134,,35580,1356337
+2024-05-09,Receipt INV-1096,Zenith Software Park,Customer receipt,TXN4100135,,38600,1394937
+2024-05-10,Material purchase,Bharat Supplies,Materials,TXN4100136,320548,,1074389
+2024-05-10,Receipt INV-1098,Zenith Software Park,Customer receipt,TXN4100137,,53610,1127999
+2024-05-10,Receipt INV-1100,Zenith Software Park,Customer receipt,TXN4100138,,64190,1192189
+2024-05-11,Gas and electricity,Gas and electricity,Utilities,TXN4100139,41292,,1150897
+2024-05-11,Receipt INV-1087,Zenith Software Park,Customer receipt,TXN4100140,,56640,1207537
+2024-05-12,Receipt INV-1083,Zenith Software Park,Customer receipt,TXN4100141,,35550,1243087
+2024-05-13,Receipt INV-1109,City Marriage Hall,Customer receipt,TXN4100142,,25010,1268097
+2024-05-14,Receipt INV-1108,City Marriage Hall,Customer receipt,TXN4100143,,35510,1303607
+2024-05-15,Receipt INV-1092,Lakeview Clinic,Customer receipt,TXN4100144,,62050,1365657
+2024-05-16,Receipt INV-1101,Metro Coaching Classes,Customer receipt,TXN4100145,,22130,1387787
+2024-05-18,Receipt INV-1103,Metro Coaching Classes,Customer receipt,TXN4100146,,22400,1410187
+2024-05-19,Delivery fuel,Delivery fuel,Logistics,TXN4100147,22195,,1387992
+2024-05-19,Receipt INV-1118,City Marriage Hall,Customer receipt,TXN4100148,,49560,1437552
+2024-05-22,Receipt INV-1089,Zenith Software Park,Customer receipt,TXN4100149,,64340,1501892
+2024-05-22,Receipt INV-1110,Lakeview Clinic,Customer receipt,TXN4100150,,48680,1550572
+2024-05-24,Receipt INV-1107,City Marriage Hall,Customer receipt,TXN4100151,,20920,1571492
+2024-05-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100152,262266,,1309226
+2024-05-26,Receipt INV-1111,Zenith Software Park,Customer receipt,TXN4100153,,39790,1349016
+2024-05-27,Receipt INV-1112,City Marriage Hall,Customer receipt,TXN4100154,,40190,1389206
+2024-05-27,Receipt INV-1123,City Marriage Hall,Customer receipt,TXN4100155,,37990,1427196
+2024-05-28,Owner drawings and tax,Proprietor,Drawings,TXN4100156,18600,,1408596
+2024-05-28,Receipt INV-1130,Tiffin subscribers,Customer receipt,TXN4100157,,95150,1503746
+2024-05-30,Receipt INV-1114,Lakeview Clinic,Customer receipt,TXN4100158,,19260,1523006
+2024-06-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100159,146098,,1376908
+2024-06-01,Receipt INV-1116,Zenith Software Park,Customer receipt,TXN4100160,,50890,1427798
+2024-06-05,Kitchen rent,Kitchen rent,Rent,TXN4100161,58408,,1369390
+2024-06-09,Receipt INV-1119,Lakeview Clinic,Customer receipt,TXN4100162,,18660,1388050
+2024-06-09,Receipt INV-1135,Tiffin subscribers,Customer receipt,TXN4100163,,59540,1447590
+2024-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100164,292630,,1154960
+2024-06-11,Gas and electricity,Gas and electricity,Utilities,TXN4100165,41025,,1113935
+2024-06-15,Receipt INV-1115,Metro Coaching Classes,Customer receipt,TXN4100166,,35280,1149215
+2024-06-15,Receipt INV-1125,Lakeview Clinic,Customer receipt,TXN4100167,,24270,1173485
+2024-06-16,Receipt INV-1122,Lakeview Clinic,Customer receipt,TXN4100168,,18350,1191835
+2024-06-16,Receipt INV-1124,City Marriage Hall,Customer receipt,TXN4100169,,53330,1245165
+2024-06-19,Delivery fuel,Delivery fuel,Logistics,TXN4100170,22799,,1222366
+2024-06-19,Receipt INV-1126,Zenith Software Park,Customer receipt,TXN4100171,,40700,1263066
+2024-06-21,Receipt INV-1117,Zenith Software Park,Customer receipt,TXN4100172,,59800,1322866
+2024-06-21,Receipt INV-1127,Metro Coaching Classes,Customer receipt,TXN4100173,,25020,1347886
+2024-06-23,Receipt INV-1132,Metro Coaching Classes,Customer receipt,TXN4100174,,26610,1374496
+2024-06-23,Receipt INV-1146,Tiffin subscribers,Customer receipt,TXN4100175,,46230,1420726
+2024-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100176,239425,,1181301
+2024-06-28,Owner drawings and tax,Proprietor,Drawings,TXN4100177,16900,,1164401
+2024-06-29,Receipt INV-1131,Lakeview Clinic,Customer receipt,TXN4100178,,26020,1190421
+2024-06-30,Receipt INV-1120,Zenith Software Park,Customer receipt,TXN4100179,,55620,1246041
+2024-06-30,Receipt INV-1121,Zenith Software Park,Customer receipt,TXN4100180,,28600,1274641
+2024-06-30,Receipt INV-1128,Lakeview Clinic,Customer receipt,TXN4100181,,13450,1288091
+2024-06-30,Receipt INV-1134,City Marriage Hall,Customer receipt,TXN4100182,,42750,1330841
+2024-06-30,Receipt INV-1152,Tiffin subscribers,Customer receipt,TXN4100183,,65850,1396691
+2024-07-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100184,144013,,1252678
+2024-07-03,Receipt INV-1136,Lakeview Clinic,Customer receipt,TXN4100185,,28000,1280678
+2024-07-05,Kitchen rent,Kitchen rent,Rent,TXN4100186,59888,,1220790
+2024-07-05,Receipt INV-1157,Tiffin subscribers,Customer receipt,TXN4100187,,30990,1251780
+2024-07-06,Receipt INV-1129,Zenith Software Park,Customer receipt,TXN4100188,,57140,1308920
+2024-07-06,Receipt INV-1137,Metro Coaching Classes,Customer receipt,TXN4100189,,15040,1323960
+2024-07-08,Receipt INV-1150,City Marriage Hall,Customer receipt,TXN4100190,,46420,1370380
+2024-07-09,Receipt INV-1133,Zenith Software Park,Customer receipt,TXN4100191,,44190,1414570
+2024-07-09,Receipt INV-1141,Zenith Software Park,Customer receipt,TXN4100192,,36930,1451500
+2024-07-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100193,287583,,1163917
+2024-07-10,Receipt INV-1156,City Marriage Hall,Customer receipt,TXN4100194,,59100,1223017
+2024-07-10,Receipt INV-1160,Tiffin subscribers,Customer receipt,TXN4100195,,24520,1247537
+2024-07-11,Gas and electricity,Gas and electricity,Utilities,TXN4100196,41101,,1206436
+2024-07-11,Receipt INV-1140,City Marriage Hall,Customer receipt,TXN4100197,,39270,1245706
+2024-07-11,Receipt INV-1162,Tiffin subscribers,Customer receipt,TXN4100198,,31860,1277566
+2024-07-14,Receipt INV-1142,Lakeview Clinic,Customer receipt,TXN4100199,,20890,1298456
+2024-07-14,Receipt INV-1144,Zenith Software Park,Customer receipt,TXN4100200,,43990,1342446
+2024-07-14,Receipt INV-1154,City Marriage Hall,Customer receipt,TXN4100201,,35150,1377596
+2024-07-17,Receipt INV-1138,Zenith Software Park,Customer receipt,TXN4100202,,60530,1438126
+2024-07-17,Receipt INV-1143,Lakeview Clinic,Customer receipt,TXN4100203,,26930,1465056
+2024-07-17,Receipt INV-1166,Tiffin subscribers,Customer receipt,TXN4100204,,28190,1493246
+2024-07-17,Receipt INV-1167,Tiffin subscribers,Customer receipt,TXN4100205,,23630,1516876
+2024-07-19,Delivery fuel,Delivery fuel,Logistics,TXN4100206,22798,,1494078
+2024-07-21,Receipt INV-1147,Zenith Software Park,Customer receipt,TXN4100207,,32640,1526718
+2024-07-23,Receipt INV-1149,Zenith Software Park,Customer receipt,TXN4100208,,58770,1585488
+2024-07-24,Receipt INV-1168,Tiffin subscribers,Customer receipt,TXN4100209,,25530,1611018
+2024-07-25,Material purchase,Bharat Supplies,Materials,TXN4100210,235295,,1375723
+2024-07-26,Receipt INV-1148,City Marriage Hall,Customer receipt,TXN4100211,,27660,1403383
+2024-07-28,Owner drawings and tax,Proprietor,Drawings,TXN4100212,16700,,1386683
+2024-07-28,Receipt INV-1155,Zenith Software Park,Customer receipt,TXN4100213,,28130,1414813
+2024-07-28,Receipt INV-1174,Tiffin subscribers,Customer receipt,TXN4100214,,32050,1446863
+2024-07-29,Receipt INV-1139,Metro Coaching Classes,Customer receipt,TXN4100215,,30980,1477843
+2024-07-29,Receipt INV-1145,Lakeview Clinic,Customer receipt,TXN4100216,,33960,1511803
+2024-07-31,Receipt INV-1153,Metro Coaching Classes,Customer receipt,TXN4100217,,31210,1543013
+2024-08-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100218,143369,,1399644
+2024-08-05,Kitchen rent,Kitchen rent,Rent,TXN4100219,59278,,1340366
+2024-08-05,Receipt INV-1158,Lakeview Clinic,Customer receipt,TXN4100220,,24820,1365186
+2024-08-07,Receipt INV-1151,Metro Coaching Classes,Customer receipt,TXN4100221,,19320,1384506
+2024-08-07,Receipt INV-1164,Zenith Software Park,Customer receipt,TXN4100222,,56210,1440716
+2024-08-07,Receipt INV-1171,City Marriage Hall,Customer receipt,TXN4100223,,36990,1477706
+2024-08-07,Receipt INV-1179,Tiffin subscribers,Customer receipt,TXN4100224,,46900,1524606
+2024-08-08,Receipt INV-1159,Metro Coaching Classes,Customer receipt,TXN4100225,,77470,1602076
+2024-08-08,Receipt INV-1161,Zenith Software Park,Customer receipt,TXN4100226,,42680,1644756
+2024-08-08,Receipt INV-1165,Zenith Software Park,Customer receipt,TXN4100227,,26570,1671326
+2024-08-08,Receipt INV-1169,City Marriage Hall,Customer receipt,TXN4100228,,78000,1749326
+2024-08-09,Receipt INV-1163,Zenith Software Park,Customer receipt,TXN4100229,,53790,1803116
+2024-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100230,291117,,1511999
+2024-08-11,Gas and electricity,Gas and electricity,Utilities,TXN4100231,42031,,1469968
+2024-08-11,Receipt INV-1182,Tiffin subscribers,Customer receipt,TXN4100232,,48500,1518468
+2024-08-17,Receipt INV-1178,City Marriage Hall,Customer receipt,TXN4100233,,45270,1563738
+2024-08-18,Receipt INV-1170,Lakeview Clinic,Customer receipt,TXN4100234,,22800,1586538
+2024-08-19,Delivery fuel,Delivery fuel,Logistics,TXN4100235,22134,,1564404
+2024-08-19,Receipt INV-1191,Tiffin subscribers,Customer receipt,TXN4100236,,27820,1592224
+2024-08-22,Receipt INV-1172,Zenith Software Park,Customer receipt,TXN4100237,,32560,1624784
+2024-08-24,Receipt INV-1176,Lakeview Clinic,Customer receipt,TXN4100238,,19210,1643994
+2024-08-25,Material purchase,Bharat Supplies,Materials,TXN4100239,238186,,1405808
+2024-08-26,Receipt INV-1185,City Marriage Hall,Customer receipt,TXN4100240,,43510,1449318
+2024-08-27,Receipt INV-1175,Lakeview Clinic,Customer receipt,TXN4100241,,26360,1475678
+2024-08-27,Receipt INV-1177,Zenith Software Park,Customer receipt,TXN4100242,,35460,1511138
+2024-08-27,Receipt INV-1184,City Marriage Hall,Customer receipt,TXN4100243,,36710,1547848
+2024-08-28,Owner drawings and tax,Proprietor,Drawings,TXN4100244,17200,,1530648
+2024-08-30,Receipt INV-1197,Tiffin subscribers,Customer receipt,TXN4100245,,57320,1587968
+2024-09-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100246,148017,,1439951
+2024-09-02,Receipt INV-1180,Lakeview Clinic,Customer receipt,TXN4100247,,59700,1499651
+2024-09-02,Receipt INV-1201,Tiffin subscribers,Customer receipt,TXN4100248,,30790,1530441
+2024-09-04,Receipt INV-1183,Zenith Software Park,Customer receipt,TXN4100249,,57390,1587831
+2024-09-05,Kitchen rent,Kitchen rent,Rent,TXN4100250,58834,,1528997
+2024-09-07,Receipt INV-1173,Zenith Software Park,Customer receipt,TXN4100251,,55670,1584667
+2024-09-08,Receipt INV-1194,City Marriage Hall,Customer receipt,TXN4100252,,41560,1626227
+2024-09-09,Receipt INV-1181,Metro Coaching Classes,Customer receipt,TXN4100253,,11110,1637337
+2024-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100254,321834,,1315503
+2024-09-11,Gas and electricity,Gas and electricity,Utilities,TXN4100255,42060,,1273443
+2024-09-11,Receipt INV-1188,Lakeview Clinic,Customer receipt,TXN4100256,,45480,1318923
+2024-09-14,Receipt INV-1190,City Marriage Hall,Customer receipt,TXN4100257,,47000,1365923
+2024-09-15,Receipt INV-1212,Tiffin subscribers,Customer receipt,TXN4100258,,31460,1397383
+2024-09-16,Receipt INV-1187,Zenith Software Park,Customer receipt,TXN4100259,,51540,1448923
+2024-09-17,Receipt INV-1214,Tiffin subscribers,Customer receipt,TXN4100260,,27920,1476843
+2024-09-18,Receipt INV-1215,Tiffin subscribers,Customer receipt,TXN4100261,,29790,1506633
+2024-09-19,Delivery fuel,Delivery fuel,Logistics,TXN4100262,22164,,1484469
+2024-09-20,Receipt INV-1193,Zenith Software Park,Customer receipt,TXN4100263,,40580,1525049
+2024-09-20,Receipt INV-1209,City Marriage Hall,Customer receipt,TXN4100264,,58080,1583129
+2024-09-21,Receipt INV-1217,Tiffin subscribers,Customer receipt,TXN4100265,,37520,1620649
+2024-09-24,Receipt INV-1198,Zenith Software Park,Customer receipt,TXN4100266,,49620,1670269
+2024-09-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100267,263318,,1406951
+2024-09-28,Owner drawings and tax,Proprietor,Drawings,TXN4100268,17900,,1389051
+2024-09-30,Receipt INV-1200,City Marriage Hall,Customer receipt,TXN4100269,,78540,1467591
+2024-10-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100270,147933,,1319658
+2024-10-01,Receipt INV-1204,Zenith Software Park,Customer receipt,TXN4100271,,39370,1359028
+2024-10-02,Receipt INV-1186,Metro Coaching Classes,Customer receipt,TXN4100272,,22550,1381578
+2024-10-02,Receipt INV-1203,Metro Coaching Classes,Customer receipt,TXN4100273,,31850,1413428
+2024-10-02,Receipt INV-1207,Metro Coaching Classes,Customer receipt,TXN4100274,,18840,1432268
+2024-10-02,Receipt INV-1223,Tiffin subscribers,Customer receipt,TXN4100275,,108330,1540598
+2024-10-05,Kitchen rent,Kitchen rent,Rent,TXN4100276,59070,,1481528
+2024-10-07,Receipt INV-1189,Metro Coaching Classes,Customer receipt,TXN4100277,,18910,1500438
+2024-10-07,Receipt INV-1208,Zenith Software Park,Customer receipt,TXN4100278,,33240,1533678
+2024-10-08,Receipt INV-1195,Zenith Software Park,Customer receipt,TXN4100279,,32420,1566098
+2024-10-08,Receipt INV-1211,Lakeview Clinic,Customer receipt,TXN4100280,,50600,1616698
+2024-10-10,Material purchase,Bharat Supplies,Materials,TXN4100281,356432,,1260266
+2024-10-11,Gas and electricity,Gas and electricity,Utilities,TXN4100282,41995,,1218271
+2024-10-11,Receipt INV-1192,Metro Coaching Classes,Customer receipt,TXN4100283,,22780,1241051
+2024-10-11,Receipt INV-1202,Lakeview Clinic,Customer receipt,TXN4100284,,38700,1279751
+2024-10-12,Receipt INV-1213,Lakeview Clinic,Customer receipt,TXN4100285,,51040,1330791
+2024-10-14,Receipt INV-1196,Metro Coaching Classes,Customer receipt,TXN4100286,,17400,1348191
+2024-10-15,Receipt INV-1216,Zenith Software Park,Customer receipt,TXN4100287,,42850,1391041
+2024-10-16,Receipt INV-1210,City Marriage Hall,Customer receipt,TXN4100288,,86790,1477831
+2024-10-16,Receipt INV-1222,City Marriage Hall,Customer receipt,TXN4100289,,67750,1545581
+2024-10-18,Receipt INV-1199,Zenith Software Park,Customer receipt,TXN4100290,,28120,1573701
+2024-10-19,Delivery fuel,Delivery fuel,Logistics,TXN4100291,22730,,1550971
+2024-10-19,Receipt INV-1218,Zenith Software Park,Customer receipt,TXN4100292,,30840,1581811
+2024-10-23,Receipt INV-1206,Metro Coaching Classes,Customer receipt,TXN4100293,,27360,1609171
+2024-10-23,Receipt INV-1234,City Marriage Hall,Customer receipt,TXN4100294,,79900,1689071
+2024-10-24,Receipt INV-1240,Tiffin subscribers,Customer receipt,TXN4100295,,114770,1803841
+2024-10-25,Material purchase,Bharat Supplies,Materials,TXN4100296,291627,,1512214
+2024-10-26,Receipt INV-1220,Zenith Software Park,Customer receipt,TXN4100297,,51660,1563874
+2024-10-26,Receipt INV-1237,City Marriage Hall,Customer receipt,TXN4100298,,60720,1624594
+2024-10-27,Receipt INV-1219,Zenith Software Park,Customer receipt,TXN4100299,,53760,1678354
+2024-10-28,Owner drawings and tax,Proprietor,Drawings,TXN4100300,19400,,1658954
+2024-10-29,Receipt INV-1205,Metro Coaching Classes,Customer receipt,TXN4100301,,18320,1677274
+2024-10-31,Receipt INV-1221,Zenith Software Park,Customer receipt,TXN4100302,,30280,1707554
+2024-11-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100303,145180,,1562374
+2024-11-02,Receipt INV-1229,Metro Coaching Classes,Customer receipt,TXN4100304,,17300,1579674
+2024-11-03,Receipt INV-1245,Tiffin subscribers,Customer receipt,TXN4100305,,157640,1737314
+2024-11-05,Kitchen rent,Kitchen rent,Rent,TXN4100306,60318,,1676996
+2024-11-07,Receipt INV-1224,Lakeview Clinic,Customer receipt,TXN4100307,,29970,1706966
+2024-11-08,Receipt INV-1232,Zenith Software Park,Customer receipt,TXN4100308,,39710,1746676
+2024-11-09,Receipt INV-1231,Zenith Software Park,Customer receipt,TXN4100309,,28630,1775306
+2024-11-10,Material purchase,Bharat Supplies,Materials,TXN4100310,366893,,1408413
+2024-11-11,Gas and electricity,Gas and electricity,Utilities,TXN4100311,41848,,1366565
+2024-11-13,Receipt INV-1227,Lakeview Clinic,Customer receipt,TXN4100312,,28650,1395215
+2024-11-13,Receipt INV-1244,City Marriage Hall,Customer receipt,TXN4100313,,35010,1430225
+2024-11-14,Receipt INV-1228,Zenith Software Park,Customer receipt,TXN4100314,,30350,1460575
+2024-11-16,Receipt INV-1248,City Marriage Hall,Customer receipt,TXN4100315,,33640,1494215
+2024-11-19,Delivery fuel,Delivery fuel,Logistics,TXN4100316,22687,,1471528
+2024-11-20,Receipt INV-1241,Lakeview Clinic,Customer receipt,TXN4100317,,42380,1513908
+2024-11-21,Receipt INV-1251,City Marriage Hall,Customer receipt,TXN4100318,,42370,1556278
+2024-11-22,Receipt INV-1226,Zenith Software Park,Customer receipt,TXN4100319,,31630,1587908
+2024-11-23,Receipt INV-1225,Metro Coaching Classes,Customer receipt,TXN4100320,,17710,1605618
+2024-11-25,Material purchase,Bharat Supplies,Materials,TXN4100321,300185,,1305433
+2024-11-26,Receipt INV-1246,Lakeview Clinic,Customer receipt,TXN4100322,,25910,1331343
+2024-11-27,Receipt INV-1243,Zenith Software Park,Customer receipt,TXN4100323,,28970,1360313
+2024-11-28,Owner drawings and tax,Proprietor,Drawings,TXN4100324,19800,,1340513
+2024-11-28,Receipt INV-1242,Lakeview Clinic,Customer receipt,TXN4100325,,39300,1379813
+2024-11-29,Receipt INV-1230,Zenith Software Park,Customer receipt,TXN4100326,,38480,1418293
+2024-11-29,Receipt INV-1238,Zenith Software Park,Customer receipt,TXN4100327,,41210,1459503
+2024-11-30,Receipt INV-1233,Zenith Software Park,Customer receipt,TXN4100328,,31550,1491053
+2024-12-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100329,148117,,1342936
+2024-12-01,Receipt INV-1239,Zenith Software Park,Customer receipt,TXN4100330,,29950,1372886
+2024-12-01,Receipt INV-1256,City Marriage Hall,Customer receipt,TXN4100331,,44860,1417746
+2024-12-02,Receipt INV-1267,Tiffin subscribers,Customer receipt,TXN4100332,,49150,1466896
+2024-12-03,Receipt INV-1236,Metro Coaching Classes,Customer receipt,TXN4100333,,27140,1494036
+2024-12-04,Receipt INV-1249,Lakeview Clinic,Customer receipt,TXN4100334,,18390,1512426
+2024-12-05,Kitchen rent,Kitchen rent,Rent,TXN4100335,59935,,1452491
+2024-12-06,Receipt INV-1250,City Marriage Hall,Customer receipt,TXN4100336,,47380,1499871
+2024-12-06,Receipt INV-1270,Tiffin subscribers,Customer receipt,TXN4100337,,46880,1546751
+2024-12-08,Receipt INV-1235,Metro Coaching Classes,Customer receipt,TXN4100338,,33040,1579791
+2024-12-08,Receipt INV-1271,Tiffin subscribers,Customer receipt,TXN4100339,,52910,1632701
+2024-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100340,356104,,1276597
+2024-12-11,Gas and electricity,Gas and electricity,Utilities,TXN4100341,41664,,1234933
+2024-12-14,Receipt INV-1254,Zenith Software Park,Customer receipt,TXN4100342,,32350,1267283
+2024-12-14,Receipt INV-1259,Zenith Software Park,Customer receipt,TXN4100343,,33180,1300463
+2024-12-17,Receipt INV-1253,Metro Coaching Classes,Customer receipt,TXN4100344,,57080,1357543
+2024-12-17,Receipt INV-1255,Lakeview Clinic,Customer receipt,TXN4100345,,23740,1381283
+2024-12-17,Receipt INV-1278,Tiffin subscribers,Customer receipt,TXN4100346,,30910,1412193
+2024-12-19,Delivery fuel,Delivery fuel,Logistics,TXN4100347,23160,,1389033
+2024-12-19,Receipt INV-1252,Lakeview Clinic,Customer receipt,TXN4100348,,19730,1408763
+2024-12-24,Receipt INV-1265,Zenith Software Park,Customer receipt,TXN4100349,,35380,1444143
+2024-12-25,Material purchase,Bharat Supplies,Materials,TXN4100350,291358,,1152785
+2024-12-25,Receipt INV-1247,Metro Coaching Classes,Customer receipt,TXN4100351,,67340,1220125
+2024-12-25,Receipt INV-1262,Zenith Software Park,Customer receipt,TXN4100352,,46640,1266765
+2024-12-27,Receipt INV-1261,Zenith Software Park,Customer receipt,TXN4100353,,45090,1311855
+2024-12-27,Receipt INV-1263,City Marriage Hall,Customer receipt,TXN4100354,,36740,1348595
+2024-12-27,Receipt INV-1266,City Marriage Hall,Customer receipt,TXN4100355,,56030,1404625
+2024-12-28,Owner drawings and tax,Proprietor,Drawings,TXN4100356,19500,,1385125
+2024-12-28,Receipt INV-1264,Lakeview Clinic,Customer receipt,TXN4100357,,34760,1419885
+2024-12-28,Receipt INV-1268,Lakeview Clinic,Customer receipt,TXN4100358,,52020,1471905
+2024-12-29,Receipt INV-1269,Metro Coaching Classes,Customer receipt,TXN4100359,,46220,1518125
+2024-12-30,Receipt INV-1272,Zenith Software Park,Customer receipt,TXN4100360,,42980,1561105
+2025-01-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100361,147410,,1413695
+2025-01-02,Receipt INV-1260,Zenith Software Park,Customer receipt,TXN4100362,,59840,1473535
+2025-01-04,Receipt INV-1258,Zenith Software Park,Customer receipt,TXN4100363,,57610,1531145
+2025-01-05,Kitchen rent,Kitchen rent,Rent,TXN4100364,59264,,1471881
+2025-01-05,Receipt INV-1289,Tiffin subscribers,Customer receipt,TXN4100365,,49120,1521001
+2025-01-06,Receipt INV-1257,Zenith Software Park,Customer receipt,TXN4100366,,40850,1561851
+2025-01-07,Receipt INV-1273,Zenith Software Park,Customer receipt,TXN4100367,,23750,1585601
+2025-01-08,Receipt INV-1275,Zenith Software Park,Customer receipt,TXN4100368,,25180,1610781
+2025-01-09,Receipt INV-1285,City Marriage Hall,Customer receipt,TXN4100369,,40110,1650891
+2025-01-10,Material purchase,Bharat Supplies,Materials,TXN4100370,334700,,1316191
+2025-01-10,Receipt INV-1277,Lakeview Clinic,Customer receipt,TXN4100371,,56700,1372891
+2025-01-10,Receipt INV-1293,Tiffin subscribers,Customer receipt,TXN4100372,,44200,1417091
+2025-01-10,Receipt INV-1295,Tiffin subscribers,Customer receipt,TXN4100373,,37580,1454671
+2025-01-11,Gas and electricity,Gas and electricity,Utilities,TXN4100374,42118,,1412553
+2025-01-11,Receipt INV-1274,Zenith Software Park,Customer receipt,TXN4100375,,29450,1442003
+2025-01-13,Receipt INV-1279,City Marriage Hall,Customer receipt,TXN4100376,,32460,1474463
+2025-01-14,Receipt INV-1281,Zenith Software Park,Customer receipt,TXN4100377,,48950,1523413
+2025-01-19,Delivery fuel,Delivery fuel,Logistics,TXN4100378,23044,,1500369
+2025-01-19,Receipt INV-1283,Lakeview Clinic,Customer receipt,TXN4100379,,57740,1558109
+2025-01-19,Receipt INV-1284,Zenith Software Park,Customer receipt,TXN4100380,,23990,1582099
+2025-01-22,Receipt INV-1280,City Marriage Hall,Customer receipt,TXN4100381,,73520,1655619
+2025-01-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100382,273845,,1381774
+2025-01-26,Receipt INV-1287,Zenith Software Park,Customer receipt,TXN4100383,,43560,1425334
+2025-01-26,Receipt INV-1305,Tiffin subscribers,Customer receipt,TXN4100384,,25810,1451144
+2025-01-27,Receipt INV-1276,Zenith Software Park,Customer receipt,TXN4100385,,38940,1490084
+2025-01-27,Receipt INV-1307,Tiffin subscribers,Customer receipt,TXN4100386,,37540,1527624
+2025-01-28,Owner drawings and tax,Proprietor,Drawings,TXN4100387,18500,,1509124
+2025-01-31,Receipt INV-1288,City Marriage Hall,Customer receipt,TXN4100388,,109930,1619054
+2025-02-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100389,146916,,1472138
+2025-02-03,Receipt INV-1311,Tiffin subscribers,Customer receipt,TXN4100390,,23640,1495778
+2025-02-05,Kitchen rent,Kitchen rent,Rent,TXN4100391,59631,,1436147
+2025-02-06,Receipt INV-1291,Metro Coaching Classes,Customer receipt,TXN4100392,,35290,1471437
+2025-02-09,Receipt INV-1286,Zenith Software Park,Customer receipt,TXN4100393,,49590,1521027
+2025-02-09,Receipt INV-1314,Tiffin subscribers,Customer receipt,TXN4100394,,28020,1549047
+2025-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100395,343700,,1205347
+2025-02-10,Receipt INV-1315,Tiffin subscribers,Customer receipt,TXN4100396,,16890,1222237
+2025-02-11,Gas and electricity,Gas and electricity,Utilities,TXN4100397,42430,,1179807
+2025-02-11,Receipt INV-1282,Metro Coaching Classes,Customer receipt,TXN4100398,,63340,1243147
+2025-02-11,Receipt INV-1290,Lakeview Clinic,Customer receipt,TXN4100399,,37020,1280167
+2025-02-13,Receipt INV-1292,Lakeview Clinic,Customer receipt,TXN4100400,,40360,1320527
+2025-02-14,Receipt INV-1318,Tiffin subscribers,Customer receipt,TXN4100401,,16140,1336667
+2025-02-15,Receipt INV-1310,City Marriage Hall,Customer receipt,TXN4100402,,46290,1382957
+2025-02-16,Receipt INV-1297,Zenith Software Park,Customer receipt,TXN4100403,,53580,1436537
+2025-02-16,Receipt INV-1301,Metro Coaching Classes,Customer receipt,TXN4100404,,21670,1458207
+2025-02-16,Receipt INV-1322,Tiffin subscribers,Customer receipt,TXN4100405,,34630,1492837
+2025-02-17,Receipt INV-1303,Zenith Software Park,Customer receipt,TXN4100406,,50910,1543747
+2025-02-17,Receipt INV-1323,Tiffin subscribers,Customer receipt,TXN4100407,,23250,1566997
+2025-02-18,Receipt INV-1299,Lakeview Clinic,Customer receipt,TXN4100408,,22570,1589567
+2025-02-19,Delivery fuel,Delivery fuel,Logistics,TXN4100409,22682,,1566885
+2025-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100410,281209,,1285676
+2025-02-25,Receipt INV-1294,Zenith Software Park,Customer receipt,TXN4100411,,30340,1316016
+2025-02-25,Receipt INV-1300,Lakeview Clinic,Customer receipt,TXN4100412,,18400,1334416
+2025-02-25,Receipt INV-1309,Zenith Software Park,Customer receipt,TXN4100413,,79200,1413616
+2025-02-26,Receipt INV-1296,Metro Coaching Classes,Customer receipt,TXN4100414,,21250,1434866
+2025-02-26,Receipt INV-1327,Tiffin subscribers,Customer receipt,TXN4100415,,25190,1460056
+2025-02-27,Receipt INV-1298,Zenith Software Park,Customer receipt,TXN4100416,,41320,1501376
+2025-02-27,Receipt INV-1308,City Marriage Hall,Customer receipt,TXN4100417,,64050,1565426
+2025-02-28,Owner drawings and tax,Proprietor,Drawings,TXN4100418,18800,,1546626
+2025-03-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100419,146692,,1399934
+2025-03-02,Receipt INV-1312,Lakeview Clinic,Customer receipt,TXN4100420,,33770,1433704
+2025-03-04,Receipt INV-1304,Zenith Software Park,Customer receipt,TXN4100421,,47730,1481434
+2025-03-04,Receipt INV-1324,City Marriage Hall,Customer receipt,TXN4100422,,34090,1515524
+2025-03-04,Receipt INV-1333,Tiffin subscribers,Customer receipt,TXN4100423,,47570,1563094
+2025-03-05,Kitchen rent,Kitchen rent,Rent,TXN4100424,61822,,1501272
+2025-03-07,Receipt INV-1302,Zenith Software Park,Customer receipt,TXN4100425,,47060,1548332
+2025-03-07,Receipt INV-1317,Metro Coaching Classes,Customer receipt,TXN4100426,,39760,1588092
+2025-03-08,Receipt INV-1313,Metro Coaching Classes,Customer receipt,TXN4100427,,31530,1619622
+2025-03-08,Receipt INV-1319,City Marriage Hall,Customer receipt,TXN4100428,,59430,1679052
+2025-03-10,Material purchase,Bharat Supplies,Materials,TXN4100429,335448,,1343604
+2025-03-11,Gas and electricity,Gas and electricity,Utilities,TXN4100430,43725,,1299879
+2025-03-11,Receipt INV-1320,Zenith Software Park,Customer receipt,TXN4100431,,51170,1351049
+2025-03-12,Receipt INV-1316,Lakeview Clinic,Customer receipt,TXN4100432,,51260,1402309
+2025-03-13,Receipt INV-1306,Zenith Software Park,Customer receipt,TXN4100433,,47570,1449879
+2025-03-13,Receipt INV-1328,City Marriage Hall,Customer receipt,TXN4100434,,66530,1516409
+2025-03-13,Receipt INV-1332,City Marriage Hall,Customer receipt,TXN4100435,,19270,1535679
+2025-03-13,Receipt INV-1339,Tiffin subscribers,Customer receipt,TXN4100436,,72460,1608139
+2025-03-15,Receipt INV-1342,Tiffin subscribers,Customer receipt,TXN4100437,,69280,1677419
+2025-03-17,Receipt INV-1326,Zenith Software Park,Customer receipt,TXN4100438,,63960,1741379
+2025-03-18,Receipt INV-1325,Lakeview Clinic,Customer receipt,TXN4100439,,46970,1788349
+2025-03-19,Delivery fuel,Delivery fuel,Logistics,TXN4100440,22570,,1765779
+2025-03-22,Receipt INV-1329,Metro Coaching Classes,Customer receipt,TXN4100441,,39730,1805509
+2025-03-22,Receipt INV-1337,City Marriage Hall,Customer receipt,TXN4100442,,27130,1832639
+2025-03-25,Material purchase,Bharat Supplies,Materials,TXN4100443,274457,,1558182
+2025-03-25,Receipt INV-1330,Zenith Software Park,Customer receipt,TXN4100444,,77870,1636052
+2025-03-28,Owner drawings and tax,Proprietor,Drawings,TXN4100445,18100,,1617952
+2025-03-29,Receipt INV-1334,Lakeview Clinic,Customer receipt,TXN4100446,,90840,1708792
+2025-03-30,Receipt INV-1336,Zenith Software Park,Customer receipt,TXN4100447,,62700,1771492
+2025-03-30,Receipt INV-1348,City Marriage Hall,Customer receipt,TXN4100448,,17320,1788812
+2025-03-31,Receipt INV-1321,Zenith Software Park,Customer receipt,TXN4100449,,48400,1837212
+2025-04-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100450,146259,,1690953
+2025-04-01,Receipt INV-1335,Metro Coaching Classes,Customer receipt,TXN4100451,,20740,1711693
+2025-04-05,Kitchen rent,Kitchen rent,Rent,TXN4100452,60345,,1651348
+2025-04-07,Receipt INV-1355,Tiffin subscribers,Customer receipt,TXN4100453,,63050,1714398
+2025-04-08,Receipt INV-1331,Zenith Software Park,Customer receipt,TXN4100454,,59660,1774058
+2025-04-09,Receipt INV-1338,Metro Coaching Classes,Customer receipt,TXN4100455,,40720,1814778
+2025-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100456,324486,,1490292
+2025-04-10,Receipt INV-1351,City Marriage Hall,Customer receipt,TXN4100457,,20320,1510612
+2025-04-11,Gas and electricity,Gas and electricity,Utilities,TXN4100458,42334,,1468278
+2025-04-12,Receipt INV-1340,City Marriage Hall,Customer receipt,TXN4100459,,21010,1489288
+2025-04-12,Receipt INV-1345,Zenith Software Park,Customer receipt,TXN4100460,,57310,1546598
+2025-04-16,Receipt INV-1343,City Marriage Hall,Customer receipt,TXN4100461,,28440,1575038
+2025-04-16,Receipt INV-1347,Zenith Software Park,Customer receipt,TXN4100462,,30840,1605878
+2025-04-17,Receipt INV-1361,Tiffin subscribers,Customer receipt,TXN4100463,,36880,1642758
+2025-04-18,Receipt INV-1346,City Marriage Hall,Customer receipt,TXN4100464,,27680,1670438
+2025-04-19,Delivery fuel,Delivery fuel,Logistics,TXN4100465,23195,,1647243
+2025-04-19,Receipt INV-1344,Metro Coaching Classes,Customer receipt,TXN4100466,,23620,1670863
+2025-04-20,Receipt INV-1352,Zenith Software Park,Customer receipt,TXN4100467,,58030,1728893
+2025-04-22,Receipt INV-1350,City Marriage Hall,Customer receipt,TXN4100468,,29290,1758183
+2025-04-23,Receipt INV-1368,Tiffin subscribers,Customer receipt,TXN4100469,,30720,1788903
+2025-04-24,Receipt INV-1349,City Marriage Hall,Customer receipt,TXN4100470,,26950,1815853
+2025-04-24,Receipt INV-1369,Tiffin subscribers,Customer receipt,TXN4100471,,39720,1855573
+2025-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100472,265488,,1590085
+2025-04-25,Receipt INV-1341,Zenith Software Park,Customer receipt,TXN4100473,,51880,1641965
+2025-04-27,Receipt INV-1360,City Marriage Hall,Customer receipt,TXN4100474,,40500,1682465
+2025-04-28,Owner drawings and tax,Proprietor,Drawings,TXN4100475,17300,,1665165
+2025-05-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100476,148992,,1516173
+2025-05-03,Receipt INV-1358,Metro Coaching Classes,Customer receipt,TXN4100477,,27090,1543263
+2025-05-03,Receipt INV-1366,City Marriage Hall,Customer receipt,TXN4100478,,19480,1562743
+2025-05-04,Receipt INV-1354,City Marriage Hall,Customer receipt,TXN4100479,,20940,1583683
+2025-05-04,Receipt INV-1364,City Marriage Hall,Customer receipt,TXN4100480,,32890,1616573
+2025-05-05,Kitchen rent,Kitchen rent,Rent,TXN4100481,60548,,1556025
+2025-05-05,Receipt INV-1353,Zenith Software Park,Customer receipt,TXN4100482,,41380,1597405
+2025-05-05,Receipt INV-1367,City Marriage Hall,Customer receipt,TXN4100483,,21510,1618915
+2025-05-06,Receipt INV-1357,Metro Coaching Classes,Customer receipt,TXN4100484,,36600,1655515
+2025-05-06,Receipt INV-1377,Tiffin subscribers,Customer receipt,TXN4100485,,27270,1682785
+2025-05-09,Receipt INV-1359,Zenith Software Park,Customer receipt,TXN4100486,,41080,1723865
+2025-05-10,Material purchase,Bharat Supplies,Materials,TXN4100487,324748,,1399117
+2025-05-11,Gas and electricity,Gas and electricity,Utilities,TXN4100488,43306,,1355811
+2025-05-11,Receipt INV-1372,City Marriage Hall,Customer receipt,TXN4100489,,25900,1381711
+2025-05-13,Receipt INV-1363,Zenith Software Park,Customer receipt,TXN4100490,,54340,1436051
+2025-05-14,Receipt INV-1385,Tiffin subscribers,Customer receipt,TXN4100491,,30090,1466141
+2025-05-17,Receipt INV-1356,Lakeview Clinic,Customer receipt,TXN4100492,,127020,1593161
+2025-05-18,Receipt INV-1371,City Marriage Hall,Customer receipt,TXN4100493,,33360,1626521
+2025-05-19,Delivery fuel,Delivery fuel,Logistics,TXN4100494,22918,,1603603
+2025-05-20,Receipt INV-1365,Metro Coaching Classes,Customer receipt,TXN4100495,,16480,1620083
+2025-05-22,Receipt INV-1370,Zenith Software Park,Customer receipt,TXN4100496,,38740,1658823
+2025-05-23,Receipt INV-1374,Metro Coaching Classes,Customer receipt,TXN4100497,,16630,1675453
+2025-05-24,Receipt INV-1388,City Marriage Hall,Customer receipt,TXN4100498,,59790,1735243
+2025-05-25,Material purchase,Bharat Supplies,Materials,TXN4100499,265703,,1469540
+2025-05-25,Receipt INV-1390,Tiffin subscribers,Customer receipt,TXN4100500,,47820,1517360
+2025-05-28,Owner drawings and tax,Proprietor,Drawings,TXN4100501,17900,,1499460
+2025-05-29,Receipt INV-1393,Tiffin subscribers,Customer receipt,TXN4100502,,42940,1542400
+2025-05-30,Receipt INV-1395,Tiffin subscribers,Customer receipt,TXN4100503,,31140,1573540
+2025-05-31,Receipt INV-1378,Lakeview Clinic,Customer receipt,TXN4100504,,44050,1617590
+2025-06-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100505,147226,,1470364
+2025-06-01,Receipt INV-1376,City Marriage Hall,Customer receipt,TXN4100506,,78880,1549244
+2025-06-02,Receipt INV-1362,Zenith Software Park,Customer receipt,TXN4100507,,42030,1591274
+2025-06-02,Receipt INV-1399,Tiffin subscribers,Customer receipt,TXN4100508,,43380,1634654
+2025-06-05,Kitchen rent,Kitchen rent,Rent,TXN4100509,60578,,1574076
+2025-06-05,Receipt INV-1380,Lakeview Clinic,Customer receipt,TXN4100510,,22700,1596776
+2025-06-05,Receipt INV-1402,Tiffin subscribers,Customer receipt,TXN4100511,,34010,1630786
+2025-06-05,Receipt INV-1403,Tiffin subscribers,Customer receipt,TXN4100512,,43930,1674716
+2025-06-07,Receipt INV-1382,City Marriage Hall,Customer receipt,TXN4100513,,85540,1760256
+2025-06-08,Receipt INV-1406,Tiffin subscribers,Customer receipt,TXN4100514,,21020,1781276
+2025-06-09,Receipt INV-1409,Tiffin subscribers,Customer receipt,TXN4100515,,36440,1817716
+2025-06-10,Material purchase,Bharat Supplies,Materials,TXN4100516,304599,,1513117
+2025-06-10,Receipt INV-1381,Metro Coaching Classes,Customer receipt,TXN4100517,,19390,1532507
+2025-06-11,Gas and electricity,Gas and electricity,Utilities,TXN4100518,43318,,1489189
+2025-06-12,Receipt INV-1383,Zenith Software Park,Customer receipt,TXN4100519,,74910,1564099
+2025-06-13,Receipt INV-1384,Lakeview Clinic,Customer receipt,TXN4100520,,49710,1613809
+2025-06-13,Receipt INV-1386,Metro Coaching Classes,Customer receipt,TXN4100521,,19840,1633649
+2025-06-14,Receipt INV-1373,Zenith Software Park,Customer receipt,TXN4100522,,61140,1694789
+2025-06-14,Receipt INV-1375,Zenith Software Park,Customer receipt,TXN4100523,,39990,1734779
+2025-06-15,Receipt INV-1398,City Marriage Hall,Customer receipt,TXN4100524,,32300,1767079
+2025-06-17,Receipt INV-1389,Metro Coaching Classes,Customer receipt,TXN4100525,,10600,1777679
+2025-06-19,Delivery fuel,Delivery fuel,Logistics,TXN4100526,23570,,1754109
+2025-06-24,Receipt INV-1391,Metro Coaching Classes,Customer receipt,TXN4100527,,21480,1775589
+2025-06-25,Material purchase,Bharat Supplies,Materials,TXN4100528,249218,,1526371
+2025-06-25,Receipt INV-1392,Zenith Software Park,Customer receipt,TXN4100529,,39390,1565761
+2025-06-28,Owner drawings and tax,Proprietor,Drawings,TXN4100530,17000,,1548761
+2025-06-29,Receipt INV-1379,Metro Coaching Classes,Customer receipt,TXN4100531,,13480,1562241
+2025-06-29,Receipt INV-1400,Lakeview Clinic,Customer receipt,TXN4100532,,22120,1584361
+2025-06-30,Receipt INV-1401,Metro Coaching Classes,Customer receipt,TXN4100533,,48690,1633051
+2025-07-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100534,151201,,1481850
+2025-07-03,Receipt INV-1404,Lakeview Clinic,Customer receipt,TXN4100535,,16950,1498800
+2025-07-04,Receipt INV-1415,City Marriage Hall,Customer receipt,TXN4100536,,22530,1521330
+2025-07-05,Kitchen rent,Kitchen rent,Rent,TXN4100537,61851,,1459479
+2025-07-05,Receipt INV-1407,Lakeview Clinic,Customer receipt,TXN4100538,,11560,1471039
+2025-07-07,Receipt INV-1394,Zenith Software Park,Customer receipt,TXN4100539,,51590,1522629
+2025-07-07,Receipt INV-1410,Lakeview Clinic,Customer receipt,TXN4100540,,22880,1545509
+2025-07-08,Receipt INV-1417,City Marriage Hall,Customer receipt,TXN4100541,,24310,1569819
+2025-07-09,Receipt INV-1397,Zenith Software Park,Customer receipt,TXN4100542,,74770,1644589
+2025-07-10,Material purchase,Bharat Supplies,Materials,TXN4100543,319754,,1324835
+2025-07-10,Receipt INV-1396,Zenith Software Park,Customer receipt,TXN4100544,,68300,1393135
+2025-07-10,Receipt INV-1421,Tiffin subscribers,Customer receipt,TXN4100545,,53090,1446225
+2025-07-11,Gas and electricity,Gas and electricity,Utilities,TXN4100546,43796,,1402429
+2025-07-13,Receipt INV-1387,Metro Coaching Classes,Customer receipt,TXN4100547,,18330,1420759
+2025-07-13,Receipt INV-1411,Zenith Software Park,Customer receipt,TXN4100548,,122420,1543179
+2025-07-13,Receipt INV-1412,City Marriage Hall,Customer receipt,TXN4100549,,37930,1581109
+2025-07-13,Receipt INV-1414,City Marriage Hall,Customer receipt,TXN4100550,,18220,1599329
+2025-07-14,Receipt INV-1408,Lakeview Clinic,Customer receipt,TXN4100551,,18110,1617439
+2025-07-16,Receipt INV-1413,City Marriage Hall,Customer receipt,TXN4100552,,25150,1642589
+2025-07-16,Receipt INV-1427,Tiffin subscribers,Customer receipt,TXN4100553,,28880,1671469
+2025-07-18,Receipt INV-1430,Tiffin subscribers,Customer receipt,TXN4100554,,50370,1721839
+2025-07-19,Delivery fuel,Delivery fuel,Logistics,TXN4100555,23608,,1698231
+2025-07-22,Receipt INV-1420,City Marriage Hall,Customer receipt,TXN4100556,,30000,1728231
+2025-07-23,Receipt INV-1416,Zenith Software Park,Customer receipt,TXN4100557,,109470,1837701
+2025-07-24,Receipt INV-1418,Lakeview Clinic,Customer receipt,TXN4100558,,22410,1860111
+2025-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100559,261617,,1598494
+2025-07-25,Receipt INV-1405,Metro Coaching Classes,Customer receipt,TXN4100560,,42040,1640534
+2025-07-25,Receipt INV-1424,City Marriage Hall,Customer receipt,TXN4100561,,19410,1659944
+2025-07-28,Owner drawings and tax,Proprietor,Drawings,TXN4100562,16900,,1643044
+2025-07-29,Receipt INV-1419,Zenith Software Park,Customer receipt,TXN4100563,,42300,1685344
+2025-07-30,Receipt INV-1438,Tiffin subscribers,Customer receipt,TXN4100564,,30150,1715494
+2025-08-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100565,152970,,1562524
+2025-08-05,Kitchen rent,Kitchen rent,Rent,TXN4100566,60733,,1501791
+2025-08-05,Receipt INV-1433,City Marriage Hall,Customer receipt,TXN4100567,,29520,1531311
+2025-08-07,Receipt INV-1428,Zenith Software Park,Customer receipt,TXN4100568,,73220,1604531
+2025-08-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100569,328688,,1275843
+2025-08-10,Receipt INV-1443,Tiffin subscribers,Customer receipt,TXN4100570,,52450,1328293
+2025-08-11,Gas and electricity,Gas and electricity,Utilities,TXN4100571,43382,,1284911
+2025-08-11,Receipt INV-1422,Lakeview Clinic,Customer receipt,TXN4100572,,22810,1307721
+2025-08-11,Receipt INV-1429,Lakeview Clinic,Customer receipt,TXN4100573,,50280,1358001
+2025-08-13,Receipt INV-1440,City Marriage Hall,Customer receipt,TXN4100574,,28450,1386451
+2025-08-16,Receipt INV-1431,Zenith Software Park,Customer receipt,TXN4100575,,50650,1437101
+2025-08-17,Receipt INV-1432,Lakeview Clinic,Customer receipt,TXN4100576,,48100,1485201
+2025-08-18,Receipt INV-1449,Tiffin subscribers,Customer receipt,TXN4100577,,42250,1527451
+2025-08-19,Delivery fuel,Delivery fuel,Logistics,TXN4100578,23600,,1503851
+2025-08-21,Receipt INV-1437,Zenith Software Park,Customer receipt,TXN4100579,,37740,1541591
+2025-08-21,Receipt INV-1453,Tiffin subscribers,Customer receipt,TXN4100580,,63530,1605121
+2025-08-22,Receipt INV-1435,City Marriage Hall,Customer receipt,TXN4100581,,41960,1647081
+2025-08-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100582,268926,,1378155
+2025-08-26,Receipt INV-1423,Metro Coaching Classes,Customer receipt,TXN4100583,,15230,1393385
+2025-08-27,Receipt INV-1442,City Marriage Hall,Customer receipt,TXN4100584,,28660,1422045
+2025-08-28,Owner drawings and tax,Proprietor,Drawings,TXN4100585,17400,,1404645
+2025-08-31,Receipt INV-1436,City Marriage Hall,Customer receipt,TXN4100586,,36610,1441255
+2025-09-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100587,150106,,1291149
+2025-09-01,Receipt INV-1425,Metro Coaching Classes,Customer receipt,TXN4100588,,31940,1323089
+2025-09-01,Receipt INV-1454,City Marriage Hall,Customer receipt,TXN4100589,,44640,1367729
+2025-09-04,Receipt INV-1465,Tiffin subscribers,Customer receipt,TXN4100590,,33940,1401669
+2025-09-05,Kitchen rent,Kitchen rent,Rent,TXN4100591,61928,,1339741
+2025-09-06,Receipt INV-1426,Metro Coaching Classes,Customer receipt,TXN4100592,,31800,1371541
+2025-09-06,Receipt INV-1447,Zenith Software Park,Customer receipt,TXN4100593,,37180,1408721
+2025-09-08,Receipt INV-1457,City Marriage Hall,Customer receipt,TXN4100594,,28490,1437211
+2025-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100595,336781,,1100430
+2025-09-10,Receipt INV-1439,Zenith Software Park,Customer receipt,TXN4100596,,77910,1178340
+2025-09-11,Gas and electricity,Gas and electricity,Utilities,TXN4100597,43198,,1135142
+2025-09-11,Receipt INV-1441,Zenith Software Park,Customer receipt,TXN4100598,,43430,1178572
+2025-09-11,Receipt INV-1470,Tiffin subscribers,Customer receipt,TXN4100599,,42590,1221162
+2025-09-15,Receipt INV-1434,Metro Coaching Classes,Customer receipt,TXN4100600,,14500,1235662
+2025-09-15,Receipt INV-1450,Zenith Software Park,Customer receipt,TXN4100601,,42320,1277982
+2025-09-15,Receipt INV-1452,Lakeview Clinic,Customer receipt,TXN4100602,,31500,1309482
+2025-09-16,Receipt INV-1451,City Marriage Hall,Customer receipt,TXN4100603,,39820,1349302
+2025-09-16,Receipt INV-1464,City Marriage Hall,Customer receipt,TXN4100604,,52210,1401512
+2025-09-17,Receipt INV-1444,Lakeview Clinic,Customer receipt,TXN4100605,,53090,1454602
+2025-09-17,Receipt INV-1458,Metro Coaching Classes,Customer receipt,TXN4100606,,24740,1479342
+2025-09-17,Receipt INV-1474,Tiffin subscribers,Customer receipt,TXN4100607,,47080,1526422
+2025-09-18,Receipt INV-1455,City Marriage Hall,Customer receipt,TXN4100608,,49000,1575422
+2025-09-18,Receipt INV-1478,Tiffin subscribers,Customer receipt,TXN4100609,,31880,1607302
+2025-09-19,Delivery fuel,Delivery fuel,Logistics,TXN4100610,23131,,1584171
+2025-09-19,Receipt INV-1479,Tiffin subscribers,Customer receipt,TXN4100611,,46590,1630761
+2025-09-20,Receipt INV-1468,City Marriage Hall,Customer receipt,TXN4100612,,33130,1663891
+2025-09-22,Receipt INV-1461,Zenith Software Park,Customer receipt,TXN4100613,,48530,1712421
+2025-09-25,Material purchase,Bharat Supplies,Materials,TXN4100614,275548,,1436873
+2025-09-28,Owner drawings and tax,Proprietor,Drawings,TXN4100615,17900,,1418973
+2025-09-28,Receipt INV-1459,Zenith Software Park,Customer receipt,TXN4100616,,39800,1458773
+2025-09-29,Receipt INV-1448,Zenith Software Park,Customer receipt,TXN4100617,,45680,1504453
+2025-09-29,Receipt INV-1462,Lakeview Clinic,Customer receipt,TXN4100618,,29920,1534373
+2025-10-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100619,154295,,1380078
+2025-10-02,Receipt INV-1463,Zenith Software Park,Customer receipt,TXN4100620,,50390,1430468
+2025-10-02,Receipt INV-1466,Lakeview Clinic,Customer receipt,TXN4100621,,16060,1446528
+2025-10-03,Receipt INV-1469,Lakeview Clinic,Customer receipt,TXN4100622,,14490,1461018
+2025-10-04,Receipt INV-1487,Tiffin subscribers,Customer receipt,TXN4100623,,32310,1493328
+2025-10-05,Kitchen rent,Kitchen rent,Rent,TXN4100624,62536,,1430792
+2025-10-06,Receipt INV-1460,Zenith Software Park,Customer receipt,TXN4100625,,62380,1493172
+2025-10-06,Receipt INV-1467,Metro Coaching Classes,Customer receipt,TXN4100626,,92700,1585872
+2025-10-06,Receipt INV-1472,City Marriage Hall,Customer receipt,TXN4100627,,54300,1640172
+2025-10-07,Receipt INV-1445,Metro Coaching Classes,Customer receipt,TXN4100628,,17310,1657482
+2025-10-08,Receipt INV-1484,City Marriage Hall,Customer receipt,TXN4100629,,29860,1687342
+2025-10-08,Receipt INV-1492,Tiffin subscribers,Customer receipt,TXN4100630,,42540,1729882
+2025-10-09,Receipt INV-1471,Lakeview Clinic,Customer receipt,TXN4100631,,20040,1749922
+2025-10-10,Material purchase,Bharat Supplies,Materials,TXN4100632,351439,,1398483
+2025-10-10,Receipt INV-1475,Lakeview Clinic,Customer receipt,TXN4100633,,16020,1414503
+2025-10-11,Gas and electricity,Gas and electricity,Utilities,TXN4100634,43644,,1370859
+2025-10-11,Receipt INV-1473,City Marriage Hall,Customer receipt,TXN4100635,,44030,1414889
+2025-10-11,Receipt INV-1476,Lakeview Clinic,Customer receipt,TXN4100636,,20600,1435489
+2025-10-11,Receipt INV-1486,City Marriage Hall,Customer receipt,TXN4100637,,24440,1459929
+2025-10-12,Receipt INV-1446,Metro Coaching Classes,Customer receipt,TXN4100638,,25140,1485069
+2025-10-12,Receipt INV-1496,Tiffin subscribers,Customer receipt,TXN4100639,,25280,1510349
+2025-10-15,Receipt INV-1456,Metro Coaching Classes,Customer receipt,TXN4100640,,18150,1528499
+2025-10-15,Receipt INV-1490,City Marriage Hall,Customer receipt,TXN4100641,,43090,1571589
+2025-10-19,Delivery fuel,Delivery fuel,Logistics,TXN4100642,23817,,1547772
+2025-10-20,Receipt INV-1483,Zenith Software Park,Customer receipt,TXN4100643,,70650,1618422
+2025-10-21,Receipt INV-1502,Tiffin subscribers,Customer receipt,TXN4100644,,27250,1645672
+2025-10-22,Receipt INV-1481,Lakeview Clinic,Customer receipt,TXN4100645,,16880,1662552
+2025-10-23,Receipt INV-1482,Lakeview Clinic,Customer receipt,TXN4100646,,17300,1679852
+2025-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100647,287541,,1392311
+2025-10-25,Receipt INV-1504,Tiffin subscribers,Customer receipt,TXN4100648,,31500,1423811
+2025-10-28,Owner drawings and tax,Proprietor,Drawings,TXN4100649,18400,,1405411
+2025-10-29,Receipt INV-1488,Lakeview Clinic,Customer receipt,TXN4100650,,41280,1446691
+2025-10-29,Receipt INV-1489,Metro Coaching Classes,Customer receipt,TXN4100651,,76800,1523491
+2025-11-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100652,151615,,1371876
+2025-11-01,Receipt INV-1480,Zenith Software Park,Customer receipt,TXN4100653,,60140,1432016
+2025-11-03,Receipt INV-1477,Zenith Software Park,Customer receipt,TXN4100654,,85230,1517246
+2025-11-03,Receipt INV-1501,City Marriage Hall,Customer receipt,TXN4100655,,37520,1554766
+2025-11-04,Receipt INV-1509,Tiffin subscribers,Customer receipt,TXN4100656,,28360,1583126
+2025-11-05,Kitchen rent,Kitchen rent,Rent,TXN4100657,61389,,1521737
+2025-11-05,Receipt INV-1506,City Marriage Hall,Customer receipt,TXN4100658,,52470,1574207
+2025-11-08,Receipt INV-1494,Zenith Software Park,Customer receipt,TXN4100659,,49350,1623557
+2025-11-09,Receipt INV-1497,Lakeview Clinic,Customer receipt,TXN4100660,,31460,1655017
+2025-11-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100661,367352,,1287665
+2025-11-11,Gas and electricity,Gas and electricity,Utilities,TXN4100662,44644,,1243021
+2025-11-11,Receipt INV-1485,Zenith Software Park,Customer receipt,TXN4100663,,60720,1303741
+2025-11-11,Receipt INV-1491,Zenith Software Park,Customer receipt,TXN4100664,,36280,1340021
+2025-11-11,Receipt INV-1505,City Marriage Hall,Customer receipt,TXN4100665,,38410,1378431
+2025-11-12,Receipt INV-1493,Lakeview Clinic,Customer receipt,TXN4100666,,36400,1414831
+2025-11-13,Receipt INV-1500,Zenith Software Park,Customer receipt,TXN4100667,,47220,1462051
+2025-11-15,Receipt INV-1499,Zenith Software Park,Customer receipt,TXN4100668,,53870,1515921
+2025-11-16,Receipt INV-1514,Tiffin subscribers,Customer receipt,TXN4100669,,21320,1537241
+2025-11-17,Receipt INV-1503,Lakeview Clinic,Customer receipt,TXN4100670,,18810,1556051
+2025-11-18,Receipt INV-1516,Tiffin subscribers,Customer receipt,TXN4100671,,36540,1592591
+2025-11-19,Delivery fuel,Delivery fuel,Logistics,TXN4100672,23683,,1568908
+2025-11-19,Receipt INV-1512,City Marriage Hall,Customer receipt,TXN4100673,,30690,1599598
+2025-11-20,Receipt INV-1518,Tiffin subscribers,Customer receipt,TXN4100674,,34480,1634078
+2025-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100675,300560,,1333518
+2025-11-25,Receipt INV-1508,City Marriage Hall,Customer receipt,TXN4100676,,40550,1374068
+2025-11-26,Receipt INV-1522,Tiffin subscribers,Customer receipt,TXN4100677,,27640,1401708
+2025-11-28,Owner drawings and tax,Proprietor,Drawings,TXN4100678,19300,,1382408
+2025-11-28,Receipt INV-1498,Zenith Software Park,Customer receipt,TXN4100679,,59090,1441498
+2025-11-28,Receipt INV-1524,Tiffin subscribers,Customer receipt,TXN4100680,,35030,1476528
+2025-11-30,Receipt INV-1511,Metro Coaching Classes,Customer receipt,TXN4100681,,23090,1499618
+2025-12-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100682,154338,,1345280
+2025-12-02,Receipt INV-1495,Zenith Software Park,Customer receipt,TXN4100683,,55590,1400870
+2025-12-03,Receipt INV-1515,City Marriage Hall,Customer receipt,TXN4100684,,51440,1452310
+2025-12-05,Kitchen rent,Kitchen rent,Rent,TXN4100685,61756,,1390554
+2025-12-05,Receipt INV-1531,Tiffin subscribers,Customer receipt,TXN4100686,,44750,1435304
+2025-12-09,Receipt INV-1537,Tiffin subscribers,Customer receipt,TXN4100687,,45560,1480864
+2025-12-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100688,394868,,1085996
+2025-12-11,Gas and electricity,Gas and electricity,Utilities,TXN4100689,44634,,1041362
+2025-12-12,Receipt INV-1510,Lakeview Clinic,Customer receipt,TXN4100690,,75910,1117272
+2025-12-12,Receipt INV-1519,Zenith Software Park,Customer receipt,TXN4100691,,71920,1189192
+2025-12-13,Receipt INV-1530,City Marriage Hall,Customer receipt,TXN4100692,,59060,1248252
+2025-12-14,Receipt INV-1528,City Marriage Hall,Customer receipt,TXN4100693,,38010,1286262
+2025-12-16,Receipt INV-1507,Zenith Software Park,Customer receipt,TXN4100694,,70530,1356792
+2025-12-19,Delivery fuel,Delivery fuel,Logistics,TXN4100695,24022,,1332770
+2025-12-20,Receipt INV-1521,Lakeview Clinic,Customer receipt,TXN4100696,,62320,1395090
+2025-12-23,Receipt INV-1523,City Marriage Hall,Customer receipt,TXN4100697,,38620,1433710
+2025-12-23,Receipt INV-1525,Metro Coaching Classes,Customer receipt,TXN4100698,,20200,1453910
+2025-12-24,Receipt INV-1545,Tiffin subscribers,Customer receipt,TXN4100699,,52370,1506280
+2025-12-25,Material purchase,Bharat Supplies,Materials,TXN4100700,323074,,1183206
+2025-12-28,Owner drawings and tax,Proprietor,Drawings,TXN4100701,20200,,1163006
+2025-12-28,Receipt INV-1529,Zenith Software Park,Customer receipt,TXN4100702,,44360,1207366
+2025-12-30,Receipt INV-1534,Metro Coaching Classes,Customer receipt,TXN4100703,,27390,1234756
+2025-12-31,Receipt INV-1550,Tiffin subscribers,Customer receipt,TXN4100704,,33210,1267966
+2026-01-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100705,150105,,1117861
+2026-01-01,Receipt INV-1517,Zenith Software Park,Customer receipt,TXN4100706,,76250,1194111
+2026-01-01,Receipt INV-1535,City Marriage Hall,Customer receipt,TXN4100707,,72250,1266361
+2026-01-02,Receipt INV-1538,Zenith Software Park,Customer receipt,TXN4100708,,46200,1312561
+2026-01-03,Receipt INV-1532,Lakeview Clinic,Customer receipt,TXN4100709,,33380,1345941
+2026-01-03,Receipt INV-1539,Zenith Software Park,Customer receipt,TXN4100710,,55850,1401791
+2026-01-05,Kitchen rent,Kitchen rent,Rent,TXN4100711,61627,,1340164
+2026-01-05,Receipt INV-1553,Tiffin subscribers,Customer receipt,TXN4100712,,58830,1398994
+2026-01-06,Receipt INV-1513,Zenith Software Park,Customer receipt,TXN4100713,,49780,1448774
+2026-01-06,Receipt INV-1541,City Marriage Hall,Customer receipt,TXN4100714,,53940,1502714
+2026-01-07,Receipt INV-1536,Lakeview Clinic,Customer receipt,TXN4100715,,29670,1532384
+2026-01-09,Receipt INV-1527,Zenith Software Park,Customer receipt,TXN4100716,,76720,1609104
+2026-01-10,Material purchase,Bharat Supplies,Materials,TXN4100717,348465,,1260639
+2026-01-11,Gas and electricity,Gas and electricity,Utilities,TXN4100718,43873,,1216766
+2026-01-12,Receipt INV-1560,Tiffin subscribers,Customer receipt,TXN4100719,,58080,1274846
+2026-01-13,Receipt INV-1540,Metro Coaching Classes,Customer receipt,TXN4100720,,40660,1315506
+2026-01-14,Receipt INV-1520,Metro Coaching Classes,Customer receipt,TXN4100721,,29080,1344586
+2026-01-15,Receipt INV-1542,Zenith Software Park,Customer receipt,TXN4100722,,57930,1402516
+2026-01-16,Receipt INV-1556,City Marriage Hall,Customer receipt,TXN4100723,,28570,1431086
+2026-01-16,Receipt INV-1562,Tiffin subscribers,Customer receipt,TXN4100724,,45010,1476096
+2026-01-19,Delivery fuel,Delivery fuel,Logistics,TXN4100725,23369,,1452727
+2026-01-19,Receipt INV-1546,City Marriage Hall,Customer receipt,TXN4100726,,64300,1517027
+2026-01-22,Receipt INV-1544,Zenith Software Park,Customer receipt,TXN4100727,,40150,1557177
+2026-01-23,Receipt INV-1526,Metro Coaching Classes,Customer receipt,TXN4100728,,28990,1586167
+2026-01-23,Receipt INV-1549,Lakeview Clinic,Customer receipt,TXN4100729,,24140,1610307
+2026-01-25,Material purchase,Bharat Supplies,Materials,TXN4100730,285108,,1325199
+2026-01-27,Receipt INV-1533,Metro Coaching Classes,Customer receipt,TXN4100731,,44080,1369279
+2026-01-28,Owner drawings and tax,Proprietor,Drawings,TXN4100732,18400,,1350879
+2026-01-28,Receipt INV-1555,Metro Coaching Classes,Customer receipt,TXN4100733,,18960,1369839
+2026-01-29,Receipt INV-1552,City Marriage Hall,Customer receipt,TXN4100734,,31970,1401809
+2026-01-29,Receipt INV-1571,Tiffin subscribers,Customer receipt,TXN4100735,,54780,1456589
+2026-01-31,Receipt INV-1548,Lakeview Clinic,Customer receipt,TXN4100736,,42140,1498729
+2026-02-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100737,155205,,1343524
+2026-02-01,Receipt INV-1557,Zenith Software Park,Customer receipt,TXN4100738,,28440,1371964
+2026-02-02,Receipt INV-1575,Tiffin subscribers,Customer receipt,TXN4100739,,89640,1461604
+2026-02-03,Receipt INV-1559,Zenith Software Park,Customer receipt,TXN4100740,,37400,1499004
+2026-02-03,Receipt INV-1565,City Marriage Hall,Customer receipt,TXN4100741,,60800,1559804
+2026-02-04,Receipt INV-1554,Lakeview Clinic,Customer receipt,TXN4100742,,33020,1592824
+2026-02-05,Kitchen rent,Kitchen rent,Rent,TXN4100743,62593,,1530231
+2026-02-07,Receipt INV-1547,Zenith Software Park,Customer receipt,TXN4100744,,36440,1566671
+2026-02-08,Receipt INV-1543,Zenith Software Park,Customer receipt,TXN4100745,,63700,1630371
+2026-02-09,Receipt INV-1580,Tiffin subscribers,Customer receipt,TXN4100746,,90800,1721171
+2026-02-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100747,374695,,1346476
+2026-02-11,Gas and electricity,Gas and electricity,Utilities,TXN4100748,44726,,1301750
+2026-02-11,Receipt INV-1551,Zenith Software Park,Customer receipt,TXN4100749,,33220,1334970
+2026-02-15,Receipt INV-1585,Tiffin subscribers,Customer receipt,TXN4100750,,72730,1407700
+2026-02-17,Receipt INV-1566,Zenith Software Park,Customer receipt,TXN4100751,,52130,1459830
+2026-02-19,Delivery fuel,Delivery fuel,Logistics,TXN4100752,23377,,1436453
+2026-02-21,Receipt INV-1578,City Marriage Hall,Customer receipt,TXN4100753,,22550,1459003
+2026-02-22,Receipt INV-1568,City Marriage Hall,Customer receipt,TXN4100754,,64080,1523083
+2026-02-22,Receipt INV-1569,Lakeview Clinic,Customer receipt,TXN4100755,,25460,1548543
+2026-02-23,Receipt INV-1558,Metro Coaching Classes,Customer receipt,TXN4100756,,32950,1581493
+2026-02-24,Receipt INV-1583,City Marriage Hall,Customer receipt,TXN4100757,,49320,1630813
+2026-02-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100758,306569,,1324244
+2026-02-26,Receipt INV-1563,Metro Coaching Classes,Customer receipt,TXN4100759,,35820,1360064
+2026-02-26,Receipt INV-1564,Lakeview Clinic,Customer receipt,TXN4100760,,38240,1398304
+2026-02-27,Receipt INV-1572,Zenith Software Park,Customer receipt,TXN4100761,,54290,1452594
+2026-02-27,Receipt INV-1573,Zenith Software Park,Customer receipt,TXN4100762,,36510,1489104
+2026-02-27,Receipt INV-1574,City Marriage Hall,Customer receipt,TXN4100763,,22890,1511994
+2026-02-27,Receipt INV-1576,Lakeview Clinic,Customer receipt,TXN4100764,,98190,1610184
+2026-02-28,Owner drawings and tax,Proprietor,Drawings,TXN4100765,19000,,1591184
+2026-02-28,Receipt INV-1561,Zenith Software Park,Customer receipt,TXN4100766,,50870,1642054
+2026-03-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100767,151159,,1490895
+2026-03-02,Receipt INV-1597,Tiffin subscribers,Customer receipt,TXN4100768,,37560,1528455
+2026-03-05,Kitchen rent,Kitchen rent,Rent,TXN4100769,63146,,1465309
+2026-03-05,Receipt INV-1570,Lakeview Clinic,Customer receipt,TXN4100770,,29660,1494969
+2026-03-06,Receipt INV-1567,Zenith Software Park,Customer receipt,TXN4100771,,45800,1540769
+2026-03-06,Receipt INV-1581,Zenith Software Park,Customer receipt,TXN4100772,,27410,1568179
+2026-03-07,Receipt INV-1587,City Marriage Hall,Customer receipt,TXN4100773,,23330,1591509
+2026-03-09,Receipt INV-1582,Metro Coaching Classes,Customer receipt,TXN4100774,,25710,1617219
+2026-03-10,Material purchase,Bharat Supplies,Materials,TXN4100775,339476,,1277743
+2026-03-11,Gas and electricity,Gas and electricity,Utilities,TXN4100776,43634,,1234109
+2026-03-11,Receipt INV-1596,City Marriage Hall,Customer receipt,TXN4100777,,32360,1266469
+2026-03-12,Receipt INV-1584,Zenith Software Park,Customer receipt,TXN4100778,,44320,1310789
+2026-03-13,Receipt INV-1593,City Marriage Hall,Customer receipt,TXN4100779,,30670,1341459
+2026-03-14,Receipt INV-1604,City Marriage Hall,Customer receipt,TXN4100780,,20890,1362349
+2026-03-18,Receipt INV-1586,Metro Coaching Classes,Customer receipt,TXN4100781,,19760,1382109
+2026-03-19,Delivery fuel,Delivery fuel,Logistics,TXN4100782,23872,,1358237
+2026-03-20,Receipt INV-1579,Zenith Software Park,Customer receipt,TXN4100783,,39130,1397367
+2026-03-20,Receipt INV-1589,City Marriage Hall,Customer receipt,TXN4100784,,44460,1441827
+2026-03-20,Receipt INV-1609,Tiffin subscribers,Customer receipt,TXN4100785,,56800,1498627
+2026-03-21,Receipt INV-1591,Zenith Software Park,Customer receipt,TXN4100786,,43430,1542057
+2026-03-22,Receipt INV-1588,Zenith Software Park,Customer receipt,TXN4100787,,42610,1584667
+2026-03-23,Receipt INV-1611,Tiffin subscribers,Customer receipt,TXN4100788,,58030,1642697
+2026-03-24,Receipt INV-1594,Zenith Software Park,Customer receipt,TXN4100789,,33730,1676427
+2026-03-25,Material purchase,Bharat Supplies,Materials,TXN4100790,277754,,1398673
+2026-03-25,Receipt INV-1577,Metro Coaching Classes,Customer receipt,TXN4100791,,32790,1431463
+2026-03-25,Receipt INV-1613,Tiffin subscribers,Customer receipt,TXN4100792,,47910,1479373
+2026-03-26,Cash withdrawal,Self,Miscellaneous,TXN4100793,82800,,1396573
+2026-03-26,Receipt INV-1592,Metro Coaching Classes,Customer receipt,TXN4100794,,32510,1429083
+2026-03-28,Owner drawings and tax,Proprietor,Drawings,TXN4100795,17700,,1411383
+2026-03-28,Receipt INV-1599,Metro Coaching Classes,Customer receipt,TXN4100796,,25010,1436393
+2026-03-28,Receipt INV-1601,Zenith Software Park,Customer receipt,TXN4100797,,37800,1474193
+2026-03-29,Receipt INV-1595,Zenith Software Park,Customer receipt,TXN4100798,,49850,1524043
+2026-04-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100799,155771,,1368272
+2026-04-01,Receipt INV-1598,Lakeview Clinic,Customer receipt,TXN4100800,,118460,1486732
+2026-04-04,Receipt INV-1602,Zenith Software Park,Customer receipt,TXN4100801,,29180,1515912
+2026-04-04,Receipt INV-1619,Tiffin subscribers,Customer receipt,TXN4100802,,24680,1540592
+2026-04-05,Kitchen rent,Kitchen rent,Rent,TXN4100803,63314,,1477278
+2026-04-07,Receipt INV-1590,Zenith Software Park,Customer receipt,TXN4100804,,28270,1505548
+2026-04-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100805,351187,,1154361
+2026-04-11,Gas and electricity,Gas and electricity,Utilities,TXN4100806,44477,,1109884
+2026-04-11,Receipt INV-1614,City Marriage Hall,Customer receipt,TXN4100807,,35070,1144954
+2026-04-11,Receipt INV-1626,Tiffin subscribers,Customer receipt,TXN4100808,,44570,1189524
+2026-04-12,Receipt INV-1615,City Marriage Hall,Customer receipt,TXN4100809,,21890,1211414
+2026-04-12,Receipt INV-1627,Tiffin subscribers,Customer receipt,TXN4100810,,30270,1241684
+2026-04-13,Receipt INV-1607,Zenith Software Park,Customer receipt,TXN4100811,,36050,1277734
+2026-04-14,Receipt INV-1628,Tiffin subscribers,Customer receipt,TXN4100812,,48710,1326444
+2026-04-18,Receipt INV-1600,Zenith Software Park,Customer receipt,TXN4100813,,31840,1358284
+2026-04-18,Receipt INV-1605,Zenith Software Park,Customer receipt,TXN4100814,,43690,1401974
+2026-04-18,Receipt INV-1606,City Marriage Hall,Customer receipt,TXN4100815,,43700,1445674
+2026-04-18,Receipt INV-1618,City Marriage Hall,Customer receipt,TXN4100816,,41560,1487234
+2026-04-19,Delivery fuel,Delivery fuel,Logistics,TXN4100817,24136,,1463098
+2026-04-20,Receipt INV-1634,Tiffin subscribers,Customer receipt,TXN4100818,,25640,1488738
+2026-04-22,Receipt INV-1603,Metro Coaching Classes,Customer receipt,TXN4100819,,39300,1528038
+2026-04-22,Receipt INV-1616,Zenith Software Park,Customer receipt,TXN4100820,,24960,1552998
+2026-04-23,Receipt INV-1624,City Marriage Hall,Customer receipt,TXN4100821,,34400,1587398
+2026-04-24,Receipt INV-1612,City Marriage Hall,Customer receipt,TXN4100822,,25430,1612828
+2026-04-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100823,287334,,1325494
+2026-04-26,Receipt INV-1630,City Marriage Hall,Customer receipt,TXN4100824,,35150,1360644
+2026-04-28,Owner drawings and tax,Proprietor,Drawings,TXN4100825,17700,,1342944
+2026-04-28,Receipt INV-1620,Lakeview Clinic,Customer receipt,TXN4100826,,59440,1402384
+2026-05-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100827,151920,,1250464
+2026-05-01,Receipt INV-1608,Zenith Software Park,Customer receipt,TXN4100828,,29560,1280024
+2026-05-02,Receipt INV-1623,Zenith Software Park,Customer receipt,TXN4100829,,28390,1308414
+2026-05-02,Receipt INV-1641,Tiffin subscribers,Customer receipt,TXN4100830,,93780,1402194
+2026-05-03,Receipt INV-1622,Zenith Software Park,Customer receipt,TXN4100831,,49180,1451374
+2026-05-05,Kitchen rent,Kitchen rent,Rent,TXN4100832,63084,,1388290
+2026-05-06,Receipt INV-1625,Metro Coaching Classes,Customer receipt,TXN4100833,,45200,1433490
+2026-05-07,Receipt INV-1610,Metro Coaching Classes,Customer receipt,TXN4100834,,37470,1470960
+2026-05-09,Receipt INV-1649,Tiffin subscribers,Customer receipt,TXN4100835,,75140,1546100
+2026-05-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100836,365628,,1180472
+2026-05-11,Gas and electricity,Gas and electricity,Utilities,TXN4100837,45075,,1135397
+2026-05-11,Receipt INV-1638,City Marriage Hall,Customer receipt,TXN4100838,,24290,1159687
+2026-05-12,Receipt INV-1640,City Marriage Hall,Customer receipt,TXN4100839,,39590,1199277
+2026-05-13,Receipt INV-1631,Zenith Software Park,Customer receipt,TXN4100840,,46340,1245617
+2026-05-13,Receipt INV-1633,Lakeview Clinic,Customer receipt,TXN4100841,,42730,1288347
+2026-05-16,Receipt INV-1617,Zenith Software Park,Customer receipt,TXN4100842,,33510,1321857
+2026-05-18,Receipt INV-1646,City Marriage Hall,Customer receipt,TXN4100843,,53470,1375327
+2026-05-19,Delivery fuel,Delivery fuel,Logistics,TXN4100844,23532,,1351795
+2026-05-21,Receipt INV-1637,City Marriage Hall,Customer receipt,TXN4100845,,20760,1372555
+2026-05-22,Receipt INV-1621,Metro Coaching Classes,Customer receipt,TXN4100846,,66090,1438645
+2026-05-22,Receipt INV-1635,City Marriage Hall,Customer receipt,TXN4100847,,44010,1482655
+2026-05-25,Material purchase,Bharat Supplies,Materials,TXN4100848,299151,,1183504
+2026-05-25,Receipt INV-1629,Zenith Software Park,Customer receipt,TXN4100849,,32380,1215884
+2026-05-27,Receipt INV-1639,Zenith Software Park,Customer receipt,TXN4100850,,38420,1254304
+2026-05-28,Owner drawings and tax,Proprietor,Drawings,TXN4100851,18600,,1235704
+2026-05-29,Receipt INV-1632,Zenith Software Park,Customer receipt,TXN4100852,,53230,1288934
+2026-06-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100853,157676,,1131258
+2026-06-01,Receipt INV-1663,Tiffin subscribers,Customer receipt,TXN4100854,,82770,1214028
+2026-06-03,Receipt INV-1644,Lakeview Clinic,Customer receipt,TXN4100855,,37410,1251438
+2026-06-04,Receipt INV-1636,Zenith Software Park,Customer receipt,TXN4100856,,52340,1303778
+2026-06-05,Kitchen rent,Kitchen rent,Rent,TXN4100857,63861,,1239917
+2026-06-05,Receipt INV-1650,City Marriage Hall,Customer receipt,TXN4100858,,67130,1307047
+2026-06-06,Receipt INV-1645,Zenith Software Park,Customer receipt,TXN4100859,,33420,1340467
+2026-06-07,Receipt INV-1647,Lakeview Clinic,Customer receipt,TXN4100860,,23320,1363787
+2026-06-09,Receipt INV-1642,Lakeview Clinic,Customer receipt,TXN4100861,,42020,1405807
+2026-06-09,Receipt INV-1651,Zenith Software Park,Customer receipt,TXN4100862,,50970,1456777
+2026-06-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100863,329088,,1127689
+2026-06-11,Gas and electricity,Gas and electricity,Utilities,TXN4100864,44921,,1082768
+2026-06-14,Receipt INV-1657,Zenith Software Park,Customer receipt,TXN4100865,,48760,1131528
+2026-06-19,Delivery fuel,Delivery fuel,Logistics,TXN4100866,24206,,1107322
+2026-06-19,Receipt INV-1654,Zenith Software Park,Customer receipt,TXN4100867,,37770,1145092
+2026-06-20,Receipt INV-1653,Metro Coaching Classes,Customer receipt,TXN4100868,,16930,1162022
+2026-06-22,Receipt INV-1658,City Marriage Hall,Customer receipt,TXN4100869,,47280,1209302
+2026-06-22,Receipt INV-1670,City Marriage Hall,Customer receipt,TXN4100870,,21640,1230942
+2026-06-23,Receipt INV-1666,City Marriage Hall,Customer receipt,TXN4100871,,16410,1247352
+2026-06-24,Receipt INV-1652,Zenith Software Park,Customer receipt,TXN4100872,,50730,1298082
+2026-06-24,Receipt INV-1676,Tiffin subscribers,Customer receipt,TXN4100873,,87750,1385832
+2026-06-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100874,269253,,1116579
+2026-06-25,Receipt INV-1648,Zenith Software Park,Customer receipt,TXN4100875,,61580,1178159
+2026-06-25,Receipt INV-1662,City Marriage Hall,Customer receipt,TXN4100876,,35800,1213959
+2026-06-27,Receipt INV-1643,Metro Coaching Classes,Customer receipt,TXN4100877,,15970,1229929
+2026-06-28,Owner drawings and tax,Proprietor,Drawings,TXN4100878,16100,,1213829
+2026-06-28,Receipt INV-1660,Lakeview Clinic,Customer receipt,TXN4100879,,22930,1236759
+2026-06-28,Receipt INV-1671,City Marriage Hall,Customer receipt,TXN4100880,,19270,1256029
+2026-06-29,Receipt INV-1664,Lakeview Clinic,Customer receipt,TXN4100881,,17470,1273499
+2026-07-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100882,157883,,1115616
+2026-07-02,Receipt INV-1685,Tiffin subscribers,Customer receipt,TXN4100883,,16620,1132236
+2026-07-05,Kitchen rent,Kitchen rent,Rent,TXN4100884,64623,,1067613
+2026-07-05,Receipt INV-1667,Metro Coaching Classes,Customer receipt,TXN4100885,,40790,1108403
+2026-07-05,Receipt INV-1669,Zenith Software Park,Customer receipt,TXN4100886,,58420,1166823
+2026-07-06,Receipt INV-1659,Metro Coaching Classes,Customer receipt,TXN4100887,,28840,1195663
+2026-07-07,Receipt INV-1679,City Marriage Hall,Customer receipt,TXN4100888,,18270,1213933
+2026-07-07,Receipt INV-1682,City Marriage Hall,Customer receipt,TXN4100889,,16800,1230733
+2026-07-08,Receipt INV-1668,Zenith Software Park,Customer receipt,TXN4100890,,28740,1259473
+2026-07-09,Receipt INV-1688,Tiffin subscribers,Customer receipt,TXN4100891,,27300,1286773
+2026-07-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100892,335703,,951070
+2026-07-10,Receipt INV-1689,Tiffin subscribers,Customer receipt,TXN4100893,,18110,969180
+2026-07-11,Gas and electricity,Gas and electricity,Utilities,TXN4100894,44452,,924728
+2026-07-11,Receipt INV-1691,Tiffin subscribers,Customer receipt,TXN4100895,,28220,952948
+2026-07-13,Receipt INV-1655,Metro Coaching Classes,Customer receipt,TXN4100896,,21910,974858
+2026-07-13,Receipt INV-1656,Metro Coaching Classes,Customer receipt,TXN4100897,,22750,997608
+2026-07-15,Receipt INV-1675,Zenith Software Park,Customer receipt,TXN4100898,,57890,1055498
+2026-07-16,Receipt INV-1665,Metro Coaching Classes,Customer receipt,TXN4100899,,39130,1094628
+2026-07-16,Receipt INV-1684,City Marriage Hall,Customer receipt,TXN4100900,,79080,1173708
+2026-07-17,Receipt INV-1672,Lakeview Clinic,Customer receipt,TXN4100901,,34450,1208158
+2026-07-18,Receipt INV-1661,Zenith Software Park,Customer receipt,TXN4100902,,63150,1271308
+2026-07-19,Delivery fuel,Delivery fuel,Logistics,TXN4100903,23916,,1247392
+2026-07-20,Receipt INV-1678,Lakeview Clinic,Customer receipt,TXN4100904,,20250,1267642
+2026-07-23,Receipt INV-1677,Metro Coaching Classes,Customer receipt,TXN4100905,,27170,1294812
+2026-07-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100906,274666,,1020146
+2026-07-25,Receipt INV-1680,City Marriage Hall,Customer receipt,TXN4100907,,30140,1050286
+2026-07-25,Receipt INV-1681,Zenith Software Park,Customer receipt,TXN4100908,,32600,1082886
+2026-07-26,Receipt INV-1674,Lakeview Clinic,Customer receipt,TXN4100909,,27020,1109906
+2026-07-27,Receipt INV-1698,Tiffin subscribers,Customer receipt,TXN4100910,,14360,1124266
+2026-07-27,Receipt INV-1699,Tiffin subscribers,Customer receipt,TXN4100911,,29510,1153776
+2026-07-27,Urgent advance,Quick Deal Agency,Miscellaneous,TXN4100912,202400,,951376
+2026-07-28,Owner drawings and tax,Proprietor,Drawings,TXN4100913,16500,,934876
+2026-07-28,Receipt INV-1673,Zenith Software Park,Customer receipt,TXN4100914,,30190,965066
+2026-07-28,Receipt INV-1700,Tiffin subscribers,Customer receipt,TXN4100915,,29110,994176
+2026-07-28,Receipt INV-1701,Tiffin subscribers,Customer receipt,TXN4100916,,24260,1018436
+2026-07-30,Receipt INV-1683,Zenith Software Park,Customer receipt,TXN4100917,,43040,1061476
+2026-08-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100918,154225,,907251
+2026-08-01,Receipt INV-1686,Lakeview Clinic,Customer receipt,TXN4100919,,25730,932981
+2026-08-03,Receipt INV-1696,City Marriage Hall,Customer receipt,TXN4100920,,76190,1009171
+2026-08-05,Kitchen rent,Kitchen rent,Rent,TXN4100921,64496,,944675
+2026-08-06,Receipt INV-1707,Tiffin subscribers,Customer receipt,TXN4100922,,46230,990905
+2026-08-07,Receipt INV-1692,Lakeview Clinic,Customer receipt,TXN4100923,,24240,1015145
+2026-08-07,Receipt INV-1693,Zenith Software Park,Customer receipt,TXN4100924,,68360,1083505
+2026-08-10,Material purchase,Bharat Supplies,Materials,TXN4100925,342153,,741352
+2026-08-11,Gas and electricity,Gas and electricity,Utilities,TXN4100926,44858,,696494
+2026-08-14,Receipt INV-1711,Tiffin subscribers,Customer receipt,TXN4100927,,59800,756294
+2026-08-16,Receipt INV-1714,Tiffin subscribers,Customer receipt,TXN4100928,,73770,830064
+2026-08-17,Receipt INV-1695,Lakeview Clinic,Customer receipt,TXN4100929,,37370,867434
+2026-08-19,Delivery fuel,Delivery fuel,Logistics,TXN4100930,24195,,843239
+2026-08-19,Receipt INV-1687,Metro Coaching Classes,Customer receipt,TXN4100931,,32600,875839
+2026-08-22,Receipt INV-1690,Zenith Software Park,Customer receipt,TXN4100932,,74760,950599
+2026-08-25,Material purchase,Bharat Supplies,Materials,TXN4100933,279944,,670655
+2026-08-26,Receipt INV-1702,Metro Coaching Classes,Customer receipt,TXN4100934,,28190,698845
+2026-08-26,Receipt INV-1704,Zenith Software Park,Customer receipt,TXN4100935,,67110,765955
+2026-08-26,Receipt INV-1713,City Marriage Hall,Customer receipt,TXN4100936,,65550,831505
+2026-08-28,Owner drawings and tax,Proprietor,Drawings,TXN4100937,17100,,814405
+2026-09-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100938,154330,,660075
+2026-09-02,Receipt INV-1694,Metro Coaching Classes,Customer receipt,TXN4100939,,18970,679045
+2026-09-02,Receipt INV-1706,City Marriage Hall,Customer receipt,TXN4100940,,32510,711555
+2026-09-03,Receipt INV-1729,Tiffin subscribers,Customer receipt,TXN4100941,,39300,750855
+2026-09-05,Kitchen rent,Kitchen rent,Rent,TXN4100942,63835,,687020
+2026-09-05,Receipt INV-1732,Tiffin subscribers,Customer receipt,TXN4100943,,35500,722520
+2026-09-06,Receipt INV-1734,Tiffin subscribers,Customer receipt,TXN4100944,,27850,750370
+2026-09-07,Receipt INV-1697,Zenith Software Park,Customer receipt,TXN4100945,,46500,796870
+2026-09-07,Receipt INV-1709,Metro Coaching Classes,Customer receipt,TXN4100946,,62620,859490
+2026-09-07,Receipt INV-1735,Tiffin subscribers,Customer receipt,TXN4100947,,32990,892480
+2026-09-08,Receipt INV-1708,Lakeview Clinic,Customer receipt,TXN4100948,,32420,924900
+2026-09-08,Receipt INV-1736,Tiffin subscribers,Customer receipt,TXN4100949,,39950,964850
+2026-09-09,Receipt INV-1715,Zenith Software Park,Customer receipt,TXN4100950,,22100,986950
+2026-09-10,Material purchase,Mahalaxmi Traders,Materials,TXN4100951,366365,,620585
+2026-09-11,Gas and electricity,Gas and electricity,Utilities,TXN4100952,45688,,574897
+2026-09-11,Receipt INV-1710,Zenith Software Park,Customer receipt,TXN4100953,,19900,594797
+2026-09-11,Receipt INV-1726,City Marriage Hall,Customer receipt,TXN4100954,,63680,658477
+2026-09-13,Receipt INV-1717,Zenith Software Park,Customer receipt,TXN4100955,,24270,682747
+2026-09-13,Receipt INV-1722,Lakeview Clinic,Customer receipt,TXN4100956,,35230,717977
+2026-09-14,Receipt INV-1719,Zenith Software Park,Customer receipt,TXN4100957,,18900,736877
+2026-09-14,Receipt INV-1728,City Marriage Hall,Customer receipt,TXN4100958,,46700,783577
+2026-09-15,Receipt INV-1720,Zenith Software Park,Customer receipt,TXN4100959,,17990,801567
+2026-09-16,Receipt INV-1705,Zenith Software Park,Customer receipt,TXN4100960,,34470,836037
+2026-09-19,Delivery fuel,Delivery fuel,Logistics,TXN4100961,24223,,811814
+2026-09-20,Receipt INV-1718,Zenith Software Park,Customer receipt,TXN4100962,,18300,830114
+2026-09-21,Receipt INV-1724,City Marriage Hall,Customer receipt,TXN4100963,,56530,886644
+2026-09-24,Receipt INV-1703,Metro Coaching Classes,Customer receipt,TXN4100964,,15170,901814
+2026-09-24,Receipt INV-1727,Zenith Software Park,Customer receipt,TXN4100965,,45540,947354
+2026-09-25,Material purchase,Bharat Supplies,Materials,TXN4100966,299754,,647600
+2026-09-28,Owner drawings and tax,Proprietor,Drawings,TXN4100967,18000,,629600
+2026-09-28,Receipt INV-1712,Zenith Software Park,Customer receipt,TXN4100968,,36840,666440
+2026-09-28,Receipt INV-1721,Lakeview Clinic,Customer receipt,TXN4100969,,42830,709270
+2026-10-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4100970,156450,,552820
+2026-10-01,Receipt INV-1716,Metro Coaching Classes,Customer receipt,TXN4100971,,29050,581870
+2026-10-03,Receipt INV-1751,Tiffin subscribers,Customer receipt,TXN4100972,,40930,622800
+2026-10-04,Receipt INV-1723,Zenith Software Park,Customer receipt,TXN4100973,,36640,659440
+2026-10-04,Receipt INV-1730,Lakeview Clinic,Customer receipt,TXN4100974,,42270,701710
+2026-10-04,Receipt INV-1740,City Marriage Hall,Customer receipt,TXN4100975,,26380,728090
+2026-10-05,Kitchen rent,Kitchen rent,Rent,TXN4100976,64336,,663754
+2026-10-05,Receipt INV-1739,Zenith Software Park,Customer receipt,TXN4100977,,42050,705804
+2026-10-07,Receipt INV-1737,City Marriage Hall,Customer receipt,TXN4100978,,44710,750514
+2026-10-08,Receipt INV-1742,Zenith Software Park,Customer receipt,TXN4100979,,31180,781694
+2026-10-08,Receipt INV-1756,Tiffin subscribers,Customer receipt,TXN4100980,,25120,806814
+2026-10-09,Receipt INV-1725,Zenith Software Park,Customer receipt,TXN4100981,,23810,830624
+2026-10-09,Receipt INV-1750,City Marriage Hall,Customer receipt,TXN4100982,,62560,893184
+2026-10-10,Material purchase,Bharat Supplies,Materials,TXN4100983,379378,,513806
+2026-10-10,Receipt INV-1741,City Marriage Hall,Customer receipt,TXN4100984,,37380,551186
+2026-10-10,Receipt INV-1745,City Marriage Hall,Customer receipt,TXN4100985,,26940,578126
+2026-10-11,Gas and electricity,Gas and electricity,Utilities,TXN4100986,45524,,532602
+2026-10-18,Receipt INV-1733,Zenith Software Park,Customer receipt,TXN4100987,,34830,567432
+2026-10-19,Delivery fuel,Delivery fuel,Logistics,TXN4100988,24155,,543277
+2026-10-21,Receipt INV-1744,Lakeview Clinic,Customer receipt,TXN4100989,,45850,589127
+2026-10-22,Receipt INV-1764,Tiffin subscribers,Customer receipt,TXN4100990,,26270,615397
+2026-10-23,Receipt INV-1748,Lakeview Clinic,Customer receipt,TXN4100991,,23720,639117
+2026-10-24,Receipt INV-1731,Metro Coaching Classes,Customer receipt,TXN4100992,,117160,756277
+2026-10-25,Material purchase,Mahalaxmi Traders,Materials,TXN4100993,310400,,445877
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN4100994,55200,,390677
+2026-10-25,Material purchase bill 7781,Bharat Supplies,Materials,TXN4100995,55200,,335477
+2026-10-26,Receipt INV-1738,Zenith Software Park,Customer receipt,TXN4100996,,42050,377527
+2026-10-26,Receipt INV-1747,Zenith Software Park,Customer receipt,TXN4100997,,44520,422047
+2026-10-26,Receipt INV-1767,Tiffin subscribers,Customer receipt,TXN4100998,,30290,452337
+2026-10-28,Owner drawings and tax,Proprietor,Drawings,TXN4100999,18600,,433737
+2026-10-29,Receipt INV-1770,Tiffin subscribers,Customer receipt,TXN4101000,,51640,485377
+2026-10-30,Receipt INV-1743,Zenith Software Park,Customer receipt,TXN4101001,,34540,519917
+2026-10-30,Receipt INV-1749,Zenith Software Park,Customer receipt,TXN4101002,,50960,570877
+2026-11-01,Cook and helper wages,Cook and helper wages,Salaries,TXN4101003,155069,,415808
+2026-11-04,Receipt INV-1773,Tiffin subscribers,Customer receipt,TXN4101004,,18870,434678
+2026-11-05,Kitchen rent,Kitchen rent,Rent,TXN4101005,63915,,370763
+2026-11-05,Receipt INV-1755,City Marriage Hall,Customer receipt,TXN4101006,,63270,434033
+2026-11-07,Receipt INV-1757,Zenith Software Park,Customer receipt,TXN4101007,,47340,481373
+2026-11-08,Receipt INV-1752,Lakeview Clinic,Customer receipt,TXN4101008,,33060,514433
+2026-11-10,Material purchase,Bharat Supplies,Materials,TXN4101009,411249,,103184
+2026-11-11,Gas and electricity,Gas and electricity,Utilities,TXN4101010,45429,,57755
+2026-11-12,Receipt INV-1746,Zenith Software Park,Customer receipt,TXN4101011,,40100,97855
+2026-11-14,Receipt INV-1759,Zenith Software Park,Customer receipt,TXN4101012,,48290,146145
+2026-11-15,Receipt INV-1754,Zenith Software Park,Customer receipt,TXN4101013,,31240,177385
+2026-11-15,Receipt INV-1780,Tiffin subscribers,Customer receipt,TXN4101014,,37290,214675
+2026-11-16,Receipt INV-1753,Metro Coaching Classes,Customer receipt,TXN4101015,,23360,238035
+2026-11-17,Receipt INV-1760,City Marriage Hall,Customer receipt,TXN4101016,,68020,306055
+2026-11-17,Receipt INV-1761,Zenith Software Park,Customer receipt,TXN4101017,,54740,360795
+2026-11-18,Receipt INV-1762,Metro Coaching Classes,Customer receipt,TXN4101018,,30760,391555
+2026-11-18,Receipt INV-1765,Zenith Software Park,Customer receipt,TXN4101019,,43110,434665
+2026-11-19,Delivery fuel,Delivery fuel,Logistics,TXN4101020,24553,,410112
+2026-11-20,Receipt INV-1768,Zenith Software Park,Customer receipt,TXN4101021,,39410,449522
+2026-11-20,Receipt INV-1785,Tiffin subscribers,Customer receipt,TXN4101022,,30750,480272
+2026-11-22,Receipt INV-1758,Zenith Software Park,Customer receipt,TXN4101023,,50170,530442
+2026-11-22,Receipt INV-1766,Metro Coaching Classes,Customer receipt,TXN4101024,,22670,553112
+2026-11-23,Receipt INV-1787,Tiffin subscribers,Customer receipt,TXN4101025,,21390,574502
+2026-11-25,Material purchase,Mahalaxmi Traders,Materials,TXN4101026,336476,,238026
+2026-11-25,Receipt INV-1763,Lakeview Clinic,Customer receipt,TXN4101027,,32490,270516
+2026-11-26,Receipt INV-1789,Tiffin subscribers,Customer receipt,TXN4101028,,24270,294786
+2026-11-27,Receipt INV-1769,Lakeview Clinic,Customer receipt,TXN4101029,,52800,347586
+2026-11-27,Receipt INV-1774,Lakeview Clinic,Customer receipt,TXN4101030,,27920,375506
+2026-11-27,Receipt INV-1790,Tiffin subscribers,Customer receipt,TXN4101031,,37810,413316
+2026-11-28,Owner drawings and tax,Proprietor,Drawings,TXN4101032,19600,,393716
+2026-11-30,Receipt INV-1772,City Marriage Hall,Customer receipt,TXN4101033,,34050,427766
