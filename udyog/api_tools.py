@@ -6,6 +6,7 @@ from fastapi import Depends, HTTPException, Response
 from pydantic import BaseModel, Field
 
 from . import advice, analysis, customers, imports, samples
+from .ai import RateLimiter
 from .anomalies import reviewed_metrics, screen_transactions
 from .config import load_config
 from .data import validate_transactions
@@ -34,8 +35,12 @@ def add_tools(app, current_user, guarded, set_session):
     def upload(body):
         return analysis.decode(body.content_b64)
 
+    guests = RateLimiter(per_minute=20, per_day=1000)
+
     @app.post("/api/auth/demo", status_code=201)
     def demo(response: Response):
+        if not guests.allow("demo"):
+            raise HTTPException(429, "Many people are trying the demo right now. Wait a minute or create an account.")
         user = app.state.store.create_demo([s["name"] for s in samples.catalogue()])
         set_session(response, user["id"])
         return {"user": user}
@@ -51,7 +56,12 @@ def add_tools(app, current_user, guarded, set_session):
     @app.post("/api/tools/convert")
     def convert(body: ConvertIn, user: dict = Depends(current_user)):
         def call():
-            out = imports.convert([{"filename": f.filename, "content": upload(f)} for f in body.files], load_config()["app"])
+            try:
+                out = imports.convert([{"filename": f.filename, "content": upload(f)} for f in body.files], load_config()["app"])
+            except imports.Unrecognised:
+                if len(body.files) == 1:
+                    return {"kind": "unknown"}
+                raise
             table = out.pop("table")
             return {**out, "csv": table.to_csv(index=False)}
         return guarded(call)

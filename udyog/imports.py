@@ -37,6 +37,10 @@ ALIASES = {
 }
 
 
+class Unrecognised(ValueError):
+    """The layout is unknown, so the owner should map the columns by hand."""
+
+
 def read_grid(content, filename, max_bytes, max_rows):
     """Read every row as data; header position is decided later. CSV rows may have uneven lengths."""
     if len(content) > max_bytes:
@@ -92,7 +96,7 @@ def table_from_grid(grid):
         if score > best:
             best, position = score, i
     if position is None:
-        raise ValueError("No column headings were recognised in the first 40 rows.")
+        raise Unrecognised("No column headings were recognised in the first 40 rows.")
     title = " ".join(str(v) for i in range(position) for v in grid.iloc[i] if str(v).strip())
     names, seen = [], {}
     for j, value in enumerate(grid.iloc[position]):
@@ -102,6 +106,7 @@ def table_from_grid(grid):
     frame = grid.iloc[position + 1:].copy()
     frame.columns = names
     frame = frame.loc[frame.astype(str).apply(lambda r: r.str.strip().ne("").any(), axis=1)]
+    frame.attrs["header_row"] = position
     return frame.reset_index(drop=True), title
 
 
@@ -136,7 +141,7 @@ def classify(frame, title=""):
     if has("date") and (has("gross") or has("taxable") or has("deposit")) and (
             "sales" in low + kinds or has("party") or has("invoice_id")):
         return "sales"
-    raise ValueError("This layout was not recognised as a monthly table, sales or purchase register, "
+    raise Unrecognised("This layout was not recognised as a monthly table, sales or purchase register, "
                      "bank statement or bill list.")
 
 
@@ -214,7 +219,8 @@ def convert(files, app):
         if kind == "monthly":
             if len(files) > 1:
                 raise ValueError(f"{file['filename']} is already a monthly table. Upload it on its own.")
-            return {"kind": "monthly", "files": kinds, "table": frame, "notes": [], "opening_cash": None}
+            return {"kind": "monthly", "files": kinds, "table": frame, "notes": [], "opening_cash": None,
+                    "header_row": frame.attrs.get("header_row", 0)}
         if kind == "outstanding":
             raise ValueError(f"{file['filename']} lists unpaid bills. Open it under Customers & payments.")
         if kind == "bank":
