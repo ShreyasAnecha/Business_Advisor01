@@ -67,7 +67,7 @@ Set `DATABASE_URL` to keep accounts and saved analyses in a Postgres database. [
 3. In Render, open the udyog-mitra service, then its own **Environment** page. Add `DATABASE_URL` with that string and save. The string contains a password, so never put it in GitHub or a chat.
 4. When the deploy finishes, `/api/health` on your site shows `"accounts": "permanent"`. The app creates its tables itself.
 
-Accounts made before this step are not copied across. If the address is wrong, the new deploy fails and its log says so. The free plan is fine for a project demo. Before taking on real customers, set up backups.
+Accounts made before this step are not copied across. If it shows `"database not reached yet"` for more than a minute, the address is probably wrong: copy it again. The Render log says what happened. The free plan is fine for a project demo. Before taking on real customers, set up backups.
 
 ## Introduction website
 

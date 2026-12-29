@@ -36,5 +36,12 @@ jobs:
           python3 scripts/smoke.py http://localhost:10000
           docker stats --no-stream app
           docker logs app | tail -20
+          timeout 20 docker stop -t 60 app  # it must stop when asked, not wait to be killed
+      - name: Start while the database is unreachable
+        run: |
+          docker run -d --name nodb -p 10001:10000 --memory 512m --cpus 0.5 -e DATABASE_URL=postgresql://u:p@127.0.0.1:1/db udyog-mitra
+          for i in $(seq 1 45); do curl -fs localhost:10001/api/health && break; sleep 2; done
+          curl -fs localhost:10001/api/health | grep "not reached yet"
+          curl -fs localhost:10001/login >/dev/null
       - if: failure()
         run: docker logs app; docker inspect app --format '{{json .State}}'

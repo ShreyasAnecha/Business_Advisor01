@@ -9,6 +9,7 @@ from typing import Any
 
 from fastapi import BackgroundTasks, Depends, FastAPI, HTTPException, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from . import ai, analysis, mailer
@@ -106,10 +107,17 @@ def create_app(store: Store | None = None) -> FastAPI:
             raise HTTPException(401, "Not signed in.", headers={"set-cookie": expired.headers["set-cookie"]})
         return user
 
+    if store.postgres:
+        from .postgres import Unavailable
+
+        @app.exception_handler(Unavailable)
+        def database_unavailable(request, exc):
+            return JSONResponse({"detail": "The database is waking up. Try again in a few seconds."}, 503)
+
     @app.get("/api/health")
     def health():
         # No database query: hosts call this every few seconds, which would keep a sleeping database awake.
-        return {"status": "ok", "accounts": "permanent" if app.state.store.postgres else "local"}
+        return {"status": "ok", "accounts": app.state.store.kind}
 
     # ---------------- auth ----------------
     @app.post("/api/auth/register", status_code=201)

@@ -1,12 +1,19 @@
 """Optional permanent database: lets Store run its SQLite-style queries on Postgres (for example Neon)."""
 from contextlib import contextmanager
+import logging
 import re
+from threading import Lock
 
 import psycopg
 from psycopg.rows import dict_row
 from psycopg_pool import ConnectionPool
 
+log = logging.getLogger(__name__)
 IntegrityError = psycopg.errors.UniqueViolation
+
+
+class Unavailable(Exception):
+    """The database cannot be reached right now."""
 
 
 def clean_url(value):
@@ -38,21 +45,40 @@ class Connection:
 
 class Database:
     def __init__(self, url, schema):
+        self.url, self.schema = clean_url(url), schema
         # No server-side prepared statements, because Neon's pooled address may not keep them.
-        options = {"row_factory": dict_row, "prepare_threshold": None, "connect_timeout": 15}
-        url = clean_url(url)
-        try:
-            with psycopg.connect(url, **options) as db:
-                db.execute("SELECT pg_advisory_xact_lock(727001)")  # an old and a new deploy can start together
-                db.execute(schema)
-        except psycopg.Error as exc:
-            raise RuntimeError(f"Could not open the database in DATABASE_URL ({type(exc).__name__}). "
-                               "Check that the whole connection string was copied.") from None
+        self.options = {"row_factory": dict_row, "prepare_threshold": None, "connect_timeout": 10}
+        self.ready, self.setup_lock = False, Lock()
         # Idle connections close, and each one is checked before use, because Neon sleeps after 5 minutes.
-        self.pool = ConnectionPool(url, min_size=0, max_size=4, max_idle=120, timeout=20, open=True,
-                                   check=ConnectionPool.check_connection, kwargs=options)
+        self.pool = ConnectionPool(self.url, min_size=0, max_size=4, max_idle=120, timeout=20, open=True,
+                                   check=ConnectionPool.check_connection, kwargs=self.options)
+        try:
+            self.prepare()
+        except Unavailable:
+            pass  # logged. Start anyway: the site must not go down because the database is still waking up.
+
+    def prepare(self):
+        """Create the tables once. After a failure, the next request tries again."""
+        with self.setup_lock:
+            if self.ready:
+                return
+            try:
+                with psycopg.connect(self.url, **self.options) as db:
+                    db.execute("SELECT pg_advisory_xact_lock(727001)")  # an old and a new deploy can start together
+                    db.execute(self.schema)
+            except psycopg.OperationalError as exc:
+                # Only the error's type: its text can hold parts of the address.
+                log.warning("Could not reach the database in DATABASE_URL (%s). Trying again on the next request. "
+                            "If this keeps happening, copy the whole connection string again.", type(exc).__name__)
+                raise Unavailable from None
+            self.ready = True
 
     @contextmanager
     def connection(self):
-        with self.pool.connection() as raw:  # commits, or rolls back after an error
-            yield Connection(raw)
+        self.prepare()
+        try:
+            with self.pool.connection() as raw:  # commits, or rolls back after an error
+                yield Connection(raw)
+        except psycopg.OperationalError as exc:
+            log.warning("The database did not answer (%s).", type(exc).__name__)
+            raise Unavailable from None
