@@ -9,6 +9,8 @@ from sklearn.metrics import roc_auc_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
+from .ai import money
+
 MIN_ROWS, MIN_CLASS, MAX_ROWS = 60, 10, 5000
 FEATURES = ["log_amount", "credit_days", "past_invoices", "past_late_rate", "past_days_late", "overall_late_rate"]
 
@@ -123,10 +125,10 @@ def late_payments(invoices, as_of):
         overdue = max(0, (as_of - row.due_date).days)
         delay = float(delays.get(row.customer, typical))
         chance = 1.0 if overdue else float(probability[i])
-        expected = max(row.due_date + pd.Timedelta(days=round(delay)), as_of + pd.Timedelta(days=7) if overdue else row.due_date)
+        expected = row.due_date + pd.Timedelta(days=round(delay))
         rows.append({"invoice_id": row.invoice_id, "customer": row.customer, "amount": float(row.amount),
                      "due_date": row.due_date.strftime("%Y-%m-%d"), "days_overdue": overdue, "late_probability": chance,
-                     "typical_days_late": round(delay), "expected_date": expected.strftime("%Y-%m-%d"),
+                     "typical_days_late": round(delay), "expected_date": expected.strftime("%Y-%m-%d") if expected > as_of else None,  # already later than usual
                      "action": _action(overdue, chance)})
     rows.sort(key=lambda r: (-(r["days_overdue"] > 0), -r["late_probability"] * r["amount"]))
     result["open"] = rows[:200]
@@ -164,7 +166,7 @@ def analyse(invoices, meta, as_of=None):
         findings.append(f"{high['name']} earns the best margin ({high['margin']:.0f}%) and {low['name']} the lowest ({low['margin']:.0f}%). Review the price or cost of {low['name']}.")
     payments = late_payments(invoices, as_of) if meta["due"] and meta["payments"] else None
     if payments and payments["overdue_total"]:
-        findings.append(f"Rs {payments['overdue_total']:,.0f} is already overdue. Collecting it is usually cheaper than borrowing.")
+        findings.append(f"{money(payments['overdue_total'], 'Rs')} is already overdue. Collecting it is usually cheaper than borrowing.")
     notes = list(meta["notes"])
     if payments is None:
         notes.append("Add due date and paid date columns to see late-payment predictions.")

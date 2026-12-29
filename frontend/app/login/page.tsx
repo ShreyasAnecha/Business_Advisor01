@@ -15,6 +15,7 @@ import {
 
 import { Ripple, AuthTabs, TechOrbitDisplay } from '@/components/ui/modern-animated-sign-in';
 import { api, ApiError } from '@/lib/api';
+import { tools } from '@/lib/tools';
 import { ThemeToggle } from '@/components/theme-toggle';
 
 type Mode = 'login' | 'register';
@@ -74,6 +75,19 @@ export default function LoginPage() {
     try {
       if (mode === 'register') await api.auth.register(values.username, values.password);
       else await api.auth.login(values.username, values.password);
+      router.replace('/dashboard');
+      router.refresh();
+    } catch (exc) {
+      setError(exc instanceof ApiError ? exc.message : 'Something went wrong. Please try again.');
+      setSubmitting(false);
+    }
+  };
+
+  const explore = async () => {
+    setError(undefined);
+    setSubmitting(true);
+    try {
+      await tools.demo();
       router.replace('/dashboard');
       router.refresh();
     } catch (exc) {
@@ -157,6 +171,12 @@ export default function LoginPage() {
           handleSubmit={handleSubmit}
           errorField={error}
           isSubmitting={submitting}
+          footer={<div className='mt-4 w-full max-w-md md:w-96'>
+        <button type='button' onClick={explore} disabled={submitting} className='g-button theme-hover-button h-10 w-full text-sm font-medium outline-hidden hover:cursor-pointer disabled:opacity-50'>
+          Explore the demo without an account
+        </button>
+        <p className='mt-2 text-center text-xs text-neutral-500'>Opens five sample businesses with invented data.</p>
+          </div>}
         />
       </span>
     </section>

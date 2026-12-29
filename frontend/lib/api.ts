@@ -41,6 +41,8 @@ export type Analysis = {
   forecasts?: Record<string, Series>;
   cash?: { buffer: number; opening_cash: number; projections: Record<string, CashProjection> } | null;
   loan?: { emi: number; total_interest: number; schedule: { month: number; date: string; payment: number; interest: number; principal: number; remaining: number }[] } | null;
+  health?: { score: number; band: string; note: string; checks: { name: string; weight: number; score: number; evidence: string; target: string; action: string }[] };
+  loan_readiness?: { verdict: string; dscr: number | null; average_surplus: number; affordable_emi: number; affordable_principal: number; rate: number; months: number; note: string; checks: { name: string; status: "pass" | "watch" | "fail"; evidence: string; action: string }[] };
   alerts?: { Priority: string; Finding: string; Evidence: string; Action: string }[];
 };
 export type AnalysisOptions = {
@@ -65,7 +67,7 @@ export class ApiError extends Error {
   }
 }
 
-async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
+export async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   let response: Response;
   try {
     response = await fetch(`/api${path}`, {
@@ -91,7 +93,7 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   return body as T;
 }
 
-const json = (data: unknown): RequestInit => ({ body: JSON.stringify(data) });
+export const json = (data: unknown): RequestInit => ({ body: JSON.stringify(data) });
 
 // Only what the advisor needs: no file name, business name or uploaded rows.
 const advisorView = ({ forecasts, cash, loan, alerts }: Analysis) => ({

@@ -16,7 +16,7 @@ ALIASES = {
     "date": ("invoice date", "bill date", "txn date", "transaction date", "value date", "posting date", "date"),
     "due_date": ("due on", "due date", "due by"),
     "paid_date": ("paid date", "payment date", "received on", "receipt date", "paid on"),
-    "party": ("party's name", "party name", "customer name", "supplier name", "customer", "supplier", "party", "particulars", "buyer"),
+    "party": ("party's name", "party name", "customer name", "supplier name", "customer", "supplier", "vendor", "party", "particulars", "buyer"),
     "description": ("narration", "description", "remarks", "transaction details", "details", "particulars"),
     "invoice_id": ("invoice no", "invoice number", "invoice id", "voucher no", "vch no", "ref no", "bill no", "invoice"),
     "voucher_type": ("voucher type", "vch type"),

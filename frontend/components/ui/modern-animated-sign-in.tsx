@@ -543,6 +543,8 @@ interface AuthTabsProps {
   handleSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
   errorField?: string;
   isSubmitting?: boolean;
+  /** Shown under the form. */
+  footer?: ReactNode;
 }
 
 const AuthTabs = memo(function AuthTabs({
@@ -551,6 +553,7 @@ const AuthTabs = memo(function AuthTabs({
   handleSubmit,
   errorField,
   isSubmitting,
+  footer,
 }: AuthTabsProps) {
   return (
     <div className='flex justify-center w-full'>
@@ -564,6 +567,7 @@ const AuthTabs = memo(function AuthTabs({
           errorField={errorField}
           isSubmitting={isSubmitting}
         />
+        {footer}
       </div>
     </div>
   );

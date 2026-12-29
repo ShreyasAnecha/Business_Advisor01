@@ -17,6 +17,9 @@
     "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.0"
   },
+  "overrides": {
+    "postcss": "$postcss"
+  },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
     "@types/node": "^26.6.5",

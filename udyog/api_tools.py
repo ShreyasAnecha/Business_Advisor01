@@ -83,7 +83,9 @@ def add_tools(app, current_user, guarded, set_session):
             if not checked.ok:
                 raise ValueError(" ".join(checked.errors))
             screened, note = screen_transactions(checked.data, config["anomaly"])
-            rows = screened[screened.flagged].sort_values("unusualness_percentile", ascending=False, na_position="last").head(200)
+            rows = screened[screened.flagged].assign(
+                rule=lambda d: d.possible_duplicate | d.review_reason.str.contains("only once or twice")
+            ).sort_values(["rule", "unusualness_percentile"], ascending=False, na_position="last").head(200)
             columns = [c for c in ("row_id", "date", "amount", "description", "vendor", "category",
                                    "unusualness_percentile", "possible_duplicate", "review_reason") if c in rows]
             rows = rows[columns].copy()
