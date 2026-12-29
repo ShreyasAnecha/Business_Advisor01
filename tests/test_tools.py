@@ -167,7 +167,7 @@ def test_old_demo_accounts_are_removed_but_real_ones_stay(tmp_path, config):
         user = store.create_demo(["A"], keep=2)
         store.save_run(user["id"], store.businesses(user["id"])[0]["id"], "r", "d", {}, {})
     with store.connection() as db:
-        assert db.execute("SELECT COUNT(*) FROM users").fetchone()[0] == 3
+        assert db.execute("SELECT COUNT(*) AS n FROM users").fetchone()["n"] == 3
     assert store.businesses(real)
 
 

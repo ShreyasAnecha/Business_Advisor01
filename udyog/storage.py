@@ -1,4 +1,4 @@
-"""SQLite storage with salted passwords and owner checks on every workspace action."""
+"""Storage (SQLite, or Postgres when a database URL is given) with salted passwords and owner checks on every workspace action."""
 from contextlib import contextmanager
 import hashlib
 from hashlib import pbkdf2_hmac
@@ -14,36 +14,61 @@ import time
 EMAIL = re.compile(r"[a-z0-9._%+\-]+@[a-z0-9\-]+(?:\.[a-z0-9\-]+)+")
 
 
+WRONG_LOGIN = "Incorrect username or password."
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY, username TEXT UNIQUE NOT NULL,
+    salt TEXT NOT NULL, digest TEXT NOT NULL, iterations INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS login_attempts (username TEXT NOT NULL, at REAL NOT NULL);
+CREATE TABLE IF NOT EXISTS businesses (
+    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+    name TEXT NOT NULL, UNIQUE(user_id, name));
+CREATE TABLE IF NOT EXISTS runs (
+    id INTEGER PRIMARY KEY, business_id INTEGER NOT NULL REFERENCES businesses(id),
+    created_at TEXT NOT NULL,
+    label TEXT NOT NULL, digest TEXT NOT NULL, payload TEXT NOT NULL, summary TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS reviews (
+    business_id INTEGER NOT NULL REFERENCES businesses(id), row_id TEXT NOT NULL,
+    decision TEXT NOT NULL, notes TEXT NOT NULL,
+    updated_at TEXT,
+    PRIMARY KEY(business_id, row_id));
+CREATE TABLE IF NOT EXISTS sessions (
+    token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
+    expires_at REAL NOT NULL);
+CREATE TABLE IF NOT EXISTS password_resets (
+    user_id INTEGER PRIMARY KEY REFERENCES users(id), salt TEXT NOT NULL,
+    code_hash TEXT NOT NULL, expires_at REAL NOT NULL, attempts INTEGER NOT NULL DEFAULT 0);
+"""
+# The same tables in Postgres types.
+POSTGRES_SCHEMA = (SCHEMA.replace("id INTEGER PRIMARY KEY,", "id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,")
+                   .replace("_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,", "_id BIGINT PRIMARY KEY,")
+                   .replace("INTEGER", "BIGINT").replace(" REAL ", " DOUBLE PRECISION "))
+
+
+def utc_now():
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+
+
+class SqliteConnection(sqlite3.Connection):
+    def lock(self, key):
+        """Postgres needs a lock here; in SQLite the first write already keeps other writers out."""
+
+
 class Store:
-    def __init__(self, path, security):
+    def __init__(self, path, security, database_url=None):
+        self.security = security
+        self.postgres = None
+        self.unique_errors = (sqlite3.IntegrityError,)
+        if database_url:
+            from . import postgres  # only hosted copies need the Postgres driver
+            self.postgres = postgres.Database(database_url, POSTGRES_SCHEMA)
+            self.unique_errors += (postgres.IntegrityError,)
+            return
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.security = security
         with self.connection() as db:
-            db.executescript("""
-                CREATE TABLE IF NOT EXISTS users (
-                    id INTEGER PRIMARY KEY, username TEXT UNIQUE NOT NULL,
-                    salt TEXT NOT NULL, digest TEXT NOT NULL, iterations INTEGER NOT NULL);
-                CREATE TABLE IF NOT EXISTS login_attempts (username TEXT NOT NULL, at REAL NOT NULL);
-                CREATE TABLE IF NOT EXISTS businesses (
-                    id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
-                    name TEXT NOT NULL, UNIQUE(user_id, name));
-                CREATE TABLE IF NOT EXISTS runs (
-                    id INTEGER PRIMARY KEY, business_id INTEGER NOT NULL REFERENCES businesses(id),
-                    created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
-                    label TEXT NOT NULL, digest TEXT NOT NULL, payload TEXT NOT NULL, summary TEXT NOT NULL);
-                CREATE TABLE IF NOT EXISTS reviews (
-                    business_id INTEGER NOT NULL REFERENCES businesses(id), row_id TEXT NOT NULL,
-                    decision TEXT NOT NULL, notes TEXT NOT NULL,
-                    updated_at TEXT DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now')),
-                    PRIMARY KEY(business_id, row_id));
-                CREATE TABLE IF NOT EXISTS sessions (
-                    token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
-                    expires_at REAL NOT NULL);
-                CREATE TABLE IF NOT EXISTS password_resets (
-                    user_id INTEGER PRIMARY KEY REFERENCES users(id), salt TEXT NOT NULL,
-                    code_hash TEXT NOT NULL, expires_at REAL NOT NULL, attempts INTEGER NOT NULL DEFAULT 0);
-            """)
+            db.executescript(SCHEMA)
         try:
             self.path.chmod(0o600)
         except OSError:
@@ -51,7 +76,11 @@ class Store:
 
     @contextmanager
     def connection(self):
-        db = sqlite3.connect(self.path, timeout=15)
+        if self.postgres:
+            with self.postgres.connection() as db:
+                yield db
+            return
+        db = sqlite3.connect(self.path, timeout=15, factory=SqliteConnection)
         db.row_factory = sqlite3.Row
         db.execute("PRAGMA foreign_keys=ON")
         try:
@@ -74,10 +103,10 @@ class Store:
         salt, digest, iterations = self._hash_password(password)
         try:
             with self.connection() as db:
-                row = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
-                    (username, salt, digest, iterations))
-                return row.lastrowid
-        except sqlite3.IntegrityError:
+                row = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?) RETURNING id",
+                    (username, salt, digest, iterations)).fetchone()
+                return row["id"]
+        except self.unique_errors:
             raise ValueError("An account with this email already exists. Sign in or reset the password."
                              if "@" in username else "That username is unavailable.") from None
 
@@ -101,7 +130,9 @@ class Store:
             user = db.execute("SELECT id FROM users WHERE username=?", (email.strip().lower(),)).fetchone()
             if not user or "@" not in email:
                 return None
-            db.execute("INSERT OR REPLACE INTO password_resets(user_id,salt,code_hash,expires_at,attempts) VALUES(?,?,?,?,0)",
+            db.execute("""INSERT INTO password_resets(user_id,salt,code_hash,expires_at,attempts) VALUES(?,?,?,?,0)
+                       ON CONFLICT(user_id) DO UPDATE SET salt=excluded.salt,code_hash=excluded.code_hash,
+                       expires_at=excluded.expires_at,attempts=0""",
                        (user["id"], salt, self._token_hash(salt + code), time.time() + self.RESET_SECONDS))
         return code
 
@@ -127,9 +158,9 @@ class Store:
 
     def create_demo(self, names, keep=200):
         with self.connection() as db:
-            old = [r["id"] for r in db.execute("SELECT id FROM users WHERE digest=? ORDER BY id DESC LIMIT -1 OFFSET ?",
-                                               (self.DEMO, keep - 1))]
-            for user_id in old:
+            db.lock("demo")
+            guests = db.execute("SELECT id FROM users WHERE digest=? ORDER BY id DESC", (self.DEMO,)).fetchall()
+            for user_id in [r["id"] for r in guests[keep - 1:]]:
                 owned = "(SELECT id FROM businesses WHERE user_id=?)"
                 db.execute(f"DELETE FROM runs WHERE business_id IN {owned}", (user_id,))
                 db.execute(f"DELETE FROM reviews WHERE business_id IN {owned}", (user_id,))
@@ -137,8 +168,8 @@ class Store:
                     db.execute(f"DELETE FROM {table} WHERE user_id=?", (user_id,))
                 db.execute("DELETE FROM users WHERE id=?", (user_id,))
             username = f"guest-{secrets.token_hex(4)}"
-            user_id = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?)",
-                                 (username, secrets.token_bytes(32).hex(), self.DEMO, 1)).lastrowid
+            user_id = db.execute("INSERT INTO users(username,salt,digest,iterations) VALUES(?,?,?,?) RETURNING id",
+                                 (username, secrets.token_bytes(32).hex(), self.DEMO, 1)).fetchone()["id"]
             db.executemany("INSERT INTO businesses(user_id,name) VALUES(?,?)", [(user_id, n) for n in names])
         return {"id": user_id, "username": username}
 
@@ -146,8 +177,9 @@ class Store:
         username = username.strip().lower()
         now = time.time()
         with self.connection() as db:
+            db.lock(username)  # count guesses for one account in turn, so parallel ones cannot pass the limit
             db.execute("DELETE FROM login_attempts WHERE at < ?", (now - self.security["login_window_seconds"],))
-            count = db.execute("SELECT COUNT(*) FROM login_attempts WHERE username=?", (username,)).fetchone()[0]
+            count = db.execute("SELECT COUNT(*) AS n FROM login_attempts WHERE username=?", (username,)).fetchone()["n"]
             if count >= self.security["login_max_attempts"]:
                 return None, "Too many attempts. Try again after the configured login window."
             user = db.execute("SELECT * FROM users WHERE username=?", (username,)).fetchone()
@@ -157,7 +189,7 @@ class Store:
             expected = user["digest"] if user else "0" * 64
             if not hmac.compare_digest(actual, expected) or not user:
                 db.execute("INSERT INTO login_attempts(username,at) VALUES(?,?)", (username, now))
-                return None, "Incorrect username or password."
+                return None, WRONG_LOGIN
             db.execute("DELETE FROM login_attempts WHERE username=?", (username,))
             return {"id": user["id"], "username": user["username"]}, None
 
@@ -198,8 +230,8 @@ class Store:
             raise ValueError("Enter a business name of 1–120 characters.")
         with self.connection() as db:
             try:
-                return db.execute("INSERT INTO businesses(user_id,name) VALUES(?,?)", (user_id, name)).lastrowid
-            except sqlite3.IntegrityError:
+                return db.execute("INSERT INTO businesses(user_id,name) VALUES(?,?) RETURNING id", (user_id, name)).fetchone()["id"]
+            except self.unique_errors:
                 raise ValueError("A workspace with that name already exists.") from None
 
     def rename_business(self, user_id, business_id, name):
@@ -210,7 +242,7 @@ class Store:
             self._owner(db, user_id, business_id)
             try:
                 db.execute("UPDATE businesses SET name=? WHERE id=? AND user_id=?", (name, business_id, user_id))
-            except sqlite3.IntegrityError:
+            except self.unique_errors:
                 raise ValueError("A workspace with that name already exists.") from None
             return {"id": business_id, "name": name}
 
@@ -229,9 +261,9 @@ class Store:
     def save_run(self, user_id, business_id, label, digest, payload, summary):
         with self.connection() as db:
             self._owner(db, user_id, business_id)
-            return db.execute("INSERT INTO runs(business_id,label,digest,payload,summary) VALUES(?,?,?,?,?)",
-                (business_id, label[:160], digest, json.dumps(payload, allow_nan=False),
-                 json.dumps(summary, allow_nan=False))).lastrowid
+            return db.execute("INSERT INTO runs(business_id,created_at,label,digest,payload,summary) VALUES(?,?,?,?,?,?) RETURNING id",
+                (business_id, utc_now(), label[:160], digest, json.dumps(payload, allow_nan=False),
+                 json.dumps(summary, allow_nan=False))).fetchone()["id"]
 
     def runs(self, user_id, business_id):
         with self.connection() as db:
@@ -258,7 +290,7 @@ class Store:
             for row in reviews:
                 if row["decision"] not in ("Unreviewed", "Valid", "Confirmed anomaly", "Needs investigation"):
                     raise ValueError("Invalid review decision.")
-                db.execute("""INSERT INTO reviews(business_id,row_id,decision,notes) VALUES(?,?,?,?)
+                db.execute("""INSERT INTO reviews(business_id,row_id,decision,notes,updated_at) VALUES(?,?,?,?,?)
                     ON CONFLICT(business_id,row_id) DO UPDATE SET decision=excluded.decision,
-                    notes=excluded.notes,updated_at=strftime('%Y-%m-%dT%H:%M:%SZ','now')""",
-                    (business_id, row["row_id"], row["decision"], str(row.get("notes", ""))[:2000]))
+                    notes=excluded.notes,updated_at=excluded.updated_at""",
+                    (business_id, row["row_id"], row["decision"], str(row.get("notes", ""))[:2000], utc_now()))

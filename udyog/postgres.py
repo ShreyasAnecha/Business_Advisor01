@@ -1,0 +1,58 @@
+"""Optional permanent database: lets Store run its SQLite-style queries on Postgres (for example Neon)."""
+from contextlib import contextmanager
+import re
+
+import psycopg
+from psycopg.rows import dict_row
+from psycopg_pool import ConnectionPool
+
+IntegrityError = psycopg.errors.UniqueViolation
+
+
+def clean_url(value):
+    """Accept what Neon's Copy button gives, which can be a whole `psql '...'` command."""
+    url = re.sub(r"^psql\s+", "", value.strip()).strip("'\" ")
+    if not url.startswith(("postgres://", "postgresql://")):
+        # Never repeat the value: it holds the password, and this text reaches the logs.
+        raise RuntimeError("DATABASE_URL must start with postgresql://. Copy the connection string again.")
+    return url
+
+
+class Connection:
+    def __init__(self, raw):
+        self.raw = raw
+
+    def execute(self, sql, params=()):
+        # Postgres text cannot hold NUL characters.
+        params = tuple(p.replace("\x00", "") if isinstance(p, str) else p for p in params)
+        return self.raw.execute(sql.replace("?", "%s"), params)
+
+    def executemany(self, sql, rows):
+        with self.raw.cursor() as cursor:
+            cursor.executemany(sql.replace("?", "%s"), rows)
+
+    def lock(self, key):
+        """Hold a named lock until this transaction ends. SQLite needs none: it has a single writer."""
+        self.raw.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s, 0))", (key,))
+
+
+class Database:
+    def __init__(self, url, schema):
+        # No server-side prepared statements, because Neon's pooled address may not keep them.
+        options = {"row_factory": dict_row, "prepare_threshold": None, "connect_timeout": 15}
+        url = clean_url(url)
+        try:
+            with psycopg.connect(url, **options) as db:
+                db.execute("SELECT pg_advisory_xact_lock(727001)")  # an old and a new deploy can start together
+                db.execute(schema)
+        except psycopg.Error as exc:
+            raise RuntimeError(f"Could not open the database in DATABASE_URL ({type(exc).__name__}). "
+                               "Check that the whole connection string was copied.") from None
+        # Idle connections close, and each one is checked before use, because Neon sleeps after 5 minutes.
+        self.pool = ConnectionPool(url, min_size=0, max_size=4, max_idle=120, timeout=20, open=True,
+                                   check=ConnectionPool.check_connection, kwargs=options)
+
+    @contextmanager
+    def connection(self):
+        with self.pool.connection() as raw:  # commits, or rolls back after an error
+            yield Connection(raw)

@@ -16,3 +16,5 @@ services:
         sync: false
       - key: MAIL_FROM        # The sender address you verified in Brevo.
         sync: false
+      - key: DATABASE_URL     # Optional Postgres address. Without it, accounts are erased on restart.
+        sync: false

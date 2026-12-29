@@ -100,3 +100,12 @@ def test_dead_session_cookie_is_cleared(client):
     response = client.get("/api/auth/me")
     assert response.status_code == 401
     assert 'udyog_session=""' in response.headers["set-cookie"] and "Max-Age=0" in response.headers["set-cookie"]
+
+
+def test_sign_in_error_is_the_same_for_every_address(client, monkeypatch):
+    monkeypatch.setenv("RENDER", "true")
+    client.post("/api/auth/register", json={"username": "asha@example.com", "password": "123456"})
+    known, unknown = (client.post("/api/auth/login", json={"username": u, "password": "wrong-one"})
+                      for u in ("asha@example.com", "nobody@example.com"))
+    assert known.status_code == unknown.status_code == 401 and known.json() == unknown.json()
+    assert known.json()["detail"].startswith("Incorrect email or password.")

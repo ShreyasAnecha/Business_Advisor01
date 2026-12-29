@@ -31,7 +31,7 @@ FastAPI server (udyog/api.py, udyog/api_tools.py)
   |-- ai.py                          Gemini, or the offline assistant
   |-- reporting.py, ocr.py           PDF report, invoice reading
   |
-SQLite (udyog/storage.py)            accounts, workspaces, saved analyses, review decisions
+SQLite or Postgres (udyog/storage.py) accounts, workspaces, saved analyses, review decisions
 ```
 
 Python does all the arithmetic. Gemini only explains figures that were already calculated. Uploads are not stored unless you save an analysis.
@@ -44,7 +44,7 @@ Python does all the arithmetic. Gemini only explains figures that were already c
 4. To let people reset a forgotten password, also fill in `BREVO_API_KEY` and `MAIL_FROM` (see below). You can leave them empty and add them later.
 5. Choose **Apply** and wait for the build. Your link appears at the top of the service page.
 
-On Render's free plan the app sleeps after 15 minutes without visitors and takes about a minute to wake. Accounts and saved analyses are deleted when it sleeps, restarts or is redeployed, so use **Explore the demo without an account** when presenting. Real customers need a paid plan with permanent storage and backups.
+On Render's free plan the app sleeps after 15 minutes without visitors and takes about a minute to wake. Without a permanent database (see below), accounts and saved analyses are deleted when it sleeps, restarts or is redeployed.
 
 ### Password reset emails
 
@@ -55,6 +55,17 @@ People sign in with an email address and can reset a forgotten password with a 6
 3. Open **Settings > SMTP & API > API Keys & MCP** and generate a key.
 4. Open **Settings > Security > Authorized IPs** and deactivate blocking for API keys. Render's address can change, and a blocked address stops the emails.
 5. In Render, open the service, then **Environment**. Add `BREVO_API_KEY` with the key and `MAIL_FROM` with the sender address. Never put the key in GitHub.
+
+### Permanent accounts
+
+Set `DATABASE_URL` to keep accounts and saved analyses in a Postgres database. [Neon](https://neon.com) has a free plan with 1 GB per project. It sleeps when unused but keeps the data.
+
+1. Create a free Neon account and a project. Choose the AWS Singapore region if it is offered, because the Render service runs in Singapore.
+2. In the project, choose **Connect**, leave **Connection pooling** on, and copy the connection string.
+3. In Render, open the udyog-mitra service, then its own **Environment** page. Add `DATABASE_URL` with that string and save. The string contains a password, so never put it in GitHub or a chat.
+4. When the deploy finishes, `/api/health` on your site shows `"accounts": "permanent"`. The app creates its tables itself.
+
+Accounts made before this step are not copied across. If the address is wrong, the new deploy fails and its log says so. The free plan is fine for a project demo. Before taking on real customers, set up backups.
 
 ## Run it on your computer
 

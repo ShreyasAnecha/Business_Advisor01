@@ -2,3 +2,6 @@
 -r requirements.txt
 fastapi>=0.115.12
 uvicorn[standard]>=0.34.0
+# Only used when DATABASE_URL is set.
+psycopg[binary]==3.3.11
+psycopg-pool==3.3.4
